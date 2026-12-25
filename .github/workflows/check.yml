@@ -1,0 +1,14 @@
+name: Check template pack
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/build.mjs
+      - run: cd artifacts && sha256sum -c doca-templates.json.sha256

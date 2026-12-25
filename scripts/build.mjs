@@ -1,0 +1,65 @@
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+
+process.chdir(fileURLToPath(new URL('../', import.meta.url)));
+const formats = ['canvas', 'markdown', 'presentation', 'rich_text', 'spreadsheet'];
+const titles = new Set();
+const templates = [];
+const bytes = value => Buffer.byteLength(JSON.stringify(value));
+function inspect(value, depth = 0, budget = { count: 0 }) {
+  assert(++budget.count <= 100000 && depth <= 40, 'Content too large or deeply nested');
+  if (typeof value === 'string') {
+    assert(!value.includes('material:') && !/(?:^|\]\()\s*(javascript:|data:|blob:)/im.test(value), 'Unsafe or linked content');
+    return;
+  }
+  if (!value || typeof value !== 'object') return;
+  for (const [key, child] of Object.entries(value)) {
+    assert(!['__proto__', 'constructor', 'prototype'].includes(key), 'Unsafe key');
+    assert(!child || !['assetId', 'resourcePath', 'path', 'sourceUrl'].includes(key), 'Remove asset references');
+    inspect(child, depth + 1, budget);
+  }
+}
+function read(file) {
+  const path = file.split('/');
+  assert(path.length === 2 && formats.includes(path[0]) && /^[a-z0-9]+(-[a-z0-9]+)*\.json$/.test(path[1]), 'Use templates/<format>/<slug>.json');
+  const raw = readFileSync('templates/' + file);
+  assert(raw.length <= 8*1024*1024);
+  const pack = JSON.parse(raw);
+  assert.deepEqual(Object.keys(pack).sort(), ['templates', 'version']);
+  assert(pack.version === 1 && Array.isArray(pack.templates) && pack.templates.length === 1, 'Expected a single template export');
+  const [item] = pack.templates;
+  assert.deepEqual(Object.keys(item).sort(), ['category', 'content', 'format', 'summary', 'title']);
+  const { format, title, content: c } = item;
+  assert.equal(format, path[0]);
+  for (const [key, max] of Object.entries({ title:160, category:60, summary:500 })) {
+    const text = item[key];
+    assert(typeof text === 'string' && text === text.trim() && text.length > 0 && text.length <= max, 'Invalid ' + key);
+  }
+  assert(!titles.has(format + '/' + title), 'Duplicate title within format');
+  titles.add(format + '/' + title);
+  assert(bytes(c) <= 760*1024, 'Content exceeds 760 KiB');
+  inspect(c);
+  if (format === 'markdown') {
+    assert(typeof c === 'string' && c.trim() && Buffer.byteLength(c) <= 512*1024);
+    assert(!/\]\([a-f0-9-]{36}\)/i.test(c), 'Remove uploaded files');
+  }
+  if (format === 'rich_text') assert(Array.isArray(c) && c.length && c.every(block => Array.isArray(block.children)));
+  if (format === 'canvas') assert(c.version === 1 && Array.isArray(c.scene.children) && c.scene.children.length);
+  if (format === 'presentation') assert(c.schemaVersion === 2 && Array.isArray(c.slideOrder) && c.slideOrder.length && c.slideOrder.every(id => c.slides[id]?.id === id));
+  if (format === 'spreadsheet') assert(Array.isArray(c.sheetOrder) && c.sheetOrder.length && c.sheetOrder.every(id => c.sheets[id]?.id === id));
+  return item;
+}
+for (const file of readdirSync('templates', {recursive:true, withFileTypes:true}).filter(d => !d.isDirectory()).map(d => d.parentPath.slice('templates/'.length) + '/' + d.name).sort()) {
+  try { templates.push(read(file)); }
+  catch (err) { throw new Error(file + ': ' + err.message, {cause:err}); }
+}
+assert(templates.length >= 1 && templates.length <= 50, 'Expected 1–50 templates');
+const body = JSON.stringify({version: 1, templates}) + '\n';
+assert(Buffer.byteLength(body) <= 8*1024*1024, 'Pack exceeds 8 MiB');
+mkdirSync('artifacts', { recursive:true });
+const name = 'doca-templates.json';
+writeFileSync('artifacts/' + name, body);
+writeFileSync('artifacts/' + name + '.sha256', createHash('sha256').update(body).digest('hex') + '  ' + name + '\n');
+console.log(name, templates.length, 'templates');
