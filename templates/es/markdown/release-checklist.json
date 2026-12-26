@@ -3,12 +3,12 @@
   "templates": [
     {
       "id": "74623824-23c8-4ab1-a017-71672256528d",
-      "edition": 1,
+      "edition": 2,
       "format": "markdown",
       "title": "Lista de lanzamiento",
       "category": "Producto y desarrollo",
       "summary": "Revisa los preparativos, la reversión y el seguimiento.",
-      "content": "# Lista de lanzamiento\n\n[Nombre del proyecto]  ·  [Versión]  ·  [Responsable]\n\n## Alcance\n\n- [Qué cambia]\n- [Entorno]\n- [Fecha de entrada en vigor]\n\n## Antes del lanzamiento\n\n- [ ] Aprobación registrada\n- [ ] Copia y restauración verificadas\n- [ ] Flujos principales probados\n\n## Pasos\n\n| Hora | Acción | Responsable | Resultado |\n| --- | --- | --- | --- |\n|   |   |   |   |\n|   |   |   |   |\n|   |   |   |   |\n\n## Plan de reversión\n\n> Ejemplo  ·  Pausa el despliegue si los errores superan el 1 % durante cinco minutos.\n\n- [Desencadenante]\n- [Alternativa] · [Responsable]\n- [Método de verificación]\n\n## Después del lanzamiento\n\n- [ ] Flujos principales probados\n- [ ] Errores y latencia revisados\n- [ ] Equipo informado\n"
+      "content": "# Lista de lanzamiento\n\n> **Producto y desarrollo**  ·  Revisa los preparativos, la reversión y el seguimiento.\n\n[Nombre del proyecto]  ·  [Versión]  ·  [Responsable]\n\n## 01　Alcance\n\n- **Qué cambia**　…\n- **Entorno**　…\n- **Fecha de entrada en vigor**　…\n\n## 02　Antes del lanzamiento\n\n- [ ] Aprobación registrada\n- [ ] Copia y restauración verificadas\n- [ ] Flujos principales probados\n\n## 03　Pasos\n\n| Hora | Acción | Responsable | Resultado |\n| --- | --- | --- | --- |\n| 09:00 | Copia y restauración verificadas | A | Finalizado |\n|   |   |   |   |\n|   |   |   |   |\n\n## 04　Plan de reversión\n\n> **Ejemplo**　Pausa el despliegue si los errores superan el 1 % durante cinco minutos.\n\n- **Desencadenante**　…\n- [Alternativa] · [Responsable]\n- **Método de verificación**　…\n\n## 05　Después del lanzamiento\n\n- [ ] Flujos principales probados\n- [ ] Errores y latencia revisados\n- [ ] Equipo informado\n"
     }
   ]
 }

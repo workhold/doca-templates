@@ -3,7 +3,7 @@
   "templates": [
     {
       "id": "e0fa8c7a-33b5-4d2d-95fd-b598b608e88d",
-      "edition": 1,
+      "edition": 2,
       "format": "canvas",
       "title": "고객 여정 지도",
       "category": "제품 개발",
@@ -14,438 +14,834 @@
         "scene": {
           "children": [
             {
-              "id": "cec3f4bd-e403-4e44-a8d0-ae629aae7590",
+              "id": "8d906e7c-d0cf-5367-a5e1-208503f3d4bb",
+              "tag": "Rect",
+              "x": 96,
+              "y": 79,
+              "width": 7,
+              "height": 58,
+              "fill": "#0D393C",
+              "cornerRadius": 3
+            },
+            {
+              "id": "750bfa72-7015-5ad1-9a73-97f90cf3cd42",
               "tag": "Text",
-              "x": 98,
-              "y": 73,
+              "x": 120,
+              "y": 72,
               "text": "고객 여정 지도",
-              "fontSize": 32,
-              "fill": "#19334B"
+              "fontSize": 30,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "a9a9024a-d787-491b-aec7-0019175d07a9",
+              "id": "31257616-cc4f-5752-873c-12f44746a225",
               "tag": "Text",
-              "x": 98,
-              "y": 117,
+              "x": 120,
+              "y": 114,
               "text": "발견부터 재사용까지 감정과 불편을 기록하세요.",
-              "fontSize": 17,
-              "fill": "#42566A"
+              "fontSize": 16,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "ea0c1753-dec2-4545-af7d-c1e6ff2f565c",
+              "id": "b0788598-5127-5eea-bf45-b104c2eb34f6",
               "tag": "Rect",
-              "x": 98,
-              "y": 173,
-              "width": 215,
-              "height": 453,
-              "fill": "#E3F3ED",
-              "cornerRadius": 15
+              "x": 96,
+              "y": 164,
+              "width": 217,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
             },
             {
-              "id": "8e9ef3f7-6e59-4399-8e2f-321bdf6e3fac",
+              "id": "c0c635a9-908d-5c8d-b893-0418b98738ba",
+              "tag": "Rect",
+              "x": 96,
+              "y": 164,
+              "width": 217,
+              "height": 67,
+              "fill": "#E5EDFE",
+              "cornerRadius": 12
+            },
+            {
+              "id": "fe7e84c5-6cee-5e70-87e5-e080ef5eddff",
+              "tag": "Rect",
+              "x": 111,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "10b57491-a3a2-52cc-885d-fb4acbd74ab4",
               "tag": "Text",
-              "x": 117,
+              "x": 110,
               "y": 192,
-              "text": "01   /   04",
-              "fontSize": 15,
-              "fill": "#19334B"
-            },
-            {
-              "id": "a4de2586-3255-4dc6-8f1e-4652c27ea645",
-              "tag": "Text",
-              "x": 117,
-              "y": 227,
               "text": "발견",
-              "fontSize": 24,
-              "fill": "#19334B"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#315DC4"
             },
             {
-              "id": "50b852f8-aa5b-48e7-b17b-525501b84899",
+              "id": "318dd9f1-5793-54e2-8fe4-400dc8193d26",
               "tag": "Rect",
-              "x": 110,
-              "y": 281,
-              "width": 191,
-              "height": 69,
+              "x": 107,
+              "y": 244,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "bfb8edb6-50ec-41ba-93a2-5a2424050f1e",
+              "id": "e2272718-2699-54d1-bdc9-485332c89960",
+              "tag": "Rect",
+              "x": 118,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "9caa6f0f-41c1-5862-abac-a25397997bcf",
               "tag": "Text",
-              "x": 122,
+              "x": 132,
+              "y": 253,
+              "text": "접점",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "71bf5a3f-9270-520e-b6b5-90c87c1bbb27",
+              "tag": "Rect",
+              "x": 120,
               "y": 299,
-              "text": "[접점]",
-              "fontSize": 18,
-              "fill": "#19334B"
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             },
             {
-              "id": "d0466a6e-2e7b-4967-8ad8-c46f843b2806",
+              "id": "c1d3fc47-b9a2-5e8d-a2ad-0856c9149a83",
               "tag": "Rect",
-              "x": 110,
-              "y": 361,
-              "width": 191,
-              "height": 69,
+              "x": 107,
+              "y": 330,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "2b4dde00-682a-45e5-a0cd-e96add4fd0e0",
-              "tag": "Text",
-              "x": 122,
-              "y": 379,
-              "text": "[현재 기분]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "59ca08be-bec4-48bd-b02a-5dc6400ebd2f",
+              "id": "1a412818-1a37-561d-b30c-2682eccd779f",
               "tag": "Rect",
-              "x": 110,
-              "y": 441,
-              "width": 191,
-              "height": 69,
+              "x": 118,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "a2bc5598-faa2-5873-a1ae-e1f4ba7c0f25",
+              "tag": "Text",
+              "x": 132,
+              "y": 339,
+              "text": "현재 기분",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "be418e98-84ce-5c71-baf5-c71d03cacf54",
+              "tag": "Rect",
+              "x": 120,
+              "y": 385,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "eb3ad8bc-1b32-58d7-a987-3b4cd90fbfbc",
+              "tag": "Rect",
+              "x": 107,
+              "y": 416,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "b0d2f674-68b1-41b3-a78e-d73349f3c5e9",
-              "tag": "Text",
-              "x": 122,
-              "y": 459,
-              "text": "[불편 사항]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "c2c01786-08f6-4677-b136-e0a9702dd8c7",
+              "id": "ac8bcd35-033f-552e-9667-41dd9fc5bcd9",
               "tag": "Rect",
-              "x": 110,
-              "y": 521,
-              "width": 191,
-              "height": 69,
+              "x": 118,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "3b97b4be-0bfd-5593-bf1d-d6165b5cccd4",
+              "tag": "Text",
+              "x": 132,
+              "y": 425,
+              "text": "불편 사항",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "8a24d423-64fd-583c-ad09-49d6e8f056ef",
+              "tag": "Rect",
+              "x": 120,
+              "y": 471,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "7d525b88-a04c-5168-b986-0f0a22344d7f",
+              "tag": "Rect",
+              "x": 107,
+              "y": 502,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "8614968e-d62c-44cc-bc56-1fe870568fec",
-              "tag": "Text",
-              "x": 122,
-              "y": 539,
-              "text": "[개선할 점]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "fe3c8ae9-3712-4003-b91f-ec3353b505e5",
+              "id": "424d97e4-b1a7-5cb1-bd3c-c371c008f84f",
               "tag": "Rect",
-              "x": 329,
-              "y": 173,
-              "width": 215,
-              "height": 453,
-              "fill": "#FFF1D6",
-              "cornerRadius": 15
+              "x": 118,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
             },
             {
-              "id": "e8af0295-a730-4673-a55e-a64a777def6f",
+              "id": "2664f2ba-ec3c-5078-9158-39866b3b2bf9",
               "tag": "Text",
-              "x": 348,
+              "x": 132,
+              "y": 511,
+              "text": "개선할 점",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "681a5e26-5355-5d69-92fd-ff12b71d1da2",
+              "tag": "Rect",
+              "x": 120,
+              "y": 557,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "a36b01c1-9059-5bd0-80a9-84a29e297ad7",
+              "tag": "Rect",
+              "x": 327,
+              "y": 164,
+              "width": 217,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "73e0ff9e-6429-523b-b165-f928ff7dc40e",
+              "tag": "Rect",
+              "x": 327,
+              "y": 164,
+              "width": 217,
+              "height": 67,
+              "fill": "#F5E9FF",
+              "cornerRadius": 12
+            },
+            {
+              "id": "2fd6d17d-4164-51a7-84a9-86c30f718378",
+              "tag": "Rect",
+              "x": 342,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "1478ec76-d2b6-5e1a-ae3e-6065e8b112b3",
+              "tag": "Text",
+              "x": 341,
               "y": 192,
-              "text": "02   /   04",
-              "fontSize": 15,
-              "fill": "#19334B"
-            },
-            {
-              "id": "98919afd-0fc2-4d6f-8750-872527c2ab04",
-              "tag": "Text",
-              "x": 348,
-              "y": 227,
               "text": "비교",
-              "fontSize": 24,
-              "fill": "#19334B"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#8649BD"
             },
             {
-              "id": "c82fd2de-e819-4205-80cf-a88bc772ba83",
+              "id": "a3226d5b-a5c8-52c8-860c-c613dcf778b4",
               "tag": "Rect",
-              "x": 341,
-              "y": 281,
-              "width": 191,
-              "height": 69,
+              "x": 338,
+              "y": 244,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "db8f2524-df05-4951-90bd-3c021c130f47",
+              "id": "ad045148-f064-5957-9fc3-858601f3403c",
+              "tag": "Rect",
+              "x": 349,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "84ef9015-63bd-57c7-bef0-1587deb74f64",
               "tag": "Text",
-              "x": 353,
+              "x": 363,
+              "y": 253,
+              "text": "접점",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "ce48c467-58c7-5134-8740-e694e0a79b95",
+              "tag": "Rect",
+              "x": 351,
               "y": 299,
-              "text": "[접점]",
-              "fontSize": 18,
-              "fill": "#19334B"
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             },
             {
-              "id": "88b96dd6-afdc-4dcb-bd73-80aaad417826",
+              "id": "6aa4cbba-5ebd-5a0d-9de4-023b1417fb7c",
               "tag": "Rect",
-              "x": 341,
-              "y": 361,
-              "width": 191,
-              "height": 69,
+              "x": 338,
+              "y": 330,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "0ae6f3ec-6300-4565-95c4-02b4ca9e50f1",
-              "tag": "Text",
-              "x": 353,
-              "y": 379,
-              "text": "[현재 기분]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "dfb298f6-099d-4458-92b3-405a5c163615",
+              "id": "9e612c9f-568c-5ce4-a3ed-32a00d4943ab",
               "tag": "Rect",
-              "x": 341,
-              "y": 441,
-              "width": 191,
-              "height": 69,
+              "x": 349,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "779e348f-5eaf-5a43-86ae-2b65b675f897",
+              "tag": "Text",
+              "x": 363,
+              "y": 339,
+              "text": "현재 기분",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "a4e2ae62-f6b1-5c81-b49e-0b354194413a",
+              "tag": "Rect",
+              "x": 351,
+              "y": 385,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "aca0ddec-e7e7-5efa-8385-fa45c50fde60",
+              "tag": "Rect",
+              "x": 338,
+              "y": 416,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "22737e38-7859-4c69-88bf-db81e00761b0",
-              "tag": "Text",
-              "x": 353,
-              "y": 459,
-              "text": "[불편 사항]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "892b7300-e0e5-43cd-a4ef-742683165c58",
+              "id": "58a41d4e-b5a5-5205-8882-ece91fdcfa35",
               "tag": "Rect",
-              "x": 341,
-              "y": 521,
-              "width": 191,
-              "height": 69,
+              "x": 349,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "e8254cb2-a2ff-538c-92da-d300c30ebbb3",
+              "tag": "Text",
+              "x": 363,
+              "y": 425,
+              "text": "불편 사항",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "e9cacbc8-50a0-5890-aa08-497fd5764159",
+              "tag": "Rect",
+              "x": 351,
+              "y": 471,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "77151cdd-c668-587b-8a54-f1bf795884c5",
+              "tag": "Rect",
+              "x": 338,
+              "y": 502,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "c949a06d-a544-4742-8885-9e54f29aeb99",
-              "tag": "Text",
-              "x": 353,
-              "y": 539,
-              "text": "[개선할 점]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "3c79c6fd-dfc0-42ce-a96f-6f1182dce32d",
+              "id": "d2d4bd88-a542-530d-927b-a0d5f0970027",
               "tag": "Rect",
-              "x": 560,
-              "y": 173,
-              "width": 215,
-              "height": 453,
-              "fill": "#E4ECFF",
-              "cornerRadius": 15
+              "x": 349,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
             },
             {
-              "id": "b63f36ac-d3bd-47ab-b105-ebb7895ffd42",
+              "id": "9d452a9c-f778-5064-91a7-e89026960064",
               "tag": "Text",
-              "x": 579,
+              "x": 363,
+              "y": 511,
+              "text": "개선할 점",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "9172d08e-2101-5537-8654-170928434a65",
+              "tag": "Rect",
+              "x": 351,
+              "y": 557,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "b891bf5d-ee6c-5450-a603-aef68d6a0b39",
+              "tag": "Rect",
+              "x": 558,
+              "y": 164,
+              "width": 217,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "349e52f4-190d-547d-a158-f95984e1321e",
+              "tag": "Rect",
+              "x": 558,
+              "y": 164,
+              "width": 217,
+              "height": 67,
+              "fill": "#DFF4EA",
+              "cornerRadius": 12
+            },
+            {
+              "id": "27b73cb0-8532-56d2-9e31-664cf24043a6",
+              "tag": "Rect",
+              "x": 573,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "830230a8-2ebe-57da-8b2e-e9f26acaca51",
+              "tag": "Text",
+              "x": 572,
               "y": 192,
-              "text": "03   /   04",
-              "fontSize": 15,
-              "fill": "#19334B"
-            },
-            {
-              "id": "62c75505-778e-43f2-bb50-155e8b95f7eb",
-              "tag": "Text",
-              "x": 579,
-              "y": 227,
               "text": "첫 사용",
-              "fontSize": 24,
-              "fill": "#19334B"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#0A725D"
             },
             {
-              "id": "788eca3a-a58d-4467-a1e8-39d8094bafce",
+              "id": "ef111c9f-9067-5575-ba7e-93bf9a8206bb",
               "tag": "Rect",
-              "x": 572,
-              "y": 281,
-              "width": 191,
-              "height": 69,
+              "x": 569,
+              "y": 244,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "8f5eb709-5577-49fa-ab5a-ca4d6e25435a",
+              "id": "c8a1eaf0-824f-5bf3-a229-7b01c92a51b2",
+              "tag": "Rect",
+              "x": 580,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "c1a676f9-771c-580b-8390-b7e5fcbe8653",
               "tag": "Text",
-              "x": 584,
+              "x": 594,
+              "y": 253,
+              "text": "접점",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "5f795fd3-f552-5ad2-84ae-6df1ed311c32",
+              "tag": "Rect",
+              "x": 582,
               "y": 299,
-              "text": "[접점]",
-              "fontSize": 18,
-              "fill": "#19334B"
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             },
             {
-              "id": "b3452647-ca41-4572-bae4-4d87fac75b70",
+              "id": "e3ea0ac9-e195-55b6-8a03-b474ed97aea2",
               "tag": "Rect",
-              "x": 572,
-              "y": 361,
-              "width": 191,
-              "height": 69,
+              "x": 569,
+              "y": 330,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "6b188784-f260-4c91-bc54-38c7220cfe22",
-              "tag": "Text",
-              "x": 584,
-              "y": 379,
-              "text": "[현재 기분]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "e0e08241-b6c7-445f-a8b0-d96c47538a83",
+              "id": "77510e05-3e65-57ff-ad24-88656b639b65",
               "tag": "Rect",
-              "x": 572,
-              "y": 441,
-              "width": 191,
-              "height": 69,
+              "x": 580,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "fdd79561-ac75-580c-a82f-1421f06fa924",
+              "tag": "Text",
+              "x": 594,
+              "y": 339,
+              "text": "현재 기분",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "251cdb60-4bd2-5413-ad65-8e8f1a9667af",
+              "tag": "Rect",
+              "x": 582,
+              "y": 385,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "14d1a4d6-176c-512f-b04e-af811ab315ed",
+              "tag": "Rect",
+              "x": 569,
+              "y": 416,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "a0919445-22c6-4c71-9abf-217a7df62638",
-              "tag": "Text",
-              "x": 584,
-              "y": 459,
-              "text": "[불편 사항]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "0bef4cf1-193c-497c-97a2-61f17d4aeda1",
+              "id": "6f532a35-a063-5b49-8ac4-eca1a002561f",
               "tag": "Rect",
-              "x": 572,
-              "y": 521,
-              "width": 191,
-              "height": 69,
+              "x": 580,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "9ba01d49-85f1-52d1-8985-4fdb3fb54341",
+              "tag": "Text",
+              "x": 594,
+              "y": 425,
+              "text": "불편 사항",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "5c929d6a-c032-5dfd-bbf5-8d56fd218e45",
+              "tag": "Rect",
+              "x": 582,
+              "y": 471,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "95c05342-a7e2-5a00-a8f6-73f88c9d42e6",
+              "tag": "Rect",
+              "x": 569,
+              "y": 502,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "cb52f5cb-4511-4798-ab86-af9a2e4656b3",
-              "tag": "Text",
-              "x": 584,
-              "y": 539,
-              "text": "[개선할 점]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "0b2aefa8-1f33-4a68-a280-2e27cb9d72b0",
+              "id": "8dda49ff-a099-5d58-96c1-64d5edc4e86a",
               "tag": "Rect",
-              "x": 791,
-              "y": 173,
-              "width": 215,
-              "height": 453,
-              "fill": "#F9E6EA",
-              "cornerRadius": 15
+              "x": 580,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
             },
             {
-              "id": "c4a5be07-ac74-4566-80aa-558e6ba6e972",
+              "id": "e243f147-47b4-5272-8387-3f833e174632",
               "tag": "Text",
-              "x": 810,
+              "x": 594,
+              "y": 511,
+              "text": "개선할 점",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "a47c5114-b555-5d94-9044-3706ac8905fc",
+              "tag": "Rect",
+              "x": 582,
+              "y": 557,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "e78e5dd7-578f-5047-821c-1a24c88cfe95",
+              "tag": "Rect",
+              "x": 789,
+              "y": 164,
+              "width": 217,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "8c9bece3-7f73-5168-8f40-1818a4bb2415",
+              "tag": "Rect",
+              "x": 789,
+              "y": 164,
+              "width": 217,
+              "height": 67,
+              "fill": "#FFF0D9",
+              "cornerRadius": 12
+            },
+            {
+              "id": "facb447f-86dc-5dd2-90b6-0b0f8699423f",
+              "tag": "Rect",
+              "x": 804,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#A95512",
+              "cornerRadius": 3
+            },
+            {
+              "id": "a17f0679-e2ba-5932-8cb9-6f18070f3af8",
+              "tag": "Text",
+              "x": 803,
               "y": 192,
-              "text": "04   /   04",
-              "fontSize": 15,
-              "fill": "#19334B"
-            },
-            {
-              "id": "f2105c5e-d011-42aa-8c1e-77fd0a5dc8b1",
-              "tag": "Text",
-              "x": 810,
-              "y": 227,
               "text": "재사용",
-              "fontSize": 24,
-              "fill": "#19334B"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#A95512"
             },
             {
-              "id": "693658ab-58c8-496b-be2e-2e8ea7956a0c",
+              "id": "617efbe2-219e-50dd-9d46-04435fea2b9d",
               "tag": "Rect",
-              "x": 803,
-              "y": 281,
-              "width": 191,
-              "height": 69,
+              "x": 800,
+              "y": 244,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "06edcd88-bc17-4ae6-958e-6792bf33fc6c",
+              "id": "cd62b491-0235-5a64-9acf-64922fbbb8b2",
+              "tag": "Rect",
+              "x": 811,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#A95512",
+              "cornerRadius": 3
+            },
+            {
+              "id": "bc897f6e-4156-59b5-a86a-40462f65e83c",
               "tag": "Text",
-              "x": 815,
+              "x": 825,
+              "y": 253,
+              "text": "접점",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "e356a28a-a99c-5dac-bfd1-177e742f2473",
+              "tag": "Rect",
+              "x": 813,
               "y": 299,
-              "text": "[접점]",
-              "fontSize": 18,
-              "fill": "#19334B"
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             },
             {
-              "id": "c40dde20-466b-4fb3-a460-fb34d48e9714",
+              "id": "8a3177b9-2b2d-5f2e-b818-990a78dc9e07",
               "tag": "Rect",
-              "x": 803,
-              "y": 361,
-              "width": 191,
-              "height": 69,
+              "x": 800,
+              "y": 330,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "605f84dd-0f8d-4e32-8a08-eb53f5ec6d8f",
-              "tag": "Text",
-              "x": 815,
-              "y": 379,
-              "text": "[현재 기분]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "21ecb75c-2aa0-4c54-b85f-48ded3925c09",
+              "id": "b3966e28-21c9-5a5e-b2fd-ba9ddcb5f725",
               "tag": "Rect",
-              "x": 803,
-              "y": 441,
-              "width": 191,
-              "height": 69,
-              "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "x": 811,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#A95512",
+              "cornerRadius": 3
             },
             {
-              "id": "4b1e5481-08b4-410a-a887-07d1295c09fa",
+              "id": "307f7856-0c45-5c51-a8b4-69070ca762f9",
               "tag": "Text",
-              "x": 815,
-              "y": 459,
-              "text": "[불편 사항]",
-              "fontSize": 18,
-              "fill": "#19334B"
+              "x": 825,
+              "y": 339,
+              "text": "현재 기분",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "7e31abd1-945b-4237-8d13-f0ace57d9897",
+              "id": "0f7141fd-4330-5e0f-b394-f69cfb606414",
               "tag": "Rect",
-              "x": 803,
-              "y": 521,
-              "width": 191,
-              "height": 69,
-              "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "x": 813,
+              "y": 385,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             },
             {
-              "id": "ecc46e55-cfc8-4c4e-a57f-fd7c497bd245",
+              "id": "20d33705-8ea1-53c8-8067-12fc0dee1c19",
+              "tag": "Rect",
+              "x": 800,
+              "y": 416,
+              "width": 195,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "2b626d29-9792-5f6b-a291-fbe5b6683d80",
+              "tag": "Rect",
+              "x": 811,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#A95512",
+              "cornerRadius": 3
+            },
+            {
+              "id": "7a9f3d7e-e397-55fe-bd70-7c887d996009",
               "tag": "Text",
-              "x": 815,
-              "y": 539,
-              "text": "[개선할 점]",
-              "fontSize": 18,
-              "fill": "#19334B"
+              "x": 825,
+              "y": 425,
+              "text": "불편 사항",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "57c65163-1441-51ce-b048-a84cc071f853",
+              "tag": "Rect",
+              "x": 813,
+              "y": 471,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "8c888946-f860-53d6-baa7-7ba0f4499b8f",
+              "tag": "Rect",
+              "x": 800,
+              "y": 502,
+              "width": 195,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "06fdcd59-52dc-574a-86c8-ea81f1529dd4",
+              "tag": "Rect",
+              "x": 811,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#A95512",
+              "cornerRadius": 3
+            },
+            {
+              "id": "420c1e28-2784-54fa-9e52-f17edacdbd54",
+              "tag": "Text",
+              "x": 825,
+              "y": 511,
+              "text": "개선할 점",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "74a526c7-f180-5183-9d8d-ff8744508bcc",
+              "tag": "Rect",
+              "x": 813,
+              "y": 557,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             }
           ]
         }

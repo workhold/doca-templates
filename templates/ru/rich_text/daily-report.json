@@ -3,185 +3,475 @@
   "templates": [
     {
       "id": "3c6e9620-df15-4b15-9402-1922084106d6",
-      "edition": 1,
+      "edition": 2,
       "format": "rich_text",
       "title": "Ежедневный отчёт",
       "category": "Отчётность",
       "summary": "Что сделано сегодня и с чего начать завтра?",
       "content": [
         {
-          "id": "ef9ffa9a-4ea2-4e32-8986-b6c41305db60",
           "type": "paragraph",
+          "id": "d53e2a6c-e560-52d7-88d6-b1f003a65f78",
+          "children": [
+            {
+              "text": "  Отчётность  ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 13
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "060aa0a4-5957-5167-af90-ec4e5080fa92",
           "children": [
             {
               "text": "Ежедневный отчёт",
+              "color": "#362355",
               "bold": true
             }
-          ]
+          ],
+          "title": "h1"
         },
         {
-          "id": "7b8b8358-339d-4a0a-97b0-1af677f60376",
-          "type": "paragraph",
+          "type": "table",
+          "id": "ddcf2adb-9848-56a9-8151-5c41e65eea42",
           "children": [
             {
-              "text": "[Дата]    ·    [Имя]    ·    [Отдел]"
+              "id": "8e1fdd8f-03f3-512b-935f-ab3d22955004",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "1fdf512d-bcca-561a-867c-546e34a04f13",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "3c3cb5eb-ee05-59df-aa11-55df8057ea53",
+                      "children": [
+                        {
+                          "text": "Дата",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "7f08b6e0-1d93-599a-bd04-3aeed482c740",
+                  "rowId": "8e1fdd8f-03f3-512b-935f-ab3d22955004",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "c924aa3d-97ff-58cc-bf8c-7b09476085e0",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "fcc85e30-154a-5b24-a4fc-11268624014a",
+                      "children": [
+                        {
+                          "text": "Имя",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "bfb8241a-ccd2-5c07-bbe4-791711be1050",
+                  "rowId": "8e1fdd8f-03f3-512b-935f-ab3d22955004",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "42d0cf6a-b5a0-5889-a4ca-6e0bcdca911e",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "b342a1fa-6c07-528c-aec6-d2813bf3ad00",
+                      "children": [
+                        {
+                          "text": "Отдел",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "7e69cdeb-5fd9-5238-9a5a-b7cfae5dec2a",
+                  "rowId": "8e1fdd8f-03f3-512b-935f-ab3d22955004",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "a593f164-77da-5032-b726-0bb9dbe44706",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "b00efe18-4975-53da-8f07-bc2aedabc2ff",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "9caea228-9b58-5ab9-a2cb-05087790c669",
+                      "children": [
+                        {
+                          "text": "04 / 15",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "7f08b6e0-1d93-599a-bd04-3aeed482c740",
+                  "rowId": "a593f164-77da-5032-b726-0bb9dbe44706",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "41d6cc28-9c1c-5051-8f36-8a9adffd66a8",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "a3e0958f-d786-58e6-8b73-0bc832f1b71a",
+                      "children": [
+                        {
+                          "text": "[A]",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "bfb8241a-ccd2-5c07-bbe4-791711be1050",
+                  "rowId": "a593f164-77da-5032-b726-0bb9dbe44706",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "a3a448aa-11e5-506f-a6bf-b1d9d99a94d2",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "0889acde-8f8f-5c0e-a6a9-ba98f19f1cd0",
+                      "children": [
+                        {
+                          "text": "Проектирование",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "7e69cdeb-5fd9-5238-9a5a-b7cfae5dec2a",
+                  "rowId": "a593f164-77da-5032-b726-0bb9dbe44706",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "7f08b6e0-1d93-599a-bd04-3aeed482c740",
+              "width": 200
+            },
+            {
+              "id": "bfb8241a-ccd2-5c07-bbe4-791711be1050",
+              "width": 200
+            },
+            {
+              "id": "7e69cdeb-5fd9-5238-9a5a-b7cfae5dec2a",
+              "width": 200
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "b65111ab-423b-588d-b658-225da851e9e6",
+          "children": [
+            {
+              "text": " 01 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  Приоритеты дня",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "8841dfbd-7da2-58fd-9ffb-e6a779264480",
+          "children": [
+            {
+              "text": " Пример ",
+              "bold": true,
+              "backgroundColor": "#EEE8FF",
+              "color": "#6944C2",
+              "fontSize": 14
+            },
+            {
+              "text": "   Проверено 12 страниц, исправлены 3 ссылки.",
+              "color": "#40526D",
+              "fontSize": 15
             }
           ]
         },
         {
-          "id": "fe77050b-342c-4d8e-8799-f9175e07d6b9",
           "type": "paragraph",
+          "id": "eb247bac-9967-5266-bcc6-537ef2973f5b",
           "children": [
             {
-              "text": "01   Приоритеты дня",
-              "bold": true
+              "text": "Задача   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "e443a6f2-e828-494a-9592-fabe58739701",
           "type": "paragraph",
+          "id": "38d04e07-e9a2-5308-8370-df391eda313d",
           "children": [
             {
-              "text": "Пример  ·  Проверено 12 страниц, исправлены 3 ссылки."
+              "text": "Результат   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "90a8fa02-cafc-4078-8b22-d328ebc7d2b2",
           "type": "paragraph",
+          "id": "869d0d76-c48a-56e8-a283-804ce416050a",
           "children": [
             {
-              "text": "•  [Задача]"
+              "text": "Данные или пример   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "22a2636f-3351-466e-914c-c3da945998de",
           "type": "paragraph",
+          "id": "6fcb1dab-78ae-5f79-b88d-6d7d26159f2c",
           "children": [
             {
-              "text": "•  [Результат]"
+              "text": " 02 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  В работе",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "46c82c33-367d-5877-a6d1-baf220f22b47",
+          "children": [
+            {
+              "text": "Задача   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "dda99f18-fa0a-4bbc-9a62-4e0404754542",
           "type": "paragraph",
+          "id": "766ac33f-52d7-5a6e-9f1a-d0d1362e0cd2",
           "children": [
             {
-              "text": "•  [Данные или пример]"
+              "text": "Ход работы   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "d6bdc294-146a-4d47-966f-f6f93c08f36b",
           "type": "paragraph",
+          "id": "89f1a457-a5c2-59af-9e47-5bce5629342e",
           "children": [
             {
-              "text": "02   В работе",
-              "bold": true
+              "text": "Следующий шаг   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "ffb1f810-50d8-4ac0-8f09-4331b236e50a",
           "type": "paragraph",
+          "id": "d5b2b6c6-56f6-5efc-8220-b04a12a4e02a",
           "children": [
             {
-              "text": "•  [Задача]"
+              "text": " 03 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  Препятствие",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "4ef002ad-79c4-5c6a-b3f3-521a166dcaee",
+          "children": [
+            {
+              "text": "Проблема   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "af87c21c-519a-4712-b8c0-ef1ca2bc6e58",
           "type": "paragraph",
+          "id": "2fdfcda9-5a72-59c6-bb37-f81d2bd717d2",
           "children": [
             {
-              "text": "•  [Ход работы]"
+              "text": "Масштаб последствий   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "fb7b5aef-a040-4569-b123-f5172a44ad2c",
           "type": "paragraph",
+          "id": "e1154ea1-0bbf-5dc9-8349-6b53955e0b7e",
           "children": [
             {
-              "text": "•  [Следующий шаг]"
+              "text": "Нужная помощь   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "7ab47bab-6689-41c0-b96d-0f1b315dc597",
           "type": "paragraph",
+          "id": "fe1295f3-5147-5d6a-9eeb-3ed7e00c163c",
           "children": [
             {
-              "text": "03   Препятствие",
-              "bold": true
+              "text": " 04 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  План на завтра",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "782f1ddf-8d17-5455-984e-6473a3ba091f",
+          "children": [
+            {
+              "text": "Приоритет   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "4373f1ac-2796-48f7-bf8e-3fdf976d2108",
           "type": "paragraph",
+          "id": "35bb595e-f369-533e-929f-f9f1e7d7cbe2",
           "children": [
             {
-              "text": "•  [Проблема]"
+              "text": "Действие   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "d2d01de1-154f-48d0-96a7-bf726c869542",
           "type": "paragraph",
+          "id": "0737377d-8b53-5ce9-baad-82321265eec3",
           "children": [
             {
-              "text": "•  [Масштаб последствий]"
-            }
-          ]
-        },
-        {
-          "id": "4190edc7-ff43-444b-aa4b-842ed8af78bb",
-          "type": "paragraph",
-          "children": [
+              "text": "Срок   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
             {
-              "text": "•  [Нужная помощь]"
-            }
-          ]
-        },
-        {
-          "id": "2825e7ca-5f99-475a-88a3-d3492ee1e1ad",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "04   План на завтра",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "780525a9-6e70-498b-aa87-bd9c0784de33",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [Приоритет]"
-            }
-          ]
-        },
-        {
-          "id": "8802e131-ace0-49cd-85f6-139b145ec394",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [Действие]"
-            }
-          ]
-        },
-        {
-          "id": "58976814-1288-4d20-b0dd-b73bdc47fab8",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [Срок]"
+              "text": "04 / 30",
+              "color": "#43546D"
             }
           ]
         }

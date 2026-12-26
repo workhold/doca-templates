@@ -3,205 +3,300 @@
   "templates": [
     {
       "id": "35ccd8c6-e8eb-46cd-bc20-1a309247ac32",
-      "edition": 1,
+      "edition": 2,
       "format": "rich_text",
       "title": "个人简历",
       "category": "人事与招聘",
       "summary": "围绕目标岗位，用行动与可量化成果呈现经历。",
       "content": [
         {
-          "id": "cf43f6d0-8ae6-426c-9f94-556e4c943632",
           "type": "paragraph",
-          "children": [
-            {
-              "text": "个人简历",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "463618d7-706e-451f-843a-f061ef6c2c47",
-          "type": "paragraph",
+          "id": "fbc0aa72-d42d-53cf-8e40-8345be20b35c",
           "children": [
             {
               "text": "[姓名]   /   [岗位]",
+              "color": "#362355",
               "bold": true
             }
-          ]
+          ],
+          "title": "h1"
         },
         {
-          "id": "3288ab17-174e-46d6-919c-871f7018dc88",
           "type": "paragraph",
+          "id": "047f872a-1b6b-525b-b6fc-a2b2226ba612",
           "children": [
             {
-              "text": "[邮箱]    ·    [电话]"
+              "text": "[邮箱]    ·    [电话]",
+              "color": "#6944C2",
+              "fontSize": 15
             }
           ]
         },
         {
-          "id": "a11d6e48-5632-485b-b41e-28bb76074c44",
           "type": "paragraph",
+          "id": "782f20da-bd3f-5081-a227-a588cef23b4c",
           "children": [
             {
-              "text": "01   个人简介",
-              "bold": true
+              "text": " 01 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  个人简介",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "df55b566-3329-5bcf-a83d-4f799000c049",
+          "children": [
+            {
+              "text": "优势   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "1fd156a7-7082-446e-8625-a4a8b1c4f63f",
           "type": "paragraph",
+          "id": "2efc1863-427a-5888-8443-8b5d7f31fb9b",
           "children": [
             {
-              "text": "•  [优势]"
+              "text": "工作经历   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "d6034cdf-b698-4eea-b299-1710dd45aa8f",
           "type": "paragraph",
+          "id": "9e26daad-3992-5121-a76b-993cf8054dad",
           "children": [
             {
-              "text": "•  [工作经历]"
+              "text": " 02 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  工作经历",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "e2f01f32-85da-5a44-bbda-f6dcb2278882",
+          "children": [
+            {
+              "text": " 具体事例 ",
+              "bold": true,
+              "backgroundColor": "#EEE8FF",
+              "color": "#6944C2",
+              "fontSize": 14
+            },
+            {
+              "text": "   将每周对账时间从 3 小时缩短至 40 分钟。",
+              "color": "#40526D",
+              "fontSize": 15
             }
           ]
         },
         {
-          "id": "e74b4142-9179-4de6-87e3-b2b7b53bf437",
           "type": "paragraph",
+          "id": "aef9de54-063f-5421-a7df-3b4ce70e3a5d",
           "children": [
             {
-              "text": "02   工作经历",
-              "bold": true
+              "text": "[公司]     [岗位]     [起止日期]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "82148fda-8719-4067-9169-684ac6d53278",
           "type": "paragraph",
+          "id": "2a925333-56c9-51f9-a70b-7f05f12d7765",
           "children": [
             {
-              "text": "具体事例  ·  将每周对账时间从 3 小时缩短至 40 分钟。"
+              "text": "主要职责   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "c18b711c-8022-4db7-8478-bdd60c0bab4e",
           "type": "paragraph",
+          "id": "96d0d3ca-6210-51d3-a60b-7459c255cdc8",
           "children": [
             {
-              "text": "•  [公司]     [岗位]     [起止日期]"
+              "text": "量化成果   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "f76ef579-979c-400e-a17d-57fac313f7fe",
           "type": "paragraph",
+          "id": "0ab58a26-44cc-53a7-8414-f5a1a8121aeb",
           "children": [
             {
-              "text": "•  [主要职责]"
+              "text": " 03 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  项目名称",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "092ce281-b96f-556f-aea1-f009ea7dc0d4",
+          "children": [
+            {
+              "text": "[项目名称]     [岗位]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "e97fa484-0a9c-42a7-8646-57133b18f55a",
           "type": "paragraph",
+          "id": "5f850173-c21d-5102-b628-8cf09fb15db5",
           "children": [
             {
-              "text": "•  [量化成果]"
+              "text": "问题   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "6a20c4a9-c952-435e-9bc5-de31de0167e8",
           "type": "paragraph",
+          "id": "583650e7-bdc9-50cf-8d02-4eb369385934",
           "children": [
             {
-              "text": "03   项目名称",
-              "bold": true
+              "text": "具体行动   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "084d964f-6b26-4070-8642-9a0409a34482",
           "type": "paragraph",
+          "id": "aa3f3c71-cb53-5866-9648-1da3282bf77f",
           "children": [
             {
-              "text": "•  [项目名称]     [岗位]"
+              "text": "[量化成果]     [作品集]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "1fc07ae0-2ee3-40ca-a4fb-52ef95648599",
           "type": "paragraph",
+          "id": "e4ea51c3-1b61-5f5d-a009-6ce77d7e0c76",
           "children": [
             {
-              "text": "•  [问题]"
+              "text": " 04 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  教育背景",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "e502cb90-3beb-5553-9ca5-9d8500308d37",
+          "children": [
+            {
+              "text": "[学校]     [专业]     [学位]     [起止日期]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "9547550b-27c1-451a-9642-99b19cdfa35c",
           "type": "paragraph",
+          "id": "41064731-e7ac-54f9-b5a2-5a7d0d5ecb3a",
           "children": [
             {
-              "text": "•  [具体行动]"
+              "text": " 05 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  技能",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "b75f08a4-e3a5-5606-baec-0d388368f672",
+          "children": [
+            {
+              "text": "[技能]     [熟练程度]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "88442fce-17fc-4fe7-a65c-660678f8dd7f",
           "type": "paragraph",
+          "id": "139b7675-cf08-5e9c-9f5e-944f1453620d",
           "children": [
             {
-              "text": "•  [量化成果]     [作品集]"
-            }
-          ]
-        },
-        {
-          "id": "e5a4c3c2-b820-492a-ae12-230305f50dfc",
-          "type": "paragraph",
-          "children": [
+              "text": "具体事例   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
             {
-              "text": "04   教育背景",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "5b55ad57-6d4f-4ace-9944-c338e976cdb8",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [学校]     [专业]     [学位]     [起止日期]"
-            }
-          ]
-        },
-        {
-          "id": "00e00d57-9a92-44d3-a801-3176f8d03cef",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "05   技能",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "122bb827-5cb5-4375-999b-8ed01cc17606",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [技能]     [熟练程度]"
-            }
-          ]
-        },
-        {
-          "id": "cef94aca-69fc-41f3-97c5-bcfb9329fa7b",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [具体事例]"
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         }

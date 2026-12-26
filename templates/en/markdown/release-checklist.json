@@ -3,12 +3,12 @@
   "templates": [
     {
       "id": "a152106f-3902-42c9-b369-651fa4905ea4",
-      "edition": 1,
+      "edition": 2,
       "format": "markdown",
       "title": "Release checklist",
       "category": "Product & engineering",
       "summary": "Check readiness, rollback triggers and post-release signals.",
-      "content": "# Release checklist\n\n[Project name]  ·  [Version]  ·  [Owner]\n\n## Scope\n\n- [What changes]\n- [Environment]\n- [Effective date]\n\n## Before release\n\n- [ ] Approval recorded\n- [ ] Backup and restore tested\n- [ ] Core flows tested\n\n## Steps\n\n| Time | Action | Owner | Outcome |\n| --- | --- | --- | --- |\n|   |   |   |   |\n|   |   |   |   |\n|   |   |   |   |\n\n## Rollback plan\n\n> Example  ·  Pause rollout if errors exceed 1% for five consecutive minutes.\n\n- [Trigger]\n- [Fallback] · [Owner]\n- [Verification method]\n\n## After release\n\n- [ ] Core flows tested\n- [ ] Error rate and latency checked\n- [ ] Stakeholders notified\n"
+      "content": "# Release checklist\n\n> **Product & engineering**  ·  Check readiness, rollback triggers and post-release signals.\n\n[Project name]  ·  [Version]  ·  [Owner]\n\n## 01　Scope\n\n- **What changes**　…\n- **Environment**　…\n- **Effective date**　…\n\n## 02　Before release\n\n- [ ] Approval recorded\n- [ ] Backup and restore tested\n- [ ] Core flows tested\n\n## 03　Steps\n\n| Time | Action | Owner | Outcome |\n| --- | --- | --- | --- |\n| 09:00 | Backup and restore tested | A | Done |\n|   |   |   |   |\n|   |   |   |   |\n\n## 04　Rollback plan\n\n> **Example**　Pause rollout if errors exceed 1% for five consecutive minutes.\n\n- **Trigger**　…\n- [Fallback] · [Owner]\n- **Verification method**　…\n\n## 05　After release\n\n- [ ] Core flows tested\n- [ ] Error rate and latency checked\n- [ ] Stakeholders notified\n"
     }
   ]
 }

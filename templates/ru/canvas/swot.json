@@ -3,7 +3,7 @@
   "templates": [
     {
       "id": "0f57fb07-27b8-4fec-b200-5b5a6ddd910d",
-      "edition": 1,
+      "edition": 2,
       "format": "canvas",
       "title": "SWOT-анализ",
       "category": "Управление проектами",
@@ -14,206 +14,394 @@
         "scene": {
           "children": [
             {
-              "id": "81f3bd0c-abd4-47f9-8e21-d4a980444aad",
+              "id": "82f2db3a-1ce3-5c49-a817-3b6d012c6146",
+              "tag": "Rect",
+              "x": 96,
+              "y": 79,
+              "width": 7,
+              "height": 58,
+              "fill": "#0D393C",
+              "cornerRadius": 3
+            },
+            {
+              "id": "588f8377-91e6-58a4-9244-8b3d278dbb23",
               "tag": "Text",
-              "x": 98,
-              "y": 73,
+              "x": 120,
+              "y": 72,
               "text": "SWOT-анализ",
-              "fontSize": 32,
-              "fill": "#19334B"
+              "fontSize": 30,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "5c541ead-a850-4317-9429-361267f3089d",
+              "id": "90b1218a-4387-5d6e-8510-dcce52f1788f",
               "tag": "Text",
-              "x": 98,
-              "y": 117,
+              "x": 120,
+              "y": 114,
               "text": "Разделите внутренние факторы и внешние возможности и угрозы.",
-              "fontSize": 17,
-              "fill": "#42566A"
+              "fontSize": 16,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "7e92705e-1269-466f-8a6c-5bcee62fd452",
+              "id": "696d6dd1-b353-5cc0-97a4-583bedaa8f6b",
               "tag": "Rect",
-              "x": 98,
-              "y": 173,
-              "width": 447,
-              "height": 222,
-              "fill": "#E3F3ED",
+              "x": 96,
+              "y": 164,
+              "width": 448,
+              "height": 217,
+              "fill": "#E5EDFE",
               "cornerRadius": 15
             },
             {
-              "id": "3e45a76b-e9db-4f20-a80d-f46a3cce0ac7",
-              "tag": "Text",
-              "x": 120,
-              "y": 193,
-              "text": "01   /   Внутри",
-              "fontSize": 16,
-              "fill": "#19334B"
+              "id": "e19094d4-f7d3-5e69-8c5c-4db4ed4503fe",
+              "tag": "Rect",
+              "x": 114,
+              "y": 184,
+              "width": 40,
+              "height": 26,
+              "fill": "#315DC4",
+              "cornerRadius": 6
             },
             {
-              "id": "7c372cfa-c8d3-4604-b3b6-e9cfd4bf2f93",
+              "id": "9cf15898-a2af-568d-bb9a-5ec75aa0d5e5",
               "tag": "Text",
-              "x": 120,
-              "y": 227,
+              "x": 122,
+              "y": 188,
+              "text": "01",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "1f44e7da-c783-5989-b44a-0ebe677baea3",
+              "tag": "Text",
+              "x": 168,
+              "y": 187,
+              "text": "Внутри",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#315DC4"
+            },
+            {
+              "id": "2b4200ce-d358-56a6-acf6-9b44678a6530",
+              "tag": "Text",
+              "x": 116,
+              "y": 221,
               "text": "Сильные стороны",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "e9a21c16-ccff-4d31-b0c4-613dcf66921b",
+              "id": "8681f7df-dfee-53ba-857a-1edcf49a7810",
+              "tag": "Rect",
+              "x": 115,
+              "y": 267,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "c624154d-e07c-5925-aaa8-2e682222f14c",
               "tag": "Text",
-              "x": 120,
-              "y": 288,
+              "x": 128,
+              "y": 277,
               "text": "[Данные или пример]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "f1bb0d9e-e1aa-400e-9fd0-2c6c58d46b22",
+              "id": "1e3db8c0-b9fe-59e6-b170-55b454abb552",
+              "tag": "Rect",
+              "x": 115,
+              "y": 319,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "b5381e87-9303-565c-9d5e-b461dff7d825",
               "tag": "Text",
-              "x": 120,
-              "y": 335,
+              "x": 128,
+              "y": 329,
               "text": "[Что сохранить]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "323c3554-4421-47e6-be6d-805dc4c4dcdb",
+              "id": "c02dfd43-f5cc-5174-93df-149c3b6be210",
               "tag": "Rect",
-              "x": 561,
-              "y": 173,
-              "width": 447,
-              "height": 222,
-              "fill": "#FFF1D6",
+              "x": 558,
+              "y": 164,
+              "width": 448,
+              "height": 217,
+              "fill": "#F5E9FF",
               "cornerRadius": 15
             },
             {
-              "id": "0632126a-af89-46bb-9cf5-782595fa5fdc",
-              "tag": "Text",
-              "x": 583,
-              "y": 193,
-              "text": "02   /   Внутри",
-              "fontSize": 16,
-              "fill": "#19334B"
+              "id": "39b26c38-6fd8-53ba-b707-5b5321b7eb3d",
+              "tag": "Rect",
+              "x": 576,
+              "y": 184,
+              "width": 40,
+              "height": 26,
+              "fill": "#8649BD",
+              "cornerRadius": 6
             },
             {
-              "id": "3b544f31-1151-4151-93fd-4f3fef9c0d9e",
+              "id": "db292688-86c6-516e-b793-560aa275a108",
               "tag": "Text",
-              "x": 583,
-              "y": 227,
+              "x": 584,
+              "y": 188,
+              "text": "02",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "83700c32-e52a-5fba-b997-9d3a571f98f6",
+              "tag": "Text",
+              "x": 630,
+              "y": 187,
+              "text": "Внутри",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#8649BD"
+            },
+            {
+              "id": "1f7e094f-c103-5d4d-88fe-76053669855a",
+              "tag": "Text",
+              "x": 578,
+              "y": 221,
               "text": "Слабые стороны",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "e52a94cb-9069-4f4b-b0cf-66045b590942",
+              "id": "31ec1a18-19b4-5ad0-be23-871a281126be",
+              "tag": "Rect",
+              "x": 577,
+              "y": 267,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "45b75d5d-5886-52b9-afae-4f04c51d2c91",
               "tag": "Text",
-              "x": 583,
-              "y": 288,
+              "x": 590,
+              "y": 277,
               "text": "[Причина]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "8502439e-1359-4df8-aca0-c9267084b305",
+              "id": "3091da36-c394-5756-befa-425b55cd71e3",
+              "tag": "Rect",
+              "x": 577,
+              "y": 319,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "813fcc5a-3d42-5f8f-948e-95afb0092324",
               "tag": "Text",
-              "x": 583,
-              "y": 335,
+              "x": 590,
+              "y": 329,
               "text": "[Что улучшить]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "29cfb6d5-a6a6-4673-ae53-8b49af897aa2",
+              "id": "ce6504c7-fd55-5851-83c6-0f92387bc0bb",
               "tag": "Rect",
-              "x": 98,
-              "y": 411,
-              "width": 447,
-              "height": 222,
-              "fill": "#E4ECFF",
+              "x": 96,
+              "y": 395,
+              "width": 448,
+              "height": 217,
+              "fill": "#DFF4EA",
               "cornerRadius": 15
             },
             {
-              "id": "6786ea38-612b-4d1a-af8b-47486c466a81",
-              "tag": "Text",
-              "x": 120,
-              "y": 431,
-              "text": "03   /   Извне",
-              "fontSize": 16,
-              "fill": "#19334B"
+              "id": "302d5917-81e3-5a4d-835b-d25215beb631",
+              "tag": "Rect",
+              "x": 114,
+              "y": 415,
+              "width": 40,
+              "height": 26,
+              "fill": "#0A725D",
+              "cornerRadius": 6
             },
             {
-              "id": "afd2b040-b93a-4794-951c-465634ce03ff",
+              "id": "e344b736-e95b-5175-b76d-d671bd08a366",
               "tag": "Text",
-              "x": 120,
-              "y": 465,
+              "x": 122,
+              "y": 419,
+              "text": "03",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "d66a63f9-b0f5-5f0a-afbd-5851e5d14240",
+              "tag": "Text",
+              "x": 168,
+              "y": 418,
+              "text": "Извне",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0A725D"
+            },
+            {
+              "id": "20c2a0a3-cf84-55b8-9a3d-2085e30a677e",
+              "tag": "Text",
+              "x": 116,
+              "y": 452,
               "text": "Возможности",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "becdb1cd-50af-4c0c-9fba-c1bfcf701265",
-              "tag": "Text",
-              "x": 120,
-              "y": 526,
-              "text": "[Тревожный сигнал]",
-              "fontSize": 20,
-              "fill": "#19334B"
-            },
-            {
-              "id": "be4df230-7c8a-427b-93ff-15fabe152946",
-              "tag": "Text",
-              "x": 120,
-              "y": 573,
-              "text": "[Применение]",
-              "fontSize": 20,
-              "fill": "#19334B"
-            },
-            {
-              "id": "c9f7837f-952a-4f3f-a2e9-5d562b7f6997",
+              "id": "c3b891db-b8bc-563e-84c5-d326089d39e7",
               "tag": "Rect",
-              "x": 561,
-              "y": 411,
-              "width": 447,
-              "height": 222,
-              "fill": "#F9E6EA",
+              "x": 115,
+              "y": 498,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "bc94574f-daca-5e26-93cd-1ed8bff1657a",
+              "tag": "Text",
+              "x": 128,
+              "y": 508,
+              "text": "[Тревожный сигнал]",
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
+            },
+            {
+              "id": "15844466-d70a-55cf-8bbb-c1c7801b266d",
+              "tag": "Rect",
+              "x": 115,
+              "y": 550,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "e0ac3668-9632-553f-b460-de866e68aeea",
+              "tag": "Text",
+              "x": 128,
+              "y": 560,
+              "text": "[Применение]",
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
+            },
+            {
+              "id": "801e19d6-e26b-5451-a8ad-1db0890e2933",
+              "tag": "Rect",
+              "x": 558,
+              "y": 395,
+              "width": 448,
+              "height": 217,
+              "fill": "#FFF0D9",
               "cornerRadius": 15
             },
             {
-              "id": "35f6323c-d7fb-4bcf-9790-e1a84a0f8f58",
+              "id": "4353cb2c-d0f7-5d99-848c-9aa73f0ccd67",
+              "tag": "Rect",
+              "x": 576,
+              "y": 415,
+              "width": 40,
+              "height": 26,
+              "fill": "#A95512",
+              "cornerRadius": 6
+            },
+            {
+              "id": "46f31811-c68f-55fb-8e7f-f4d04eb5c197",
               "tag": "Text",
-              "x": 583,
-              "y": 431,
-              "text": "04   /   Извне",
+              "x": 584,
+              "y": 419,
+              "text": "04",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "fe289a68-4089-5dbe-9eda-e4dadd01284a",
+              "tag": "Text",
+              "x": 630,
+              "y": 418,
+              "text": "Извне",
               "fontSize": 16,
-              "fill": "#19334B"
+              "fontWeight": 700,
+              "fill": "#A95512"
             },
             {
-              "id": "2be8b963-0ec5-4282-a7af-386b8f2af25e",
+              "id": "31dafd4d-8c04-5e27-80ac-dbaf4a5647f9",
               "tag": "Text",
-              "x": 583,
-              "y": 465,
+              "x": 578,
+              "y": 452,
               "text": "Угрозы",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "a685d491-7ecf-4461-9599-de2651e30b5b",
+              "id": "d86e2be7-e3b2-5646-bf2e-7b53e2ee6446",
+              "tag": "Rect",
+              "x": 577,
+              "y": 498,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "c89ac404-89fe-5e71-8fd1-f7a13f56633b",
               "tag": "Text",
-              "x": 583,
-              "y": 526,
+              "x": 590,
+              "y": 508,
               "text": "[Масштаб последствий]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "6b10ed27-6196-48e0-b20c-9ec279a2279b",
+              "id": "e4a74e1e-b4b6-52d6-8b4e-d5da320cd9b1",
+              "tag": "Rect",
+              "x": 577,
+              "y": 550,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "2f655e15-2c8a-525f-9858-1a1b46047929",
               "tag": "Text",
-              "x": 583,
-              "y": 573,
+              "x": 590,
+              "y": 560,
               "text": "[Запасной вариант]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             }
           ]
         }

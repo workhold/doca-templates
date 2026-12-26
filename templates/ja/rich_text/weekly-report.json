@@ -3,113 +3,502 @@
   "templates": [
     {
       "id": "d4d95f68-dfa6-4d6a-9380-af1166c31a40",
-      "edition": 1,
+      "edition": 2,
       "format": "rich_text",
       "title": "プロジェクト週報",
       "category": "プロジェクト管理",
       "summary": "進捗と確認結果、リスク、翌週の予定を共有します。",
       "content": [
         {
-          "id": "2ebc6fe1-afbe-479a-9087-d59a2d01f6c0",
           "type": "paragraph",
+          "id": "af3af0d2-f96e-5d21-ac03-63c1d641a29c",
+          "children": [
+            {
+              "text": "  プロジェクト管理  ",
+              "color": "#265CDE",
+              "backgroundColor": "#DFEBFF",
+              "bold": true,
+              "fontSize": 13
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "23a12276-761c-5181-b45c-4e0fec354100",
           "children": [
             {
               "text": "プロジェクト週報",
+              "color": "#16345C",
               "bold": true
             }
-          ]
+          ],
+          "title": "h1"
         },
         {
-          "id": "2e9b56f6-c1b6-49ad-ad3c-da83f59f9ad1",
           "type": "paragraph",
+          "id": "83ee88d7-aa97-5014-b271-6a71d1c3e049",
           "children": [
             {
-              "text": "プロジェクト名［名称］　対象期間［開始日～終了日］　担当者［氏名］"
+              "text": "プロジェクト名［名称］　対象期間［開始日～終了日］　担当者［氏名］",
+              "color": "#265CDE",
+              "bold": true,
+              "fontSize": 14
             }
           ]
         },
         {
-          "id": "a41811fa-5b5a-4d7e-89a7-3de7a466dfb9",
           "type": "paragraph",
+          "id": "e71d53e6-08ae-5f1c-b332-0784545f2033",
           "children": [
             {
-              "text": "今週のまとめ",
-              "bold": true
+              "text": "進捗と確認結果、リスク、翌週の予定を共有します。",
+              "italic": true,
+              "color": "#546481",
+              "fontSize": 15
+            }
+          ],
+          "quote": true
+        },
+        {
+          "type": "paragraph",
+          "id": "782150d1-cbfe-5bf1-8ffb-015ab8fc465e",
+          "children": [
+            {
+              "text": " 01 ",
+              "color": "#265CDE",
+              "backgroundColor": "#DFEBFF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  今週のまとめ",
+              "bold": true,
+              "color": "#16345C"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "7bba3385-13a5-5105-b2dc-9ec327bdc515",
+          "children": [
+            {
+              "text": " 80% ",
+              "bold": true,
+              "color": "#265CDE",
+              "backgroundColor": "#DFEBFF",
+              "fontSize": 18
+            },
+            {
+              "text": "  順調に進行中。10人中8人が完了。",
+              "color": "#16345C"
             }
           ]
         },
         {
-          "id": "88abedf0-0145-4820-ac99-b43ed843c01b",
           "type": "paragraph",
+          "id": "48027838-40af-594d-8d1a-5b6c719e3969",
           "children": [
             {
-              "text": "計画どおりに進んでいるか、特に注意すべき変化は何かを一文でまとめます。"
+              "text": "計画どおりに進んでいるか、特に注意すべき変化は何かを一文でまとめます。",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "11c5ef32-2d65-4dc9-a788-465fdd4408a4",
           "type": "paragraph",
+          "id": "0d436883-f5d8-5f1b-b86b-54d85e2253ce",
           "children": [
             {
-              "text": "成果物と確認結果",
-              "bold": true
+              "text": " 02 ",
+              "color": "#265CDE",
+              "backgroundColor": "#DFEBFF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  成果物と確認結果",
+              "bold": true,
+              "color": "#16345C"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "table",
+          "id": "8fa53150-9efa-5930-b807-77796553d1b7",
+          "children": [
+            {
+              "id": "1b78ae11-1896-5390-bd6f-7afc46bdca98",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "c476676c-4c8c-55d2-9a8f-59095eab7c2f",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "87492e22-9360-5cb5-82f7-edd55f1562d1",
+                      "children": [
+                        {
+                          "text": "成果物",
+                          "color": "#16345C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "3cdf8f26-1eea-52e5-aa0b-973161b3d185",
+                  "rowId": "1b78ae11-1896-5390-bd6f-7afc46bdca98",
+                  "backgroundColor": "#DFEBFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "8c246c96-47d2-5f4e-9906-e7cb1e71566e",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "4db623e2-ea6a-5025-a22d-7036df8fedc3",
+                      "children": [
+                        {
+                          "text": "担当者",
+                          "color": "#16345C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "8ab672c9-453f-5623-89e1-09daa6659bf9",
+                  "rowId": "1b78ae11-1896-5390-bd6f-7afc46bdca98",
+                  "backgroundColor": "#DFEBFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "c5c2525e-1796-5c4b-8179-204597335cd7",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "fe9c2045-637f-585a-b2ff-c069e00ac560",
+                      "children": [
+                        {
+                          "text": "目標値",
+                          "color": "#16345C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "e7c5e754-3c34-5076-9c92-5b5ca45d2416",
+                  "rowId": "1b78ae11-1896-5390-bd6f-7afc46bdca98",
+                  "backgroundColor": "#DFEBFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "934650af-6978-5460-b291-e6d87dcf2564",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "6b4de919-7dcf-5612-857c-0e7f59533aee",
+                      "children": [
+                        {
+                          "text": "実績値",
+                          "color": "#16345C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "72a15166-d34b-5fec-9f26-eb40265f2768",
+                  "rowId": "1b78ae11-1896-5390-bd6f-7afc46bdca98",
+                  "backgroundColor": "#DFEBFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "36d254a4-6523-5aea-9ff1-75c058d90ca6",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "783ede1d-0973-5a09-826a-ebd459fbab08",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "7ec82c3d-0e26-562a-9c1a-88ad37d899c5",
+                      "children": [
+                        {
+                          "text": "新規ユーザーガイド",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "3cdf8f26-1eea-52e5-aa0b-973161b3d185",
+                  "rowId": "36d254a4-6523-5aea-9ff1-75c058d90ca6",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "9b92404d-c5ef-5482-adc6-94561f32b637",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "2aa7f642-1550-5607-bc36-4ed5a0788d97",
+                      "children": [
+                        {
+                          "text": "[A]",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "8ab672c9-453f-5623-89e1-09daa6659bf9",
+                  "rowId": "36d254a4-6523-5aea-9ff1-75c058d90ca6",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "8f5e6d2d-4ee0-5256-aae9-1065d0173907",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "237ac063-1862-5435-ac1b-76f915b74502",
+                      "children": [
+                        {
+                          "text": "10",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "e7c5e754-3c34-5076-9c92-5b5ca45d2416",
+                  "rowId": "36d254a4-6523-5aea-9ff1-75c058d90ca6",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "9ee5adcd-5a00-557b-afe7-747036eb609e",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "c74184e3-104d-51cc-8bfe-36258b4c07b5",
+                      "children": [
+                        {
+                          "text": "8",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "72a15166-d34b-5fec-9f26-eb40265f2768",
+                  "rowId": "36d254a4-6523-5aea-9ff1-75c058d90ca6",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "3ace271a-ea16-5bbd-891a-b99c185a18c9",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "9071ab48-0387-5f86-9f41-cb8c755dac98",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "0ab38077-f5c1-5e0f-8cfe-96dcc29c1bef",
+                      "children": [
+                        {
+                          "text": "デモ",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "3cdf8f26-1eea-52e5-aa0b-973161b3d185",
+                  "rowId": "3ace271a-ea16-5bbd-891a-b99c185a18c9",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "5b4de7c6-5209-569f-90d8-fb259d4170f6",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "68c554e8-6e15-54e2-a469-ebc41be0c74a",
+                      "children": [
+                        {
+                          "text": "[B]",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "8ab672c9-453f-5623-89e1-09daa6659bf9",
+                  "rowId": "3ace271a-ea16-5bbd-891a-b99c185a18c9",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "633aa4e1-09a4-56ab-999f-a2db45cba070",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "1a64ba38-4e05-51a3-974a-10103c28c258",
+                      "children": [
+                        {
+                          "text": "2",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "e7c5e754-3c34-5076-9c92-5b5ca45d2416",
+                  "rowId": "3ace271a-ea16-5bbd-891a-b99c185a18c9",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "242e8bdb-e072-5205-bc36-7b5a8a61c8a6",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "2d15a46b-c7e1-51db-90c8-7e60a99ba5d9",
+                      "children": [
+                        {
+                          "text": "2",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "72a15166-d34b-5fec-9f26-eb40265f2768",
+                  "rowId": "3ace271a-ea16-5bbd-891a-b99c185a18c9",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "3cdf8f26-1eea-52e5-aa0b-973161b3d185",
+              "width": 240
+            },
+            {
+              "id": "8ab672c9-453f-5623-89e1-09daa6659bf9",
+              "width": 120
+            },
+            {
+              "id": "e7c5e754-3c34-5076-9c92-5b5ca45d2416",
+              "width": 120
+            },
+            {
+              "id": "72a15166-d34b-5fec-9f26-eb40265f2768",
+              "width": 120
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "7088f70b-ae87-5ef5-b4b9-1c37b414ddf3",
+          "children": [
+            {
+              "text": "確認者［氏名］　指摘と改善点［記録］",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "4e41501d-0f43-48fd-85a6-9fc0d3c5b5b0",
           "type": "paragraph",
+          "id": "f019eec5-809f-5e2c-9704-7e732fcd60d6",
           "children": [
             {
-              "text": "成果物［内容］　目標［数値］　実績［数値］"
+              "text": " 03 ",
+              "color": "#265CDE",
+              "backgroundColor": "#DFEBFF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  リスクと依頼事項",
+              "bold": true,
+              "color": "#16345C"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "e35b6066-92ad-5ab7-80b4-0980549491fd",
+          "children": [
+            {
+              "text": "［リスク］が［節目］に影響する可能性があります。［決裁者］は［日付］までに［対応案］をご確認ください。",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "f696c874-9029-4e9e-a538-562916800dae",
           "type": "paragraph",
+          "id": "dbda4126-65f3-53e2-9bcd-d693c35523d9",
           "children": [
             {
-              "text": "確認者［氏名］　指摘と改善点［記録］"
+              "text": " 04 ",
+              "color": "#265CDE",
+              "backgroundColor": "#DFEBFF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  来週の予定",
+              "bold": true,
+              "color": "#16345C"
             }
-          ]
+          ],
+          "title": "h2"
         },
         {
-          "id": "78d1d8b0-2839-43f6-9713-613b889e4a55",
           "type": "paragraph",
+          "id": "53f6edda-a5e4-5f35-b97d-90e9f57de8ee",
           "children": [
             {
-              "text": "リスクと依頼事項",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "bd7b645f-dad7-4799-a594-7235fd0dae7c",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "［リスク］が［節目］に影響する可能性があります。［決裁者］は［日付］までに［対応案］をご確認ください。"
-            }
-          ]
-        },
-        {
-          "id": "3f55141f-1174-4e72-836c-0e4b33402657",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "来週の予定",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "09c75eb2-6f9b-4801-8af7-180e0979a0b0",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "［担当者］が［日付］までに［成果物］を提出し、［確認者］が［基準］に沿って確認します。"
+              "text": "［担当者］が［日付］までに［成果物］を提出し、［確認者］が［基準］に沿って確認します。",
+              "color": "#354661"
             }
           ]
         }

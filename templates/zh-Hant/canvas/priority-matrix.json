@@ -3,7 +3,7 @@
   "templates": [
     {
       "id": "d2ed6c17-a9fb-4e22-835d-a64cc39b854d",
-      "edition": 1,
+      "edition": 2,
       "format": "canvas",
       "title": "時間管理四象限",
       "category": "個人生活",
@@ -14,206 +14,394 @@
         "scene": {
           "children": [
             {
-              "id": "ad29b41d-d779-4672-a68e-2cd74721366f",
+              "id": "7136fd01-af17-5f17-956e-a3d6cde66e94",
+              "tag": "Rect",
+              "x": 96,
+              "y": 79,
+              "width": 7,
+              "height": 58,
+              "fill": "#0D393C",
+              "cornerRadius": 3
+            },
+            {
+              "id": "c5c6ed52-72db-5b5f-af2a-a9d13e0c26e3",
               "tag": "Text",
-              "x": 98,
-              "y": 73,
+              "x": 120,
+              "y": 72,
               "text": "時間管理四象限",
-              "fontSize": 32,
-              "fill": "#19334B"
+              "fontSize": 30,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "334fc2cc-1fe9-465e-8c83-0b548da71299",
+              "id": "366f07d9-6a14-59d1-9c39-f3fe2bf74777",
               "tag": "Text",
-              "x": 98,
-              "y": 117,
+              "x": 120,
+              "y": 114,
               "text": "從重要性和緊急程度判斷立即處理、排期、委派或取消。",
-              "fontSize": 17,
-              "fill": "#42566A"
+              "fontSize": 16,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "123ad5c8-a576-4b48-bc65-d71e0ca42dfe",
+              "id": "caa134f8-69b4-58ab-a4cb-db19600b8b25",
               "tag": "Rect",
-              "x": 98,
-              "y": 173,
-              "width": 447,
-              "height": 222,
-              "fill": "#E3F3ED",
+              "x": 96,
+              "y": 164,
+              "width": 448,
+              "height": 217,
+              "fill": "#E5EDFE",
               "cornerRadius": 15
             },
             {
-              "id": "955b1f94-6c41-40c1-91db-bf17c0d791e9",
-              "tag": "Text",
-              "x": 120,
-              "y": 193,
-              "text": "01   /   重要且緊急",
-              "fontSize": 16,
-              "fill": "#19334B"
+              "id": "58045489-edab-5c3b-9b11-27fd3ddf4647",
+              "tag": "Rect",
+              "x": 114,
+              "y": 184,
+              "width": 40,
+              "height": 26,
+              "fill": "#315DC4",
+              "cornerRadius": 6
             },
             {
-              "id": "2dc47572-f179-4126-a498-94dabb92299c",
+              "id": "7eb10c2f-b856-5dc9-b77e-5442f335b168",
               "tag": "Text",
-              "x": 120,
-              "y": 227,
+              "x": 122,
+              "y": 188,
+              "text": "01",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "c5edd489-1993-5f8c-9552-87fb84d47476",
+              "tag": "Text",
+              "x": 168,
+              "y": 187,
+              "text": "重要且緊急",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#315DC4"
+            },
+            {
+              "id": "26bec9db-2d76-5365-a7e5-bc9c151574ff",
+              "tag": "Text",
+              "x": 116,
+              "y": 221,
               "text": "立即處理",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "f1b03dbf-ebe6-481d-a85d-672c3cb7af4f",
+              "id": "81da79f5-e1fb-585a-9970-8caf6a62c6ea",
+              "tag": "Rect",
+              "x": 115,
+              "y": 267,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "4838ac27-1c26-57d2-a252-ae2f7bf1cab9",
               "tag": "Text",
-              "x": 120,
-              "y": 288,
+              "x": 128,
+              "y": 277,
               "text": "[任務]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "9e84da55-2296-47a8-bf90-64bddf1f40ef",
+              "id": "7ffc2016-c5cb-5c27-aa5a-624f5cda9505",
+              "tag": "Rect",
+              "x": 115,
+              "y": 319,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "2aa069fb-7a75-5145-91f8-9365581e1a64",
               "tag": "Text",
-              "x": 120,
-              "y": 335,
+              "x": 128,
+              "y": 329,
               "text": "[截止日期]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "2f51532d-27b4-43c0-8a9a-6ac790346862",
+              "id": "28105dc9-b3f1-5120-85d4-7ba407ebc721",
               "tag": "Rect",
-              "x": 561,
-              "y": 173,
-              "width": 447,
-              "height": 222,
-              "fill": "#FFF1D6",
+              "x": 558,
+              "y": 164,
+              "width": 448,
+              "height": 217,
+              "fill": "#F5E9FF",
               "cornerRadius": 15
             },
             {
-              "id": "e139f80b-118e-4526-aa36-2bcb40e4ae6b",
-              "tag": "Text",
-              "x": 583,
-              "y": 193,
-              "text": "02   /   重要不緊急",
-              "fontSize": 16,
-              "fill": "#19334B"
+              "id": "78cfa29f-3b06-5db4-8d39-579b5f546b5a",
+              "tag": "Rect",
+              "x": 576,
+              "y": 184,
+              "width": 40,
+              "height": 26,
+              "fill": "#8649BD",
+              "cornerRadius": 6
             },
             {
-              "id": "f01c687f-d28d-470a-a336-538a9932bb97",
+              "id": "9cbcc63f-af5a-5e2d-9b0e-03f87b8dae75",
               "tag": "Text",
-              "x": 583,
-              "y": 227,
+              "x": 584,
+              "y": 188,
+              "text": "02",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "0e4ab1ee-d4ad-5371-a987-12aae0b516c8",
+              "tag": "Text",
+              "x": 630,
+              "y": 187,
+              "text": "重要不緊急",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#8649BD"
+            },
+            {
+              "id": "c282f37d-c1e4-5377-8f5a-e22d7cb9edc6",
+              "tag": "Text",
+              "x": 578,
+              "y": 221,
               "text": "安排時間",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "595897ee-4b92-4b84-b84b-819ad7373ba6",
+              "id": "f9e7375f-9862-5d34-a7ff-f1fbe9eabafa",
+              "tag": "Rect",
+              "x": 577,
+              "y": 267,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "c0410ff2-f0f4-588a-8636-bdd3cfc20741",
               "tag": "Text",
-              "x": 583,
-              "y": 288,
+              "x": 590,
+              "y": 277,
               "text": "[任務]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "579cf580-44b4-44e8-bc19-3467d00b3b29",
+              "id": "be862ca4-0c35-5fc5-acc2-9df659b3e229",
+              "tag": "Rect",
+              "x": 577,
+              "y": 319,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "5792cbdf-e745-594a-94d7-43d58f635932",
               "tag": "Text",
-              "x": 583,
-              "y": 335,
+              "x": 590,
+              "y": 329,
               "text": "[時間]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "7710a61a-5857-4066-9c72-13a3af3ba957",
+              "id": "b6968be7-a4b5-528c-ab9c-8638ad86923b",
               "tag": "Rect",
-              "x": 98,
-              "y": 411,
-              "width": 447,
-              "height": 222,
-              "fill": "#E4ECFF",
+              "x": 96,
+              "y": 395,
+              "width": 448,
+              "height": 217,
+              "fill": "#DFF4EA",
               "cornerRadius": 15
             },
             {
-              "id": "27af7ebc-ebe2-45f4-add7-d01d78720774",
-              "tag": "Text",
-              "x": 120,
-              "y": 431,
-              "text": "03   /   緊急不重要",
-              "fontSize": 16,
-              "fill": "#19334B"
+              "id": "ff134496-7349-56af-b9c6-07d80d3cea5b",
+              "tag": "Rect",
+              "x": 114,
+              "y": 415,
+              "width": 40,
+              "height": 26,
+              "fill": "#0A725D",
+              "cornerRadius": 6
             },
             {
-              "id": "aafd45f3-07f7-423a-8751-1bb9ffb1cfd2",
+              "id": "f10bf230-5a06-5666-8405-bb1c630983b8",
               "tag": "Text",
-              "x": 120,
-              "y": 465,
+              "x": 122,
+              "y": 419,
+              "text": "03",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "cb7e2a87-d077-578c-b1ae-716a25f664d3",
+              "tag": "Text",
+              "x": 168,
+              "y": 418,
+              "text": "緊急不重要",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0A725D"
+            },
+            {
+              "id": "f15d9e05-acd6-5a4d-a878-c46e2798b88c",
+              "tag": "Text",
+              "x": 116,
+              "y": 452,
               "text": "委派他人",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "32f1867e-e0b0-4010-92d9-52302554e0ad",
-              "tag": "Text",
-              "x": 120,
-              "y": 526,
-              "text": "[任務]",
-              "fontSize": 20,
-              "fill": "#19334B"
-            },
-            {
-              "id": "c29cbbfb-f47b-4ca1-bb45-9a7f4814aff8",
-              "tag": "Text",
-              "x": 120,
-              "y": 573,
-              "text": "[負責人]",
-              "fontSize": 20,
-              "fill": "#19334B"
-            },
-            {
-              "id": "8861da82-f480-4e8d-bd37-0ed98e0b3ba4",
+              "id": "72f62c0f-d646-53c3-bf5b-1ed6ca5d235c",
               "tag": "Rect",
-              "x": 561,
-              "y": 411,
-              "width": 447,
-              "height": 222,
-              "fill": "#F9E6EA",
+              "x": 115,
+              "y": 498,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "5a5486d9-daf2-5737-a439-52d14cbcc813",
+              "tag": "Text",
+              "x": 128,
+              "y": 508,
+              "text": "[任務]",
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
+            },
+            {
+              "id": "86e70f8a-8af0-50ec-98bb-fc2dbcbff1b0",
+              "tag": "Rect",
+              "x": 115,
+              "y": 550,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "747ea5d5-9500-59fe-97d4-85620b9ca07d",
+              "tag": "Text",
+              "x": 128,
+              "y": 560,
+              "text": "[負責人]",
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
+            },
+            {
+              "id": "d91be16a-c53d-5a47-8cc1-f119dd8008fa",
+              "tag": "Rect",
+              "x": 558,
+              "y": 395,
+              "width": 448,
+              "height": 217,
+              "fill": "#FFF0D9",
               "cornerRadius": 15
             },
             {
-              "id": "86d26776-d3e8-4516-93e6-a428e17c1a84",
+              "id": "ae01c295-60dd-532a-9f13-859e27ca4f67",
+              "tag": "Rect",
+              "x": 576,
+              "y": 415,
+              "width": 40,
+              "height": 26,
+              "fill": "#A95512",
+              "cornerRadius": 6
+            },
+            {
+              "id": "423e5bcb-0dea-54aa-9d6f-8951d85b784d",
               "tag": "Text",
-              "x": 583,
-              "y": 431,
-              "text": "04   /   低優先順序",
+              "x": 584,
+              "y": 419,
+              "text": "04",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "83a46012-bcf1-5c63-b2ba-fe246d108527",
+              "tag": "Text",
+              "x": 630,
+              "y": 418,
+              "text": "低優先順序",
               "fontSize": 16,
-              "fill": "#19334B"
+              "fontWeight": 700,
+              "fill": "#A95512"
             },
             {
-              "id": "4f7a21ba-852a-437e-bef1-0b80a799ad58",
+              "id": "328cf9c8-8dbd-5b1a-a349-3d28e085ff23",
               "tag": "Text",
-              "x": 583,
-              "y": 465,
+              "x": 578,
+              "y": 452,
               "text": "取消或推遲",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "ef8826a0-b823-4d1a-b84f-c83ca59e2325",
+              "id": "0bc5cecc-2f81-5324-9e89-72f2bd4ee351",
+              "tag": "Rect",
+              "x": 577,
+              "y": 498,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "293b97b7-c310-540c-8eda-f1aa902f0f4b",
               "tag": "Text",
-              "x": 583,
-              "y": 526,
+              "x": 590,
+              "y": 508,
               "text": "[任務]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "fb9819bf-9eb9-4a56-bd6b-c76d77b67af3",
+              "id": "4cc693c8-7058-55ac-9c11-3a7cb7d1f75e",
+              "tag": "Rect",
+              "x": 577,
+              "y": 550,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "1cf5f744-73ac-540b-ba42-5aeb7001b3b2",
               "tag": "Text",
-              "x": 583,
-              "y": 573,
+              "x": 590,
+              "y": 560,
               "text": "[變更原因]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             }
           ]
         }

@@ -3,205 +3,300 @@
   "templates": [
     {
       "id": "35e50b2f-1eaf-41c7-9fda-bccdc1c8e654",
-      "edition": 1,
+      "edition": 2,
       "format": "rich_text",
       "title": "이력서",
       "category": "인사 및 채용",
       "summary": "지원 직무에 맞춰 행동과 성과를 수치로 보여 주세요.",
       "content": [
         {
-          "id": "a741d3a2-8a9a-407f-bafc-26062d01f03f",
           "type": "paragraph",
-          "children": [
-            {
-              "text": "이력서",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "696701be-469b-4870-ac81-00a7fde9285a",
-          "type": "paragraph",
+          "id": "9b8a8f2b-3a63-5a60-9b3c-8db3dba43ec9",
           "children": [
             {
               "text": "[이름]   /   [직무]",
+              "color": "#362355",
               "bold": true
             }
-          ]
+          ],
+          "title": "h1"
         },
         {
-          "id": "5b8174fb-77c6-430d-84e5-d7c681ddd2cb",
           "type": "paragraph",
+          "id": "b90c5fd7-2986-596c-a549-03c08a6de511",
           "children": [
             {
-              "text": "[이메일]    ·    [전화]"
+              "text": "[이메일]    ·    [전화]",
+              "color": "#6944C2",
+              "fontSize": 15
             }
           ]
         },
         {
-          "id": "6f500d41-d4cb-48a2-9f97-b459e714dcb1",
           "type": "paragraph",
+          "id": "a5ce15b8-25a8-5d54-972b-7100e8f73be1",
           "children": [
             {
-              "text": "01   자기소개",
-              "bold": true
+              "text": " 01 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  자기소개",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "b1c38d6a-a52e-55df-b814-07ac82722fdd",
+          "children": [
+            {
+              "text": "강점   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "f6d8fea4-eec4-499d-b3d6-7196b7338a67",
           "type": "paragraph",
+          "id": "9441cad9-6df8-5e67-a214-ff801842c3a7",
           "children": [
             {
-              "text": "•  [강점]"
+              "text": "경력   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "b5f46a23-f9bc-4bb9-a209-f59a6851d451",
           "type": "paragraph",
+          "id": "4f269c47-83c1-559f-b192-bb8058a2f1e7",
           "children": [
             {
-              "text": "•  [경력]"
+              "text": " 02 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  경력",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "e922c7d4-4240-5886-865a-d7ec55dc2f17",
+          "children": [
+            {
+              "text": " 구체적인 사례 ",
+              "bold": true,
+              "backgroundColor": "#EEE8FF",
+              "color": "#6944C2",
+              "fontSize": 14
+            },
+            {
+              "text": "   주간 대조 시간을 3시간에서 40분으로 줄였습니다.",
+              "color": "#40526D",
+              "fontSize": 15
             }
           ]
         },
         {
-          "id": "e674072d-ff93-475c-8e8b-9d92f963a03e",
           "type": "paragraph",
+          "id": "72b73c0d-56a5-5d33-ae43-647a8490417f",
           "children": [
             {
-              "text": "02   경력",
-              "bold": true
+              "text": "[회사]     [직무]     [기간]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "fbe375fd-d66a-4bbb-b9c1-9ed0b84daaae",
           "type": "paragraph",
+          "id": "c28142a1-b295-5c21-9a51-e287f2e2f867",
           "children": [
             {
-              "text": "구체적인 사례  ·  주간 대조 시간을 3시간에서 40분으로 줄였습니다."
+              "text": "주요 책임   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "a021bcff-76a2-40a0-87de-9837e8bddced",
           "type": "paragraph",
+          "id": "5b9818bd-9103-5197-8b36-8b5b66fc58dc",
           "children": [
             {
-              "text": "•  [회사]     [직무]     [기간]"
+              "text": "정량적 성과   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "36afbfde-64a8-4534-82b7-9c8d05fa755e",
           "type": "paragraph",
+          "id": "ebf58997-f9a7-551a-a77a-3400a6ba50d0",
           "children": [
             {
-              "text": "•  [주요 책임]"
+              "text": " 03 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  프로젝트명",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "dc4e28f2-3408-5f6f-9639-39e85b8da5b7",
+          "children": [
+            {
+              "text": "[프로젝트명]     [직무]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "228472ac-c723-486f-98d4-04a25d64e36b",
           "type": "paragraph",
+          "id": "f42cd9e1-0461-529e-9afc-b65442bab834",
           "children": [
             {
-              "text": "•  [정량적 성과]"
+              "text": "문제   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "b6052fc5-0eb9-4050-bf8c-7bed08785098",
           "type": "paragraph",
+          "id": "aab1ecf0-1479-571d-9876-fd1653da647f",
           "children": [
             {
-              "text": "03   프로젝트명",
-              "bold": true
+              "text": "실행 항목   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "dd2d8c9b-18a0-4262-a602-280f3a77fa34",
           "type": "paragraph",
+          "id": "bff08576-3c4b-546a-848f-8ce09fe43a60",
           "children": [
             {
-              "text": "•  [프로젝트명]     [직무]"
+              "text": "[정량적 성과]     [포트폴리오]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "71dafa4f-4e1c-4d52-b6a9-8165277bc227",
           "type": "paragraph",
+          "id": "cacd4b6e-7406-5a0e-a86d-14e30bab922b",
           "children": [
             {
-              "text": "•  [문제]"
+              "text": " 04 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  학력",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "a9fa99ec-54fd-597e-83dc-cf447e1b7fb6",
+          "children": [
+            {
+              "text": "[학교]     [전공]     [학위]     [기간]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "1b06d378-52d2-46ee-899b-cd2999194990",
           "type": "paragraph",
+          "id": "7bbde72e-c562-5bca-97ba-4847f2623a18",
           "children": [
             {
-              "text": "•  [실행 항목]"
+              "text": " 05 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  역량",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "d3f1a19a-8f8a-5ec7-8176-48f2ad5731f4",
+          "children": [
+            {
+              "text": "[역량]     [숙련도]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "0362b633-2918-46a0-9499-748760d6bb5b",
           "type": "paragraph",
+          "id": "72e5b724-0741-503d-a05b-0b731a8bc8d5",
           "children": [
             {
-              "text": "•  [정량적 성과]     [포트폴리오]"
-            }
-          ]
-        },
-        {
-          "id": "66947577-72de-4f8a-8301-bcf0b92a1085",
-          "type": "paragraph",
-          "children": [
+              "text": "구체적인 사례   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
             {
-              "text": "04   학력",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "4ed7286c-a8e1-4c05-90ad-9290fb546974",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [학교]     [전공]     [학위]     [기간]"
-            }
-          ]
-        },
-        {
-          "id": "d31ca743-c4ec-4e86-80b0-49ef327f2f97",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "05   역량",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "9ff597f4-98a5-4530-8ff7-03a3e1ab7ebe",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [역량]     [숙련도]"
-            }
-          ]
-        },
-        {
-          "id": "e5bf0266-98db-4657-82b6-34ddcc8cf4ea",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [구체적인 사례]"
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         }

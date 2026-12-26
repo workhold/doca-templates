@@ -3,12 +3,12 @@
   "templates": [
     {
       "id": "9c33d7ff-6924-4669-873d-f2d603bcd1db",
-      "edition": 1,
+      "edition": 2,
       "format": "markdown",
       "title": "Bilan d’incident",
       "category": "Produit et développement",
       "summary": "Retracez l’incident et attribuez les actions préventives.",
-      "content": "# Bilan d’incident\n\n[Titre]  ·  [Date]  ·  [Responsable]\n\n## Impact\n\n- [Public cible]\n- [Durée]\n- [Chiffres ou exemple]\n\n## Chronologie\n\n| Heure | Événement | Action | Résultat obtenu |\n| --- | --- | --- | --- |\n|   |   |   |   |\n|   |   |   |   |\n|   |   |   |   |\n\n## Cause\n\n> Exemple  ·  La file augmentait mais seules les erreurs déclenchaient une alerte.\n\n- [Déclencheur]\n- [Cause]\n- [Chiffres ou exemple]\n\n## Rétablissement\n\n- [Étapes]\n- [Méthode de contrôle]\n\n## Prévention\n\n| Action | Responsable | Échéance | Critères de réussite |\n| --- | --- | --- | --- |\n|   |   |   |   |\n|   |   |   |   |\n|   |   |   |   |\n"
+      "content": "# Bilan d’incident\n\n> **Produit et développement**  ·  Retracez l’incident et attribuez les actions préventives.\n\n[Titre]  ·  [Date]  ·  [Responsable]\n\n## 01　Impact\n\n- **Public cible**　…\n- **Durée**　…\n- **Chiffres ou exemple**　…\n\n## 02　Chronologie\n\n| Heure | Événement | Action | Résultat obtenu |\n| --- | --- | --- | --- |\n| 09:12 | Signal d’alerte | Rétablissement | En cours |\n|   |   |   |   |\n|   |   |   |   |\n\n## 03　Cause\n\n> **Exemple**　La file augmentait mais seules les erreurs déclenchaient une alerte.\n\n- **Déclencheur**　…\n- **Cause**　…\n- **Chiffres ou exemple**　…\n\n## 04　Rétablissement\n\n- **Étapes**　…\n- **Méthode de contrôle**　…\n\n## 05　Prévention\n\n| Action | Responsable | Échéance | Critères de réussite |\n| --- | --- | --- | --- |\n| Taux d’erreur et latence contrôlés | A | 04/16 | Critères de réussite |\n|   |   |   |   |\n|   |   |   |   |\n"
     }
   ]
 }

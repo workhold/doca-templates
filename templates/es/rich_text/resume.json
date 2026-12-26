@@ -3,205 +3,300 @@
   "templates": [
     {
       "id": "9856c1c4-73a9-4fe7-ae97-cacad5ab9a3c",
-      "edition": 1,
+      "edition": 2,
       "format": "rich_text",
       "title": "Currículum profesional",
       "category": "Personal y selección",
       "summary": "Adapta tu experiencia al puesto con logros medibles.",
       "content": [
         {
-          "id": "a6199d82-7376-4ed5-a082-bc5022234ede",
           "type": "paragraph",
-          "children": [
-            {
-              "text": "Currículum profesional",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "f47082b8-e311-48c9-a9c5-2324d5e455cf",
-          "type": "paragraph",
+          "id": "2d25778d-5ec4-56dc-bc37-41a2839769d3",
           "children": [
             {
               "text": "[Nombre]   /   [Puesto]",
+              "color": "#362355",
               "bold": true
             }
-          ]
+          ],
+          "title": "h1"
         },
         {
-          "id": "b1776512-8e35-410c-abce-96802faa52fc",
           "type": "paragraph",
+          "id": "bb8d2a0a-9545-5094-b71f-f9b7080b758c",
           "children": [
             {
-              "text": "[Correo]    ·    [Teléfono]"
+              "text": "[Correo]    ·    [Teléfono]",
+              "color": "#6944C2",
+              "fontSize": 15
             }
           ]
         },
         {
-          "id": "5e8e80ab-c586-4168-94a3-6177001ab604",
           "type": "paragraph",
+          "id": "fbf2c10e-0f7a-57c3-b9d5-34651f01294c",
           "children": [
             {
-              "text": "01   Perfil",
-              "bold": true
+              "text": " 01 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  Perfil",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "2ccdbf0d-e219-5d51-b3ab-9480b2dbaddf",
+          "children": [
+            {
+              "text": "Fortalezas   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "241a837c-5c0b-4326-bc8b-c2eb0fcdf2ba",
           "type": "paragraph",
+          "id": "c751648d-f0be-502e-a441-217b6582603d",
           "children": [
             {
-              "text": "•  [Fortalezas]"
+              "text": "Experiencia laboral   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "f7969675-4616-4205-9fa9-d51fce7e0bd6",
           "type": "paragraph",
+          "id": "f3a321c8-13f7-5b99-8ba2-8b6d0100af74",
           "children": [
             {
-              "text": "•  [Experiencia laboral]"
+              "text": " 02 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  Experiencia laboral",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "f6d5eee0-d7b4-5c46-9d2a-485805699ab0",
+          "children": [
+            {
+              "text": " Ejemplo ",
+              "bold": true,
+              "backgroundColor": "#EEE8FF",
+              "color": "#6944C2",
+              "fontSize": 14
+            },
+            {
+              "text": "   Reduje la conciliación semanal de 3 horas a 40 minutos.",
+              "color": "#40526D",
+              "fontSize": 15
             }
           ]
         },
         {
-          "id": "05578c5c-dc26-48d3-8e76-b15697f23bd0",
           "type": "paragraph",
+          "id": "bd6859fc-8779-571f-be27-d214293dea99",
           "children": [
             {
-              "text": "02   Experiencia laboral",
-              "bold": true
+              "text": "[Empresa]     [Puesto]     [Periodo]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "27bc6071-1a7d-4c7c-8206-9fedcd07b862",
           "type": "paragraph",
+          "id": "6715f4cb-cf16-5597-827d-f4c8dc338662",
           "children": [
             {
-              "text": "Ejemplo  ·  Reduje la conciliación semanal de 3 horas a 40 minutos."
+              "text": "Responsabilidades   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "7c182f60-625d-49df-9c30-6b5818133a2c",
           "type": "paragraph",
+          "id": "b726d1fa-a73c-583e-abc7-e401fc87c371",
           "children": [
             {
-              "text": "•  [Empresa]     [Puesto]     [Periodo]"
+              "text": "Logro medible   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "588e6081-b8cb-442b-a3c6-082476463d54",
           "type": "paragraph",
+          "id": "24b38632-7fe1-5c4b-81db-acca57e0de46",
           "children": [
             {
-              "text": "•  [Responsabilidades]"
+              "text": " 03 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  Nombre del proyecto",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "5509ca47-9961-52bf-ab7f-711583c33cb2",
+          "children": [
+            {
+              "text": "[Nombre del proyecto]     [Puesto]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "c66381f3-505a-4da4-9201-01c6c645fb95",
           "type": "paragraph",
+          "id": "c1a03b59-7210-520e-844d-c557ddafa3fa",
           "children": [
             {
-              "text": "•  [Logro medible]"
+              "text": "Problema   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "573e0524-ca31-41f4-adf9-21e84cddb1eb",
           "type": "paragraph",
+          "id": "afa393ef-1278-511e-b53c-467d7680a1e4",
           "children": [
             {
-              "text": "03   Nombre del proyecto",
-              "bold": true
+              "text": "Acción   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "014ecd5c-37db-4e66-ba30-381a95005cb5",
           "type": "paragraph",
+          "id": "8f52a9b4-5f56-548a-8096-ede6a167893a",
           "children": [
             {
-              "text": "•  [Nombre del proyecto]     [Puesto]"
+              "text": "[Logro medible]     [Portafolio]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "9535ca97-b1e1-45d1-86f5-60e0fb182a66",
           "type": "paragraph",
+          "id": "5218e860-e3fb-5104-a79e-45fd6a1ad004",
           "children": [
             {
-              "text": "•  [Problema]"
+              "text": " 04 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  Formación",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "023848a2-02ac-5209-b918-2d08000825b4",
+          "children": [
+            {
+              "text": "[Centro educativo]     [Especialidad]     [Título académico]     [Periodo]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "bf5c8e5d-f2ba-4dd0-ae9b-ed3860afd2e5",
           "type": "paragraph",
+          "id": "5393d475-3d52-542f-b351-0a6d976430fb",
           "children": [
             {
-              "text": "•  [Acción]"
+              "text": " 05 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  Habilidades",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "2531e42c-b7b7-57e0-a448-e02b22f82667",
+          "children": [
+            {
+              "text": "[Habilidades]     [Nivel]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "ebb08949-2930-426c-bce6-1ef445da8e55",
           "type": "paragraph",
+          "id": "43979dec-b446-55d8-b6c5-d7c7d2fd2f06",
           "children": [
             {
-              "text": "•  [Logro medible]     [Portafolio]"
-            }
-          ]
-        },
-        {
-          "id": "2bfb24de-378d-40dc-a115-0555b9465707",
-          "type": "paragraph",
-          "children": [
+              "text": "Ejemplo   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
             {
-              "text": "04   Formación",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "c8c8bad9-0caf-4487-aad7-30506a9d506b",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [Centro educativo]     [Especialidad]     [Título académico]     [Periodo]"
-            }
-          ]
-        },
-        {
-          "id": "f7eab4c9-2fea-493a-bd87-0a36b24265bb",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "05   Habilidades",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "f254fab7-3f2b-4a7e-b6b0-b911c84fc074",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [Habilidades]     [Nivel]"
-            }
-          ]
-        },
-        {
-          "id": "6f919c69-b135-4da9-9d50-2c49689ebd6c",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [Ejemplo]"
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         }

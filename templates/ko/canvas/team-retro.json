@@ -3,7 +3,7 @@
   "templates": [
     {
       "id": "27ea5597-c458-4ded-93cb-fb2c1a9f7bab",
-      "edition": 1,
+      "edition": 2,
       "format": "canvas",
       "title": "팀 회고 보드",
       "category": "팀 협업",
@@ -14,196 +14,634 @@
         "scene": {
           "children": [
             {
-              "id": "7a1319a2-a09e-44e3-9df9-f3a1112560fa",
+              "id": "6774c3b8-115d-503f-a771-0787ad3dfa24",
               "tag": "Rect",
-              "x": 0,
-              "y": 0,
-              "width": 340,
-              "height": 420,
-              "fill": "#DDF3E9",
-              "cornerRadius": 22
+              "x": 96,
+              "y": 79,
+              "width": 7,
+              "height": 58,
+              "fill": "#0D393C",
+              "cornerRadius": 3
             },
             {
-              "id": "d58786c7-b3de-452b-8cd1-d5d0ba23fea5",
+              "id": "5edb9398-7dfa-5590-9d6a-4a43ed606f1c",
               "tag": "Text",
-              "x": 26,
-              "y": 28,
-              "text": "KEEP",
+              "x": 120,
+              "y": 72,
+              "text": "팀 회고 보드",
+              "fontSize": 30,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "9d0867e5-d664-5b26-8dcb-686e997441c9",
+              "tag": "Text",
+              "x": 120,
+              "y": 114,
+              "text": "세 칸에 관찰한 내용과 영향을 적고 다음 행동을 정하세요.",
               "fontSize": 16,
-              "fill": "#203347"
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "060fbecd-6bf6-4e95-8732-8466d001cd58",
+              "id": "40c5370c-1d28-5f5c-b8b5-825d19d807cd",
+              "tag": "Rect",
+              "x": 96,
+              "y": 164,
+              "width": 294,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "41ea2ca5-1a2f-5156-9b4b-671b64f073df",
+              "tag": "Rect",
+              "x": 96,
+              "y": 164,
+              "width": 294,
+              "height": 67,
+              "fill": "#E5EDFE",
+              "cornerRadius": 12
+            },
+            {
+              "id": "7288b5aa-22fb-59b3-ac52-1c716536406d",
+              "tag": "Rect",
+              "x": 111,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "923747de-4c85-504d-8ac3-19bf9a838849",
               "tag": "Text",
-              "x": 26,
-              "y": 65,
+              "x": 110,
+              "y": 192,
               "text": "계속할 일",
-              "fontSize": 30,
-              "fill": "#203347"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#315DC4"
             },
             {
-              "id": "52aeef66-a776-43ce-b8d7-863824a5433f",
+              "id": "54d10bb2-e455-5c79-9fd0-4c75eccd1495",
+              "tag": "Rect",
+              "x": 107,
+              "y": 244,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "f202557e-4822-5218-a5b8-486376f31559",
+              "tag": "Rect",
+              "x": 118,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "5b8d89e1-f775-5182-94eb-697473f1d429",
               "tag": "Text",
-              "x": 26,
-              "y": 135,
+              "x": 132,
+              "y": 253,
               "text": "무엇이 효과적이었나요?",
-              "fontSize": 20,
-              "fill": "#203347"
-            },
-            {
-              "id": "98526895-ab09-416f-b06d-06ce44cbaf0e",
-              "tag": "Text",
-              "x": 26,
-              "y": 205,
-              "text": "관찰 [구체적인 사건]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "0fa20df8-bc96-4894-bd3c-84b958a2ebee",
-              "tag": "Text",
-              "x": 26,
-              "y": 250,
-              "text": "영향 [근거 자료]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "dc368713-9a09-4861-baa8-62f63c27d02f",
-              "tag": "Text",
-              "x": 26,
-              "y": 330,
-              "text": "행동 [담당자와 기한]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "3d3f28a8-b390-47a8-83ea-20f4477f08e6",
-              "tag": "Rect",
-              "x": 370,
-              "y": 0,
-              "width": 340,
-              "height": 420,
-              "fill": "#FFE9D7",
-              "cornerRadius": 22
-            },
-            {
-              "id": "1b577f18-c356-4f7f-9961-a23da1eaff43",
-              "tag": "Text",
-              "x": 396,
-              "y": 28,
-              "text": "STOP",
               "fontSize": 16,
-              "fill": "#203347"
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "9954b3de-11be-4049-b733-c13dea7206f1",
+              "id": "8aa4fb06-678a-5718-8827-37fdcee0df16",
+              "tag": "Rect",
+              "x": 120,
+              "y": 299,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "b2f62fce-5a58-53a9-9719-58ccf8cea603",
+              "tag": "Rect",
+              "x": 107,
+              "y": 330,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "7c12acf6-3f38-58ff-a3d9-a615a6063185",
+              "tag": "Rect",
+              "x": 118,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "a11d72ad-8a78-5528-910f-8fe7f5d36a66",
               "tag": "Text",
-              "x": 396,
-              "y": 65,
+              "x": 132,
+              "y": 339,
+              "text": "관찰 [구체적인 사건]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "4a5ec214-2956-57c0-b919-94ff6d9a81a9",
+              "tag": "Rect",
+              "x": 120,
+              "y": 385,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "ba23c6ff-2f0b-52b8-9c9d-27b4aff04622",
+              "tag": "Rect",
+              "x": 107,
+              "y": 416,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "757d0c19-39c7-5a50-927b-fc571bbe7737",
+              "tag": "Rect",
+              "x": 118,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "963e9d01-9b65-5e5d-bc8f-d22dd9c25462",
+              "tag": "Text",
+              "x": 132,
+              "y": 425,
+              "text": "영향 [근거 자료]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "b6d940b7-31e9-506a-b8bb-c84030584110",
+              "tag": "Rect",
+              "x": 120,
+              "y": 471,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "b92806f7-89df-5391-a1c7-03626f408b7d",
+              "tag": "Rect",
+              "x": 107,
+              "y": 502,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "5bc18871-7962-5451-b1bb-25f98a68e066",
+              "tag": "Rect",
+              "x": 118,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "37c3c974-a193-5399-a942-f3bc92ca1825",
+              "tag": "Text",
+              "x": 132,
+              "y": 511,
+              "text": "행동 [담당자와 기한]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "71f590d3-9ad0-529a-96ac-680c6784ddb4",
+              "tag": "Rect",
+              "x": 120,
+              "y": 557,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "0aac4b92-25fa-599d-bb70-e89b3bb373ac",
+              "tag": "Rect",
+              "x": 404,
+              "y": 164,
+              "width": 294,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "e8ccaaba-ec6a-5baf-89bb-9da54930e9de",
+              "tag": "Rect",
+              "x": 404,
+              "y": 164,
+              "width": 294,
+              "height": 67,
+              "fill": "#F5E9FF",
+              "cornerRadius": 12
+            },
+            {
+              "id": "3662969a-e1fa-56f3-b038-6529aae84bf1",
+              "tag": "Rect",
+              "x": 419,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "ce586bf5-4fdf-5ea1-91bf-40cc6a2ce473",
+              "tag": "Text",
+              "x": 418,
+              "y": 192,
               "text": "그만둘 일",
-              "fontSize": 30,
-              "fill": "#203347"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#8649BD"
             },
             {
-              "id": "defd2f6f-32e9-47a2-a466-3aae130db800",
-              "tag": "Text",
-              "x": 396,
-              "y": 135,
-              "text": "협업을 방해한 것은?",
-              "fontSize": 20,
-              "fill": "#203347"
-            },
-            {
-              "id": "b00b3fe4-b665-416f-9511-22c4be44f194",
-              "tag": "Text",
-              "x": 396,
-              "y": 205,
-              "text": "관찰 [구체적인 사건]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "78175beb-d847-4233-bd52-a2451afd15ba",
-              "tag": "Text",
-              "x": 396,
-              "y": 250,
-              "text": "영향 [근거 자료]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "5cc47285-ba46-441b-a318-cac1756c4f51",
-              "tag": "Text",
-              "x": 396,
-              "y": 330,
-              "text": "행동 [담당자와 기한]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "a93c564f-fb07-4555-8a6a-8b9410f016b6",
+              "id": "840435e9-14b5-5020-bf69-d3699ed2d3fb",
               "tag": "Rect",
-              "x": 740,
-              "y": 0,
-              "width": 340,
-              "height": 420,
-              "fill": "#E6E8FF",
-              "cornerRadius": 22
+              "x": 415,
+              "y": 244,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
             },
             {
-              "id": "acac379c-0975-4d5c-aa2a-3122af902565",
+              "id": "9c24e690-2430-5584-b3b3-7f25d68e2fba",
+              "tag": "Rect",
+              "x": 426,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "d98085af-4609-5549-83be-49718c606dc1",
               "tag": "Text",
-              "x": 766,
-              "y": 28,
-              "text": "START",
+              "x": 440,
+              "y": 253,
+              "text": "협업을 방해한 것은?",
               "fontSize": 16,
-              "fill": "#203347"
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "af25674d-d85a-4012-8380-ba45c7272882",
-              "tag": "Text",
-              "x": 766,
-              "y": 65,
-              "text": "시도할 일",
-              "fontSize": 30,
-              "fill": "#203347"
+              "id": "d108b398-2322-5e93-a65a-9a5709e2fdb2",
+              "tag": "Rect",
+              "x": 428,
+              "y": 299,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             },
             {
-              "id": "38cbf4c3-c819-4025-ae18-be1499e4c931",
-              "tag": "Text",
-              "x": 766,
-              "y": 135,
-              "text": "다음에는 무엇을 바꿀까요?",
-              "fontSize": 20,
-              "fill": "#203347"
-            },
-            {
-              "id": "8f915d36-928e-4b1a-956d-4d2310b11ada",
-              "tag": "Text",
-              "x": 766,
-              "y": 205,
-              "text": "관찰 [구체적인 사건]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "d28be654-6b94-4010-9a25-c0a269e2bd8c",
-              "tag": "Text",
-              "x": 766,
-              "y": 250,
-              "text": "영향 [근거 자료]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "0deda852-c9ac-45b4-bd6b-ec237a245da1",
-              "tag": "Text",
-              "x": 766,
+              "id": "7aa4c9da-4248-59fd-bf47-64b2670f0b36",
+              "tag": "Rect",
+              "x": 415,
               "y": 330,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "446b36cc-61b5-5465-b23d-1baa82318a03",
+              "tag": "Rect",
+              "x": 426,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "87e628d3-d33f-59c9-8146-bf00c01921f5",
+              "tag": "Text",
+              "x": 440,
+              "y": 339,
+              "text": "관찰 [구체적인 사건]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "f57d5d1a-cf57-5bec-ae11-8448e0bfac8d",
+              "tag": "Rect",
+              "x": 428,
+              "y": 385,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "78af94fa-8451-544d-8360-8c69b16a118d",
+              "tag": "Rect",
+              "x": 415,
+              "y": 416,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "1d7a8e52-4152-5de2-bcc2-b9fdacf5a05b",
+              "tag": "Rect",
+              "x": 426,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "e498f485-8037-518b-a939-151d21dc9823",
+              "tag": "Text",
+              "x": 440,
+              "y": 425,
+              "text": "영향 [근거 자료]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "2cde5bd5-7bc9-534b-86b2-cbc78b0ce4c7",
+              "tag": "Rect",
+              "x": 428,
+              "y": 471,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "bac42a81-3802-5711-81b0-b5266041e0f4",
+              "tag": "Rect",
+              "x": 415,
+              "y": 502,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "0f5bf390-0771-5340-858d-a7db53e8fc09",
+              "tag": "Rect",
+              "x": 426,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "898d3777-aa6a-5fb4-a7e0-d9ab3ea62def",
+              "tag": "Text",
+              "x": 440,
+              "y": 511,
               "text": "행동 [담당자와 기한]",
-              "fontSize": 18,
-              "fill": "#203347"
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "302a001b-deaf-52ed-8987-b0ceef60bba8",
+              "tag": "Rect",
+              "x": 428,
+              "y": 557,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "04568aa8-b9bd-59c6-bd7a-7dc42186e377",
+              "tag": "Rect",
+              "x": 712,
+              "y": 164,
+              "width": 294,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "1ee82cd6-953b-526c-8680-b924bc706047",
+              "tag": "Rect",
+              "x": 712,
+              "y": 164,
+              "width": 294,
+              "height": 67,
+              "fill": "#DFF4EA",
+              "cornerRadius": 12
+            },
+            {
+              "id": "ac88ba2d-1268-58f8-9240-f84253cb655e",
+              "tag": "Rect",
+              "x": 727,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "481b7cba-e6f4-51e3-9cd1-7e2810950bdf",
+              "tag": "Text",
+              "x": 726,
+              "y": 192,
+              "text": "시도할 일",
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#0A725D"
+            },
+            {
+              "id": "ec3229e9-b275-5917-995c-30ea2840f102",
+              "tag": "Rect",
+              "x": 723,
+              "y": 244,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "45d250b8-95f2-5aef-8409-775d80d90c24",
+              "tag": "Rect",
+              "x": 734,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "cf4242e2-863d-5cab-bc36-1146a3dc38da",
+              "tag": "Text",
+              "x": 748,
+              "y": 253,
+              "text": "다음에는 무엇을 바꿀까요?",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "ee319831-87e8-523c-abab-8475453cbfb1",
+              "tag": "Rect",
+              "x": 736,
+              "y": 299,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "c1da3fc1-4cd6-5598-a4d1-71fded34d2fe",
+              "tag": "Rect",
+              "x": 723,
+              "y": 330,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "d645e954-4871-56f9-9f61-add9f5c1f992",
+              "tag": "Rect",
+              "x": 734,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "c09256e7-2be5-56f9-97f8-8f1966ebed04",
+              "tag": "Text",
+              "x": 748,
+              "y": 339,
+              "text": "관찰 [구체적인 사건]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "30134585-305a-512d-980d-6ab16c0a926a",
+              "tag": "Rect",
+              "x": 736,
+              "y": 385,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "fe28aa55-5b77-52ff-a416-2370ee49c516",
+              "tag": "Rect",
+              "x": 723,
+              "y": 416,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "fd993e5d-1299-5bf9-b255-26a47fbe3284",
+              "tag": "Rect",
+              "x": 734,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "06939dbb-5fb1-5068-9997-0fb9f530b0a8",
+              "tag": "Text",
+              "x": 748,
+              "y": 425,
+              "text": "영향 [근거 자료]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "491109fb-7f8c-56e6-8df2-c16681ceabc0",
+              "tag": "Rect",
+              "x": 736,
+              "y": 471,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "91879816-e5ba-59ef-aa51-20c4d659eb69",
+              "tag": "Rect",
+              "x": 723,
+              "y": 502,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "c7f25c04-af77-5f7c-a58c-915dbd0627fd",
+              "tag": "Rect",
+              "x": 734,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "c4603d55-01dd-568d-96d2-c5891c020861",
+              "tag": "Text",
+              "x": 748,
+              "y": 511,
+              "text": "행동 [담당자와 기한]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "6d088c8b-24d2-5f32-80d4-9b4cb868194c",
+              "tag": "Rect",
+              "x": 736,
+              "y": 557,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             }
           ]
         }

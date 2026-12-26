@@ -3,12 +3,12 @@
   "templates": [
     {
       "id": "4f296617-3115-4fb2-b25a-6637592df47b",
-      "edition": 1,
+      "edition": 2,
       "format": "markdown",
       "title": "Liste de contrôle de mise en ligne",
       "category": "Produit et développement",
       "summary": "Vérifiez les préparatifs, les conditions de retour et le suivi.",
-      "content": "# Liste de contrôle de mise en ligne\n\n[Nom du projet]  ·  [Version]  ·  [Responsable]\n\n## Périmètre\n\n- [Changements]\n- [Environnement]\n- [Date d’effet]\n\n## Avant la mise en ligne\n\n- [ ] Validation obtenue\n- [ ] Sauvegarde et restauration testées\n- [ ] Parcours clés validés\n\n## Étapes\n\n| Heure | Action | Responsable | Résultat obtenu |\n| --- | --- | --- | --- |\n|   |   |   |   |\n|   |   |   |   |\n|   |   |   |   |\n\n## Plan de retour arrière\n\n> Exemple  ·  Suspendez le déploiement si le taux d’erreur dépasse 1 % pendant 5 minutes.\n\n- [Déclencheur]\n- [Solution de repli] · [Responsable]\n- [Méthode de contrôle]\n\n## Après la mise en ligne\n\n- [ ] Parcours clés validés\n- [ ] Taux d’erreur et latence contrôlés\n- [ ] Parties prenantes informées\n"
+      "content": "# Liste de contrôle de mise en ligne\n\n> **Produit et développement**  ·  Vérifiez les préparatifs, les conditions de retour et le suivi.\n\n[Nom du projet]  ·  [Version]  ·  [Responsable]\n\n## 01　Périmètre\n\n- **Changements**　…\n- **Environnement**　…\n- **Date d’effet**　…\n\n## 02　Avant la mise en ligne\n\n- [ ] Validation obtenue\n- [ ] Sauvegarde et restauration testées\n- [ ] Parcours clés validés\n\n## 03　Étapes\n\n| Heure | Action | Responsable | Résultat obtenu |\n| --- | --- | --- | --- |\n| 09:00 | Sauvegarde et restauration testées | A | Terminé |\n|   |   |   |   |\n|   |   |   |   |\n\n## 04　Plan de retour arrière\n\n> **Exemple**　Suspendez le déploiement si le taux d’erreur dépasse 1 % pendant 5 minutes.\n\n- **Déclencheur**　…\n- [Solution de repli] · [Responsable]\n- **Méthode de contrôle**　…\n\n## 05　Après la mise en ligne\n\n- [ ] Parcours clés validés\n- [ ] Taux d’erreur et latence contrôlés\n- [ ] Parties prenantes informées\n"
     }
   ]
 }

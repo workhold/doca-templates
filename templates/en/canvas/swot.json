@@ -3,7 +3,7 @@
   "templates": [
     {
       "id": "a57833c6-e810-4c56-aaae-a2052a6d49af",
-      "edition": 1,
+      "edition": 2,
       "format": "canvas",
       "title": "SWOT analysis",
       "category": "Project management",
@@ -14,206 +14,394 @@
         "scene": {
           "children": [
             {
-              "id": "cd2b4f53-3283-4124-9477-95fe01a9f22a",
+              "id": "fc47d7a4-e83b-59c5-95da-a9b21b9e8379",
+              "tag": "Rect",
+              "x": 96,
+              "y": 79,
+              "width": 7,
+              "height": 58,
+              "fill": "#0D393C",
+              "cornerRadius": 3
+            },
+            {
+              "id": "72e49bae-aa15-5803-b9d8-727142673bf9",
               "tag": "Text",
-              "x": 98,
-              "y": 73,
+              "x": 120,
+              "y": 72,
               "text": "SWOT analysis",
-              "fontSize": 32,
-              "fill": "#19334B"
+              "fontSize": 30,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "da9682bb-e370-4135-b4b9-45b833c1e0a7",
+              "id": "f815f543-fa05-52a5-b5fa-a185ba92383f",
               "tag": "Text",
-              "x": 98,
-              "y": 117,
+              "x": 120,
+              "y": 114,
               "text": "Separate internal strengths and weaknesses from external opportunities and threats.",
-              "fontSize": 17,
-              "fill": "#42566A"
+              "fontSize": 16,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "dcb79844-a744-4f81-866d-cbdf513435fa",
+              "id": "1bd68658-1d8c-5e08-a56c-6ab81b384035",
               "tag": "Rect",
-              "x": 98,
-              "y": 173,
-              "width": 447,
-              "height": 222,
-              "fill": "#E3F3ED",
+              "x": 96,
+              "y": 164,
+              "width": 448,
+              "height": 217,
+              "fill": "#E5EDFE",
               "cornerRadius": 15
             },
             {
-              "id": "56a58d71-94c0-44ad-9b92-b6dc1dae0bd9",
-              "tag": "Text",
-              "x": 120,
-              "y": 193,
-              "text": "01   /   Internal",
-              "fontSize": 16,
-              "fill": "#19334B"
+              "id": "de0b5dd9-5b06-59e5-ae4b-5ab7fd144ad5",
+              "tag": "Rect",
+              "x": 114,
+              "y": 184,
+              "width": 40,
+              "height": 26,
+              "fill": "#315DC4",
+              "cornerRadius": 6
             },
             {
-              "id": "51ea6fc8-d32a-4991-b182-2095d4bd5ec0",
+              "id": "afa2a51a-cc7d-5be3-b187-40bf25fc4372",
               "tag": "Text",
-              "x": 120,
-              "y": 227,
+              "x": 122,
+              "y": 188,
+              "text": "01",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "f58a7d80-16e9-5a06-86b1-20113dff27b0",
+              "tag": "Text",
+              "x": 168,
+              "y": 187,
+              "text": "Internal",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#315DC4"
+            },
+            {
+              "id": "a1ffbb31-2845-5db9-a7a2-9df9f7945156",
+              "tag": "Text",
+              "x": 116,
+              "y": 221,
               "text": "Strengths",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "f37a0798-d44e-474e-bbff-fd5d31047fce",
+              "id": "bdd2791f-1c15-5206-896f-7e9a4d30affc",
+              "tag": "Rect",
+              "x": 115,
+              "y": 267,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "33d85351-63c9-5f94-9fa9-6251ccfdca21",
               "tag": "Text",
-              "x": 120,
-              "y": 288,
+              "x": 128,
+              "y": 277,
               "text": "[Data or example]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "ee47a316-bc2e-4dc5-94b1-99f76f239855",
+              "id": "ae5beab1-b784-5ef0-99f3-b3934b2694a3",
+              "tag": "Rect",
+              "x": 115,
+              "y": 319,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "5917edb0-f00c-5abd-82a3-ab5b256c8371",
               "tag": "Text",
-              "x": 120,
-              "y": 335,
+              "x": 128,
+              "y": 329,
               "text": "[Keep]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "b272d1cc-3981-4e0f-a5bc-2e7df4fe064c",
+              "id": "1441e254-d140-5c83-b634-60f77dc1613c",
               "tag": "Rect",
-              "x": 561,
-              "y": 173,
-              "width": 447,
-              "height": 222,
-              "fill": "#FFF1D6",
+              "x": 558,
+              "y": 164,
+              "width": 448,
+              "height": 217,
+              "fill": "#F5E9FF",
               "cornerRadius": 15
             },
             {
-              "id": "ad5decfd-f652-4261-a9ca-fc2d491056fd",
-              "tag": "Text",
-              "x": 583,
-              "y": 193,
-              "text": "02   /   Internal",
-              "fontSize": 16,
-              "fill": "#19334B"
+              "id": "26d8e9e2-5bd7-565d-a3c2-4032a7c064f3",
+              "tag": "Rect",
+              "x": 576,
+              "y": 184,
+              "width": 40,
+              "height": 26,
+              "fill": "#8649BD",
+              "cornerRadius": 6
             },
             {
-              "id": "5c858f6c-e17c-4d11-a913-7bc5944fb1a0",
+              "id": "15cf82fe-127c-5752-a64c-95e36423a4e1",
               "tag": "Text",
-              "x": 583,
-              "y": 227,
+              "x": 584,
+              "y": 188,
+              "text": "02",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "72184f51-4000-5a63-82e2-a0d2dc6a5ea1",
+              "tag": "Text",
+              "x": 630,
+              "y": 187,
+              "text": "Internal",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#8649BD"
+            },
+            {
+              "id": "7006aab3-b5fb-5d2a-9ce6-51f23383e772",
+              "tag": "Text",
+              "x": 578,
+              "y": 221,
               "text": "Weaknesses",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "3fc32366-0f53-4dea-b98f-a63f6ec8c64b",
+              "id": "1d366c31-b76e-5cec-a03f-d69fee72f987",
+              "tag": "Rect",
+              "x": 577,
+              "y": 267,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "26a61561-629e-552a-a627-1549c55423a4",
               "tag": "Text",
-              "x": 583,
-              "y": 288,
+              "x": 590,
+              "y": 277,
               "text": "[Cause]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "febd4507-e243-4604-ad87-35424fbeba46",
+              "id": "8f1710ac-9d22-5b79-bec4-43c17c16c94c",
+              "tag": "Rect",
+              "x": 577,
+              "y": 319,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "b9af681c-d0a5-5f92-904f-fc57833cf8cb",
               "tag": "Text",
-              "x": 583,
-              "y": 335,
+              "x": 590,
+              "y": 329,
               "text": "[Improve]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "5a74c1d8-ec99-4179-a56e-548f50c5b766",
+              "id": "f770c18e-cfc7-51f8-a202-6b44df0b37d6",
               "tag": "Rect",
-              "x": 98,
-              "y": 411,
-              "width": 447,
-              "height": 222,
-              "fill": "#E4ECFF",
+              "x": 96,
+              "y": 395,
+              "width": 448,
+              "height": 217,
+              "fill": "#DFF4EA",
               "cornerRadius": 15
             },
             {
-              "id": "3fa25d33-2613-451d-adec-fd8d5125cce3",
-              "tag": "Text",
-              "x": 120,
-              "y": 431,
-              "text": "03   /   External",
-              "fontSize": 16,
-              "fill": "#19334B"
+              "id": "5ba006e5-d210-5593-b1e4-d2b2140dd1df",
+              "tag": "Rect",
+              "x": 114,
+              "y": 415,
+              "width": 40,
+              "height": 26,
+              "fill": "#0A725D",
+              "cornerRadius": 6
             },
             {
-              "id": "f7ba9c42-a68c-4784-adfc-67f7afbff1ec",
+              "id": "38ad9e67-59ec-5d28-88a0-9507da7d0a8b",
               "tag": "Text",
-              "x": 120,
-              "y": 465,
+              "x": 122,
+              "y": 419,
+              "text": "03",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "d5e34061-859f-5254-92e9-ed69d4e95836",
+              "tag": "Text",
+              "x": 168,
+              "y": 418,
+              "text": "External",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0A725D"
+            },
+            {
+              "id": "88bba262-a1e9-51f1-b86c-513669c23453",
+              "tag": "Text",
+              "x": 116,
+              "y": 452,
               "text": "Opportunities",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "0ea83a5e-451c-4f8e-8e18-a7dea063f003",
-              "tag": "Text",
-              "x": 120,
-              "y": 526,
-              "text": "[Warning sign]",
-              "fontSize": 20,
-              "fill": "#19334B"
-            },
-            {
-              "id": "7160f351-b383-4e8a-b29a-8411623158d5",
-              "tag": "Text",
-              "x": 120,
-              "y": 573,
-              "text": "[Try it out]",
-              "fontSize": 20,
-              "fill": "#19334B"
-            },
-            {
-              "id": "aca3ac07-2a7c-4a1a-b632-769a46073c43",
+              "id": "c22678eb-39d6-5481-9bdf-6b364391b328",
               "tag": "Rect",
-              "x": 561,
-              "y": 411,
-              "width": 447,
-              "height": 222,
-              "fill": "#F9E6EA",
+              "x": 115,
+              "y": 498,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "5cc16984-0321-5870-89fb-7b90d1788cfa",
+              "tag": "Text",
+              "x": 128,
+              "y": 508,
+              "text": "[Warning sign]",
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
+            },
+            {
+              "id": "86137536-9be2-5d5f-bcf1-e5faff6d60ca",
+              "tag": "Rect",
+              "x": 115,
+              "y": 550,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "70fc500e-5b3f-5f02-bda2-73596fff3c4c",
+              "tag": "Text",
+              "x": 128,
+              "y": 560,
+              "text": "[Try it out]",
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
+            },
+            {
+              "id": "66267ec6-8c4c-5c88-a5bd-5427a7bcdfd5",
+              "tag": "Rect",
+              "x": 558,
+              "y": 395,
+              "width": 448,
+              "height": 217,
+              "fill": "#FFF0D9",
               "cornerRadius": 15
             },
             {
-              "id": "742775cd-7921-44fa-af59-e700a1f00942",
+              "id": "9d0bbda9-de81-51e6-8f84-130751911db6",
+              "tag": "Rect",
+              "x": 576,
+              "y": 415,
+              "width": 40,
+              "height": 26,
+              "fill": "#A95512",
+              "cornerRadius": 6
+            },
+            {
+              "id": "de79d7eb-d568-5a57-a79f-47c77c92698b",
               "tag": "Text",
-              "x": 583,
-              "y": 431,
-              "text": "04   /   External",
+              "x": 584,
+              "y": 419,
+              "text": "04",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "00a5cc94-f023-5a07-bd48-c976874a770a",
+              "tag": "Text",
+              "x": 630,
+              "y": 418,
+              "text": "External",
               "fontSize": 16,
-              "fill": "#19334B"
+              "fontWeight": 700,
+              "fill": "#A95512"
             },
             {
-              "id": "4cdedce1-fb1a-463f-9ff0-ddb7dadbcc7f",
+              "id": "b530fe7b-acdc-5a36-b1c6-8ab85646b7d8",
               "tag": "Text",
-              "x": 583,
-              "y": 465,
+              "x": 578,
+              "y": 452,
               "text": "Threats",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "e39106fb-558b-4ce1-ba3e-95e55e232f96",
+              "id": "995da294-f007-5bdf-be3c-8f7491db758c",
+              "tag": "Rect",
+              "x": 577,
+              "y": 498,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "addb36b1-f6d0-54fc-81ce-1a44682eec27",
               "tag": "Text",
-              "x": 583,
-              "y": 526,
+              "x": 590,
+              "y": 508,
               "text": "[Impact]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "07d074c2-1425-4e55-afc0-4a306a2c6dcd",
+              "id": "f6546d02-1477-5c31-8244-e183c40c712b",
+              "tag": "Rect",
+              "x": 577,
+              "y": 550,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "3c9893a2-f475-5af8-b52e-fdb9b1713e11",
               "tag": "Text",
-              "x": 583,
-              "y": 573,
+              "x": 590,
+              "y": 560,
               "text": "[Fallback]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             }
           ]
         }

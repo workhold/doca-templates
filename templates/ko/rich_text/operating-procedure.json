@@ -3,213 +3,1133 @@
   "templates": [
     {
       "id": "8201f6b0-b3fb-4c74-a515-d524c736db75",
-      "edition": 1,
+      "edition": 2,
       "format": "rich_text",
       "title": "표준 작업 절차서",
       "category": "운영 관리",
       "summary": "시작 조건, 검증 방법과 예외 시 인계 절차를 적으세요.",
       "content": [
         {
-          "id": "a1fd907f-d12e-41e2-b0cb-759788288839",
           "type": "paragraph",
+          "id": "d051ce9d-8c44-520e-b425-7726778d3fbc",
+          "children": [
+            {
+              "text": "  운영 관리  ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 13
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "5818eb99-14de-5d50-8d90-f0e9da146515",
           "children": [
             {
               "text": "표준 작업 절차서",
+              "color": "#362355",
               "bold": true
             }
-          ]
+          ],
+          "title": "h1"
         },
         {
-          "id": "b6f20ece-af57-4e0b-90cd-65f6547b7b3f",
-          "type": "paragraph",
+          "type": "table",
+          "id": "4bdb2979-e27b-5839-b9d2-d1d47f5248e6",
           "children": [
             {
-              "text": "[주제]    ·    [담당자]    ·    [시행일]"
+              "id": "eb57474a-40bf-5876-8783-acc8fc57df16",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "5a99130a-b2f9-59b9-a86a-e99dab10958c",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "e4425f79-a0f3-5157-b245-0842fbc28a72",
+                      "children": [
+                        {
+                          "text": "주제",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "34275c44-f007-5ee3-b794-6c9ee7b42b4f",
+                  "rowId": "eb57474a-40bf-5876-8783-acc8fc57df16",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "c7e569fc-584c-548e-b630-ebf9f4234b83",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "0ba95543-0322-5501-9e03-9d1d723395cc",
+                      "children": [
+                        {
+                          "text": "담당자",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "e5243b31-ea7d-53a8-b916-3eefbd5f1c40",
+                  "rowId": "eb57474a-40bf-5876-8783-acc8fc57df16",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "50650893-e4cf-520d-b70b-1d2706d9773a",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "0f081a7b-d89e-5152-bd2f-bc5ea13956b4",
+                      "children": [
+                        {
+                          "text": "시행일",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "06e93280-9e7c-5c04-9363-e61afc294190",
+                  "rowId": "eb57474a-40bf-5876-8783-acc8fc57df16",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "a45196b3-ebc3-5373-9c32-7155c5d8fe25",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "3a8fcd13-ce13-504d-b17a-bd39d68fbd94",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "94d866af-5ae8-5779-8fc7-d4e4593a2f37",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "34275c44-f007-5ee3-b794-6c9ee7b42b4f",
+                  "rowId": "a45196b3-ebc3-5373-9c32-7155c5d8fe25",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "dd5c1471-98eb-5dfb-a171-123f062fa1c8",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "99fca51a-4361-5380-ac50-b9f9c34cf091",
+                      "children": [
+                        {
+                          "text": "[A]",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "e5243b31-ea7d-53a8-b916-3eefbd5f1c40",
+                  "rowId": "a45196b3-ebc3-5373-9c32-7155c5d8fe25",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "debf0126-90f4-5e9e-a6bb-5b8bbdd10846",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "f454ebd4-279b-5ab4-b48c-52c9fb50179b",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "06e93280-9e7c-5c04-9363-e61afc294190",
+                  "rowId": "a45196b3-ebc3-5373-9c32-7155c5d8fe25",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "34275c44-f007-5ee3-b794-6c9ee7b42b4f",
+              "width": 200
+            },
+            {
+              "id": "e5243b31-ea7d-53a8-b916-3eefbd5f1c40",
+              "width": 200
+            },
+            {
+              "id": "06e93280-9e7c-5c04-9363-e61afc294190",
+              "width": 200
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "8010b063-f874-5315-b78d-6b83e6c77103",
+          "children": [
+            {
+              "text": "시작 조건, 검증 방법과 예외 시 인계 절차를 적으세요.",
+              "italic": true,
+              "color": "#546481",
+              "fontSize": 15
+            }
+          ],
+          "quote": true
+        },
+        {
+          "type": "paragraph",
+          "id": "d0616d18-8741-5557-8f7c-54d6c4d172c0",
+          "children": [
+            {
+              "text": " 01 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  범위",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "abbed039-44d8-5118-9c16-6e5258c85b49",
+          "children": [
+            {
+              "text": "대상   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "91f98212-17b8-4e0d-ab61-a0f7923ca3a1",
           "type": "paragraph",
+          "id": "58b73e54-2d9a-5ba4-8b5d-67b0bd7d61a8",
           "children": [
             {
-              "text": "01   범위",
-              "bold": true
+              "text": "발생 조건   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "dfe9ecdf-3e3f-4259-b3ac-809a154fe518",
           "type": "paragraph",
+          "id": "ae0b46b0-df77-5a70-99c4-48807482d91c",
           "children": [
             {
-              "text": "•  [대상]"
+              "text": " 02 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  전제 조건",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "0b2ab857-e217-55ff-9631-cc15c4364ac1",
+          "children": [
+            {
+              "text": "입력   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "a5778a26-5778-459e-9737-365c2dfeacb1",
           "type": "paragraph",
+          "id": "9d646909-0909-56fd-98fa-22b6d3454afd",
           "children": [
             {
-              "text": "•  [발생 조건]"
+              "text": "도구   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "104faa28-f997-4577-bdb3-b1874cdfa948",
           "type": "paragraph",
+          "id": "2f70d044-2181-5c07-bc31-3e277b8727bc",
           "children": [
             {
-              "text": "02   전제 조건",
-              "bold": true
+              "text": "권한 신청 경로   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "357bc247-aba0-41ad-bc83-fdebf2b3b574",
           "type": "paragraph",
+          "id": "c62389d3-65e5-52b8-bda7-325612f7e6d7",
           "children": [
             {
-              "text": "•  [입력]"
+              "text": " 03 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  단계",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "table",
+          "id": "d78287c1-bcbc-5728-bb77-a616cc5405c7",
+          "children": [
+            {
+              "id": "8f090e91-cadb-51d9-be3a-c36b34b95feb",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "80a674e4-39c5-5711-8c44-fbed625fdffc",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "6312dec0-cb18-5156-93ff-9bd41881761b",
+                      "children": [
+                        {
+                          "text": "실행 항목",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "b578c48c-da8a-5c7e-8601-2e1abb05998a",
+                  "rowId": "8f090e91-cadb-51d9-be3a-c36b34b95feb",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "ac4ea296-fda7-568f-806a-28476e70763e",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "ad6db00a-e34a-564c-9982-944819b02bb0",
+                      "children": [
+                        {
+                          "text": "담당자",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "60e18086-b09e-572e-896e-5c7bab57ea84",
+                  "rowId": "8f090e91-cadb-51d9-be3a-c36b34b95feb",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "6f0890a3-10a3-5b0d-a20c-715b92e63efd",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "f30f10dc-84f9-58d3-beb5-1908b5099b02",
+                      "children": [
+                        {
+                          "text": "출력",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "21d544c0-928b-5efb-90e3-a14854c61862",
+                  "rowId": "8f090e91-cadb-51d9-be3a-c36b34b95feb",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "bb3457e6-04a5-5ce6-a079-0a9d1f445ec4",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "6a6206ec-50df-5600-a839-c4e63e5da4e8",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "d604fe41-dca3-59c1-af6a-794aa1f0a1b9",
+                      "children": [
+                        {
+                          "text": "입고",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "b578c48c-da8a-5c7e-8601-2e1abb05998a",
+                  "rowId": "bb3457e6-04a5-5ce6-a079-0a9d1f445ec4",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "16433552-5f53-5f5c-9e5f-26767fa29607",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "c0e52c30-1192-5f9c-91a8-940cc9338df4",
+                      "children": [
+                        {
+                          "text": "[A]",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "60e18086-b09e-572e-896e-5c7bab57ea84",
+                  "rowId": "bb3457e6-04a5-5ce6-a079-0a9d1f445ec4",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "912e3417-b4e6-52eb-b9a7-27160e4bf7e8",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "c81ecb8f-411f-5899-ade5-8dbba4b3bca8",
+                      "children": [
+                        {
+                          "text": "수량",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "21d544c0-928b-5efb-90e3-a14854c61862",
+                  "rowId": "bb3457e6-04a5-5ce6-a079-0a9d1f445ec4",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "fc511a64-e44f-542e-988e-5d5632208d20",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "39be7587-adb8-598a-8766-3e24950f8686",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "c70ca881-aa92-5d30-bb86-4cb92db513a4",
+                      "children": [
+                        {
+                          "text": "검증 방법",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "b578c48c-da8a-5c7e-8601-2e1abb05998a",
+                  "rowId": "fc511a64-e44f-542e-988e-5d5632208d20",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "4124b9b4-5f96-5bc0-8105-8b122c73908d",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "e5923651-96bb-5d93-a793-d9790b87a9f8",
+                      "children": [
+                        {
+                          "text": "[B]",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "60e18086-b09e-572e-896e-5c7bab57ea84",
+                  "rowId": "fc511a64-e44f-542e-988e-5d5632208d20",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "e88773b0-02fa-5b11-8c01-faa7982c5c91",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "5164eebb-caac-5a81-a7bc-12dd7b689ecd",
+                      "children": [
+                        {
+                          "text": "기록",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "21d544c0-928b-5efb-90e3-a14854c61862",
+                  "rowId": "fc511a64-e44f-542e-988e-5d5632208d20",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "21b4c52a-4a9e-52eb-a46c-9ebbd64b5954",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "482a76e7-1e3b-5ac1-9d5d-00d77bdffc0d",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "5f975ad1-9932-5e46-a0b7-134804552814",
+                      "children": [
+                        {
+                          "text": "확인 기록",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "b578c48c-da8a-5c7e-8601-2e1abb05998a",
+                  "rowId": "21b4c52a-4a9e-52eb-a46c-9ebbd64b5954",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "8d106598-ac0f-5c2d-a6a4-da809ced9540",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "6942cd6e-953f-5dee-980d-b0431ae802f6",
+                      "children": [
+                        {
+                          "text": "[A]",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "60e18086-b09e-572e-896e-5c7bab57ea84",
+                  "rowId": "21b4c52a-4a9e-52eb-a46c-9ebbd64b5954",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "c04c0913-6ee5-5b0f-b92f-6957cf6b16eb",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "cf2e6ea6-776f-5477-9193-1019e8169960",
+                      "children": [
+                        {
+                          "text": "기말 재고",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "21d544c0-928b-5efb-90e3-a14854c61862",
+                  "rowId": "21b4c52a-4a9e-52eb-a46c-9ebbd64b5954",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "b578c48c-da8a-5c7e-8601-2e1abb05998a",
+              "width": 240
+            },
+            {
+              "id": "60e18086-b09e-572e-896e-5c7bab57ea84",
+              "width": 130
+            },
+            {
+              "id": "21d544c0-928b-5efb-90e3-a14854c61862",
+              "width": 230
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "8d207e02-09b5-53ac-8ff7-0dd246a20251",
+          "children": [
+            {
+              "text": " 04 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  인수 기준",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "7d0c5742-9835-52a8-ae52-802e3a115b77",
+          "children": [
+            {
+              "text": "검증 방법   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "a3a881dc-3b2c-4f10-b2e8-a39b76367aef",
           "type": "paragraph",
+          "id": "629226a7-2a16-5573-9583-5863ba98009b",
           "children": [
             {
-              "text": "•  [도구]"
+              "text": "통과 기준   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "39a944b5-7dbf-4bdb-bc90-cf4fc8772ddf",
-          "type": "paragraph",
+          "type": "table",
+          "id": "32d70650-d945-5d98-9cc6-d54dc6bdf3c7",
           "children": [
             {
-              "text": "•  [권한 신청 경로]"
+              "id": "c68749f3-8a12-5bbd-b3b0-cbef9bd82ab0",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "a070f716-22fd-5f57-9db4-a90850f296b1",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "a8dea2c7-5c53-5b30-a169-fd12cccef947",
+                      "children": [
+                        {
+                          "text": "기록",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "030a00a8-6c32-51d2-81bf-9adaf7a2b886",
+                  "rowId": "c68749f3-8a12-5bbd-b3b0-cbef9bd82ab0",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "29dd1092-ed43-5684-841b-c48ccd3a5b03",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "3268bd66-74c7-5d5a-83c8-b0b30c36cfbc",
+                      "children": [
+                        {
+                          "text": "보관 위치",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "a473723f-0a59-5b33-9181-708f7348328c",
+                  "rowId": "c68749f3-8a12-5bbd-b3b0-cbef9bd82ab0",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "b7552565-ca50-5edd-a6e7-b23c277d55dc",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "939c23c6-8bb2-59ef-9d19-fe75436078d7",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "1fd27903-9403-59fe-8389-1d0d5465c7c2",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "030a00a8-6c32-51d2-81bf-9adaf7a2b886",
+                  "rowId": "b7552565-ca50-5edd-a6e7-b23c277d55dc",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "e52bed55-dbb2-5ee8-ad9c-c37f82135f4d",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "a06c3ec0-9be6-5e9c-a5d7-4a461d29565b",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "a473723f-0a59-5b33-9181-708f7348328c",
+                  "rowId": "b7552565-ca50-5edd-a6e7-b23c277d55dc",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "f87ea415-91f9-5081-aa3b-b75dccf31498",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "3b903d21-d24f-5686-99f6-d5756607fe97",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "576332f8-8a6f-53e7-8dc1-68dbc431802a",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "030a00a8-6c32-51d2-81bf-9adaf7a2b886",
+                  "rowId": "f87ea415-91f9-5081-aa3b-b75dccf31498",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "92e991f5-4d08-588d-8ad7-7fac9348e061",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "7e801e05-96dd-538f-9655-37dbbc90b154",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "a473723f-0a59-5b33-9181-708f7348328c",
+                  "rowId": "f87ea415-91f9-5081-aa3b-b75dccf31498",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "030a00a8-6c32-51d2-81bf-9adaf7a2b886",
+              "width": 300
+            },
+            {
+              "id": "a473723f-0a59-5b33-9181-708f7348328c",
+              "width": 300
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "7f27f1e2-ee59-50eb-a63f-820cacf00b16",
+          "children": [
+            {
+              "text": ""
             }
           ]
         },
         {
-          "id": "f4a39719-6f88-4fff-ae8f-4cf90c825b84",
           "type": "paragraph",
+          "id": "9c4b4758-3da1-58b8-b8d6-b5dc3b355dd5",
           "children": [
             {
-              "text": "03   단계",
-              "bold": true
+              "text": " 05 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  예외",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "1237c611-bba4-573f-b1be-c6f3241645dd",
+          "children": [
+            {
+              "text": " 구체적인 사례 ",
+              "bold": true,
+              "backgroundColor": "#EEE8FF",
+              "color": "#6944C2",
+              "fontSize": 14
+            },
+            {
+              "text": "   수량이 주문과 다르면 입고를 멈추고 구매팀에 확인을 요청합니다.",
+              "color": "#40526D",
+              "fontSize": 15
             }
           ]
         },
         {
-          "id": "798d0da1-b7b5-448d-9c32-2f5af613576d",
           "type": "paragraph",
+          "id": "6a33b451-a6dc-56b6-b62b-d08028757bab",
           "children": [
             {
-              "text": "1.  [실행 항목]     [담당자]     [출력]"
+              "text": "경고 신호   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "0c8eb1e5-d736-4d0d-8ccd-6cfdc3578eac",
           "type": "paragraph",
+          "id": "447d7e17-64fa-5757-8733-5ce8b84304d6",
           "children": [
             {
-              "text": "2.  [실행 항목]     [담당자]     [출력]"
+              "text": "대안   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "45458143-e28a-47d3-8a2d-f46103933b8d",
-          "type": "paragraph",
+          "type": "table",
+          "id": "9a519058-3578-530a-8978-253020aa501a",
           "children": [
             {
-              "text": "3.  [실행 항목]     [담당자]     [출력]"
+              "id": "f64489a1-4c3c-50fc-a89b-9708ddbcec28",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "de143b4c-8afe-58ac-8f37-96e612321942",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "399a8a3e-2997-50c1-9990-3fdcf9682ab5",
+                      "children": [
+                        {
+                          "text": "연락 담당자",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "c09fd4cf-6ab8-5e95-a220-b4625c8b48ac",
+                  "rowId": "f64489a1-4c3c-50fc-a89b-9708ddbcec28",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "3d86d6ea-ac9f-5ece-a81b-7755e5e22e45",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "879d3717-1795-5f13-8edf-592dbc395a75",
+                      "children": [
+                        {
+                          "text": "연락처",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "0274406c-6113-522c-8412-47ae0c1a2dd8",
+                  "rowId": "f64489a1-4c3c-50fc-a89b-9708ddbcec28",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "052e2e57-6fd9-5a64-9cb8-c4f0cd9883a5",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "6df41330-baea-5227-b8ae-9a8b608a56ab",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "fdfecc17-d5b7-53e3-a1c7-6980cba52dfd",
+                      "children": [
+                        {
+                          "text": "[B]",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "c09fd4cf-6ab8-5e95-a220-b4625c8b48ac",
+                  "rowId": "052e2e57-6fd9-5a64-9cb8-c4f0cd9883a5",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "692bed55-77a1-5a2e-bf42-0106d426c3ae",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "8f33fa9a-7da3-5dad-ad1b-7cdbaa414194",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "0274406c-6113-522c-8412-47ae0c1a2dd8",
+                  "rowId": "052e2e57-6fd9-5a64-9cb8-c4f0cd9883a5",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "49e051fc-ffac-52d2-885b-3dbfb391b8f0",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "ce4d7662-f930-5d1a-aee9-b7a33a356fff",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "228d0106-97b2-5cb4-b3db-661994f18cfe",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "c09fd4cf-6ab8-5e95-a220-b4625c8b48ac",
+                  "rowId": "49e051fc-ffac-52d2-885b-3dbfb391b8f0",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "6452948a-ec6c-5638-9a4b-0c1f36ab8d79",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "a9dd5ad0-6b0b-5e85-b813-ee4d0fb51c72",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "0274406c-6113-522c-8412-47ae0c1a2dd8",
+                  "rowId": "49e051fc-ffac-52d2-885b-3dbfb391b8f0",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
             }
-          ]
+          ],
+          "columns": [
+            {
+              "id": "c09fd4cf-6ab8-5e95-a220-b4625c8b48ac",
+              "width": 300
+            },
+            {
+              "id": "0274406c-6113-522c-8412-47ae0c1a2dd8",
+              "width": 300
+            }
+          ],
+          "merges": []
         },
         {
-          "id": "536466fa-fb2d-4e65-a2d7-ee1143efdfa5",
           "type": "paragraph",
+          "id": "4b7787af-82cb-5864-8e9b-0f42cd8d0cc9",
           "children": [
             {
-              "text": "04   인수 기준",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "b6f2cbac-95cc-4fea-9bfd-339bbb4b9c91",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [검증 방법]"
-            }
-          ]
-        },
-        {
-          "id": "3045ffd9-a51c-4ff2-87f0-914ad4129ea7",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [통과 기준]"
-            }
-          ]
-        },
-        {
-          "id": "71820187-be10-49c9-8c84-16d581168339",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [기록]     [보관 위치]"
-            }
-          ]
-        },
-        {
-          "id": "a9324a18-72b4-4737-ac20-11eb1bed7e4e",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "05   예외",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "94e48543-8a6a-4a4b-bc48-8dd4e3611cc1",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "구체적인 사례  ·  수량이 주문과 다르면 입고를 멈추고 구매팀에 확인을 요청합니다."
-            }
-          ]
-        },
-        {
-          "id": "6bdab9cc-5244-4e65-a321-cd76dc983bb7",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [경고 신호]"
-            }
-          ]
-        },
-        {
-          "id": "a58f9f34-65d9-44ac-8230-56806d423f66",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [대안]"
-            }
-          ]
-        },
-        {
-          "id": "30903f8b-f51e-4b23-8877-30f8dd00801d",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [연락 담당자]     [연락처]"
+              "text": ""
             }
           ]
         }

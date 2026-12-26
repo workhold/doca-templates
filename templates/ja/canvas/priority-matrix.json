@@ -3,7 +3,7 @@
   "templates": [
     {
       "id": "9a5f068d-4fc9-46aa-86bc-9ccfa1a20be8",
-      "edition": 1,
+      "edition": 2,
       "format": "canvas",
       "title": "時間管理マトリクス",
       "category": "暮らし",
@@ -14,206 +14,394 @@
         "scene": {
           "children": [
             {
-              "id": "230778b9-6fce-4e89-8fa4-e13b946cc434",
+              "id": "852fbb92-192b-594a-922c-472e3d18f97b",
+              "tag": "Rect",
+              "x": 96,
+              "y": 79,
+              "width": 7,
+              "height": 58,
+              "fill": "#0D393C",
+              "cornerRadius": 3
+            },
+            {
+              "id": "317115b1-8619-5e2f-a9ed-969d1cf4520e",
               "tag": "Text",
-              "x": 98,
-              "y": 73,
+              "x": 120,
+              "y": 72,
               "text": "時間管理マトリクス",
-              "fontSize": 32,
-              "fill": "#19334B"
+              "fontSize": 30,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "223f231a-83b5-4987-b048-77f92ed39da0",
+              "id": "d93d81cb-7fe0-5b8d-9b5e-7aaca135ab49",
               "tag": "Text",
-              "x": 98,
-              "y": 117,
+              "x": 120,
+              "y": 114,
               "text": "重要度と緊急度で実行・予定・委任・削除を決めます。",
-              "fontSize": 17,
-              "fill": "#42566A"
+              "fontSize": 16,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "b301e3f4-cff1-4f48-91e3-2ffd9b605aac",
+              "id": "02b15f3c-7fa9-5c0b-a4eb-b3833b6cabe1",
               "tag": "Rect",
-              "x": 98,
-              "y": 173,
-              "width": 447,
-              "height": 222,
-              "fill": "#E3F3ED",
+              "x": 96,
+              "y": 164,
+              "width": 448,
+              "height": 217,
+              "fill": "#E5EDFE",
               "cornerRadius": 15
             },
             {
-              "id": "24eaeb6c-f384-4ca3-afde-810e4be44f2c",
-              "tag": "Text",
-              "x": 120,
-              "y": 193,
-              "text": "01   /   重要・緊急",
-              "fontSize": 16,
-              "fill": "#19334B"
+              "id": "1b511502-4aa5-5739-8bcb-a76759e46636",
+              "tag": "Rect",
+              "x": 114,
+              "y": 184,
+              "width": 40,
+              "height": 26,
+              "fill": "#315DC4",
+              "cornerRadius": 6
             },
             {
-              "id": "45014c8a-8758-4eef-bb7f-20ab49244ca2",
+              "id": "4669a39f-e31a-5abe-9a29-b57f887a596a",
               "tag": "Text",
-              "x": 120,
-              "y": 227,
+              "x": 122,
+              "y": 188,
+              "text": "01",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "db7a3521-65c7-5817-a570-f8c74df53e90",
+              "tag": "Text",
+              "x": 168,
+              "y": 187,
+              "text": "重要・緊急",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#315DC4"
+            },
+            {
+              "id": "7001432b-a13e-5e9b-a7a0-fa61676bfeb1",
+              "tag": "Text",
+              "x": 116,
+              "y": 221,
               "text": "今すぐ実行",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "991f9279-286f-408d-a420-0b73505c0550",
+              "id": "22fc20d6-957b-5718-b6a0-630d3e7a8734",
+              "tag": "Rect",
+              "x": 115,
+              "y": 267,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "84d6a064-f47f-564b-b4c1-4b999c7cf944",
               "tag": "Text",
-              "x": 120,
-              "y": 288,
+              "x": 128,
+              "y": 277,
               "text": "[タスク]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "226e6da8-4bb9-4fa6-b4dd-0474bf318e23",
+              "id": "581e845c-7a9f-547d-916b-5f6f1b767bef",
+              "tag": "Rect",
+              "x": 115,
+              "y": 319,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "46e12bbb-1dcc-53e3-9ce7-fd0012732504",
               "tag": "Text",
-              "x": 120,
-              "y": 335,
+              "x": 128,
+              "y": 329,
               "text": "[期限]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "cef714d3-56b8-4a1b-96b3-8c4eb3ea36be",
+              "id": "f7d0c964-cca2-554a-afae-a9a479e016b6",
               "tag": "Rect",
-              "x": 561,
-              "y": 173,
-              "width": 447,
-              "height": 222,
-              "fill": "#FFF1D6",
+              "x": 558,
+              "y": 164,
+              "width": 448,
+              "height": 217,
+              "fill": "#F5E9FF",
               "cornerRadius": 15
             },
             {
-              "id": "df04aad2-5c91-498f-b3a7-433658ed9522",
-              "tag": "Text",
-              "x": 583,
-              "y": 193,
-              "text": "02   /   重要・緊急でない",
-              "fontSize": 16,
-              "fill": "#19334B"
+              "id": "6a760682-8d92-5dab-a9f3-5fdcd81c6028",
+              "tag": "Rect",
+              "x": 576,
+              "y": 184,
+              "width": 40,
+              "height": 26,
+              "fill": "#8649BD",
+              "cornerRadius": 6
             },
             {
-              "id": "870e7030-fcf6-46d6-84d5-13efa15098bf",
+              "id": "5bb496ca-4555-56c4-82e5-b36e819949f0",
               "tag": "Text",
-              "x": 583,
-              "y": 227,
+              "x": 584,
+              "y": 188,
+              "text": "02",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "75618a11-05a3-5da5-9532-3f0c0c941699",
+              "tag": "Text",
+              "x": 630,
+              "y": 187,
+              "text": "重要・緊急でない",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#8649BD"
+            },
+            {
+              "id": "4b4be61a-cb16-5d00-bed5-faf35d12884b",
+              "tag": "Text",
+              "x": 578,
+              "y": 221,
               "text": "予定に入れる",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "ac743401-b4ad-4a4b-885e-d2cc317618fc",
+              "id": "b1b552e6-4a57-53ac-8860-549181bcb593",
+              "tag": "Rect",
+              "x": 577,
+              "y": 267,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "af6c6ad1-1a3e-50ae-be43-3a2427a3d1d8",
               "tag": "Text",
-              "x": 583,
-              "y": 288,
+              "x": 590,
+              "y": 277,
               "text": "[タスク]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "423b006f-1e23-4adc-ad5b-f27a555c62cc",
+              "id": "ab6a67ef-b6bc-5c11-8e04-08165c8ed72e",
+              "tag": "Rect",
+              "x": 577,
+              "y": 319,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "a91f1cea-0938-5b2b-a7ef-d0088ab55466",
               "tag": "Text",
-              "x": 583,
-              "y": 335,
+              "x": 590,
+              "y": 329,
               "text": "[時刻]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "c975dc50-5bf7-440a-ab45-c0395cbe3698",
+              "id": "2f9f60e4-4d1a-544f-9134-219d1c9cc854",
               "tag": "Rect",
-              "x": 98,
-              "y": 411,
-              "width": 447,
-              "height": 222,
-              "fill": "#E4ECFF",
+              "x": 96,
+              "y": 395,
+              "width": 448,
+              "height": 217,
+              "fill": "#DFF4EA",
               "cornerRadius": 15
             },
             {
-              "id": "b5656f7a-86f0-4042-a6cc-b38cdcc81155",
-              "tag": "Text",
-              "x": 120,
-              "y": 431,
-              "text": "03   /   緊急・重要度低",
-              "fontSize": 16,
-              "fill": "#19334B"
+              "id": "2f6cc7af-22e0-55e5-8d9d-8e0eeda65284",
+              "tag": "Rect",
+              "x": 114,
+              "y": 415,
+              "width": 40,
+              "height": 26,
+              "fill": "#0A725D",
+              "cornerRadius": 6
             },
             {
-              "id": "46c636fb-34d8-4fab-bd4c-7e217bfb3d39",
+              "id": "7488e937-4d54-5166-a92e-4661ffebb5bc",
               "tag": "Text",
-              "x": 120,
-              "y": 465,
+              "x": 122,
+              "y": 419,
+              "text": "03",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "05ee38b2-11a3-5b95-a41f-f23201229c8d",
+              "tag": "Text",
+              "x": 168,
+              "y": 418,
+              "text": "緊急・重要度低",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0A725D"
+            },
+            {
+              "id": "273000e3-4c45-54a6-9e15-50c0bdd2f424",
+              "tag": "Text",
+              "x": 116,
+              "y": 452,
               "text": "任せる",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "9085f4db-9363-48c1-931b-39fa1b5922ee",
-              "tag": "Text",
-              "x": 120,
-              "y": 526,
-              "text": "[タスク]",
-              "fontSize": 20,
-              "fill": "#19334B"
-            },
-            {
-              "id": "28149c3b-f724-45f2-9690-b3b9b1433085",
-              "tag": "Text",
-              "x": 120,
-              "y": 573,
-              "text": "[担当者]",
-              "fontSize": 20,
-              "fill": "#19334B"
-            },
-            {
-              "id": "75c24201-a26b-4555-a657-82d93d4e37ac",
+              "id": "ee505c83-d375-57b5-8cb6-ae371da4a5fd",
               "tag": "Rect",
-              "x": 561,
-              "y": 411,
-              "width": 447,
-              "height": 222,
-              "fill": "#F9E6EA",
+              "x": 115,
+              "y": 498,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "52edfd9d-692b-5a50-b354-cecc9b2f1bf9",
+              "tag": "Text",
+              "x": 128,
+              "y": 508,
+              "text": "[タスク]",
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
+            },
+            {
+              "id": "94b696f0-b674-516c-a4b4-ebbddf950401",
+              "tag": "Rect",
+              "x": 115,
+              "y": 550,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "3e917331-fd3e-58ca-861e-27b969dba7f1",
+              "tag": "Text",
+              "x": 128,
+              "y": 560,
+              "text": "[担当者]",
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
+            },
+            {
+              "id": "1ffa143f-5a62-5002-9c89-add70b0e7afb",
+              "tag": "Rect",
+              "x": 558,
+              "y": 395,
+              "width": 448,
+              "height": 217,
+              "fill": "#FFF0D9",
               "cornerRadius": 15
             },
             {
-              "id": "2a1acb3f-eb4e-45c9-927d-a8f8057d48ac",
+              "id": "5c51c173-a720-5c62-9528-7bbdfa06349c",
+              "tag": "Rect",
+              "x": 576,
+              "y": 415,
+              "width": 40,
+              "height": 26,
+              "fill": "#A95512",
+              "cornerRadius": 6
+            },
+            {
+              "id": "4bcb1b9f-bf77-5de6-b2c2-43c7e842a311",
               "tag": "Text",
-              "x": 583,
-              "y": 431,
-              "text": "04   /   優先度が低い",
+              "x": 584,
+              "y": 419,
+              "text": "04",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "f0e78a96-5077-53f2-bbda-88490d0f71de",
+              "tag": "Text",
+              "x": 630,
+              "y": 418,
+              "text": "優先度が低い",
               "fontSize": 16,
-              "fill": "#19334B"
+              "fontWeight": 700,
+              "fill": "#A95512"
             },
             {
-              "id": "5aaee896-6d2b-489d-a335-5c6c9b44c500",
+              "id": "2a6c0530-5f95-50cb-ad91-6eb553e1bbc6",
               "tag": "Text",
-              "x": 583,
-              "y": 465,
+              "x": 578,
+              "y": 452,
               "text": "削除・延期",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "507bb94b-e5be-4f99-add5-c6507b3b3743",
+              "id": "a79c6629-8062-5012-9769-466361703119",
+              "tag": "Rect",
+              "x": 577,
+              "y": 498,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "e7662037-f559-5c3e-8987-7dd59852d968",
               "tag": "Text",
-              "x": 583,
-              "y": 526,
+              "x": 590,
+              "y": 508,
               "text": "[タスク]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "e0f24c52-7bf7-4da3-8168-046608d9c22e",
+              "id": "6567747e-ab00-59c4-9b7a-444f9a66aed2",
+              "tag": "Rect",
+              "x": 577,
+              "y": 550,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "52612d22-902d-583d-ba88-6155ba4dc3dd",
               "tag": "Text",
-              "x": 583,
-              "y": 573,
+              "x": 590,
+              "y": 560,
               "text": "[変更理由]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             }
           ]
         }

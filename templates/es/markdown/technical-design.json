@@ -3,12 +3,12 @@
   "templates": [
     {
       "id": "82b385e2-e752-4920-ac20-0d9419e5d818",
-      "edition": 1,
+      "edition": 2,
       "format": "markdown",
       "title": "Revisión de diseño técnico",
       "category": "Producto y desarrollo",
       "summary": "Compara costes, riesgos y condiciones de reversión.",
-      "content": "# Revisión de diseño técnico\n\n[Nombre del proyecto]  ·  [Responsable]  ·  [Revisor]\n\n## Contexto y motivo\n\n- [Método actual]\n- [Problema]\n- [Objetivo]\n\n## Alcance\n\n- [Incluido]\n- [Excluido]\n\n## Opción\n\n| Opción | Beneficios | Coste | Riesgo |\n| --- | --- | --- | --- |\n| A |   |   |   |\n| B |   |   |   |\n| C |   |   |   |\n\n## Opción elegida\n\n> Ejemplo  ·  Usar caché de lectura sin alterar las escrituras.\n\n- [Método]\n- [Datos o ejemplo]\n- [Entrada] · [Salida]\n\n## Método de verificación\n\n| Caso de uso | Resultado esperado | Indicador |\n| --- | --- | --- |\n|   |   |   |\n|   |   |   |\n|   |   |   |\n\n## Plan de reversión\n\n- [Desencadenante]\n- [Pasos]\n- [Responsable]\n"
+      "content": "# Revisión de diseño técnico\n\n> **Producto y desarrollo**  ·  Compara costes, riesgos y condiciones de reversión.\n\n[Nombre del proyecto]  ·  [Responsable]  ·  [Revisor]\n\n## 01　Contexto y motivo\n\n- **Método actual**　…\n- **Problema**　…\n- **Objetivo**　…\n\n## 02　Alcance\n\n- **Incluido**　…\n- **Excluido**　…\n\n## 03　Opción\n\n| Opción | Beneficios | Coste | Riesgo |\n| --- | --- | --- | --- |\n| A | Progreso | Horas reales | Diferencia |\n| B |   |   |   |\n| C |   |   |   |\n\n## 04　Opción elegida\n\n> **Ejemplo**　Usar caché de lectura sin alterar las escrituras.\n\n- **Método**　…\n- **Datos o ejemplo**　…\n- [Entrada] · [Salida]\n\n## 05　Método de verificación\n\n| Caso de uso | Resultado esperado | Indicador |\n| --- | --- | --- |\n| Pruebas | Finalizado | 99% |\n|   |   |   |\n|   |   |   |\n\n## 06　Plan de reversión\n\n- **Desencadenante**　…\n- **Pasos**　…\n- **Responsable**　…\n"
     }
   ]
 }

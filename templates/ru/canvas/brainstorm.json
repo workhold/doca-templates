@@ -3,7 +3,7 @@
   "templates": [
     {
       "id": "ce8a2c4d-aba4-4922-b62c-52319dfcfc95",
-      "edition": 1,
+      "edition": 2,
       "format": "canvas",
       "title": "Мозговой штурм",
       "category": "Командная работа",
@@ -14,286 +14,514 @@
         "scene": {
           "children": [
             {
-              "id": "50b7f666-bfed-43b8-891a-9aecfe3988b7",
+              "id": "049ccb0d-19d8-57ac-8c2c-9311bf441e14",
+              "tag": "Rect",
+              "x": 96,
+              "y": 79,
+              "width": 7,
+              "height": 58,
+              "fill": "#0D393C",
+              "cornerRadius": 3
+            },
+            {
+              "id": "766ae539-a0f5-5561-b6c3-51e88bf312d4",
               "tag": "Text",
-              "x": 98,
-              "y": 73,
+              "x": 120,
+              "y": 72,
               "text": "Мозговой штурм",
-              "fontSize": 32,
-              "fill": "#19334B"
+              "fontSize": 30,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "98e90457-f2c4-4330-b703-cf26fe1acd79",
+              "id": "690834cc-36cf-519f-a727-5209e1a00937",
               "tag": "Text",
-              "x": 98,
-              "y": 117,
+              "x": 120,
+              "y": 114,
               "text": "Объедините идеи и придумайте небольшой эксперимент.",
-              "fontSize": 17,
-              "fill": "#42566A"
+              "fontSize": 16,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "751e839e-89fe-4b0f-8cd1-83dbf18650d0",
+              "id": "21213a79-e747-51f5-aa0e-d2eed2c8a554",
               "tag": "Rect",
-              "x": 98,
-              "y": 173,
-              "width": 215,
-              "height": 453,
-              "fill": "#E3F3ED",
-              "cornerRadius": 15
+              "x": 96,
+              "y": 164,
+              "width": 217,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
             },
             {
-              "id": "5989c723-7a15-4ce6-be50-2d6e54f88f9d",
+              "id": "cb15ca9e-469b-5208-8d2c-2f681c60e0a5",
+              "tag": "Rect",
+              "x": 96,
+              "y": 164,
+              "width": 217,
+              "height": 67,
+              "fill": "#E5EDFE",
+              "cornerRadius": 12
+            },
+            {
+              "id": "482302c2-2c34-5dc7-8372-8264a3013fb9",
+              "tag": "Rect",
+              "x": 111,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "20d4d00d-7fe3-57a6-80ea-c7843d552794",
               "tag": "Text",
-              "x": 117,
+              "x": 110,
               "y": 192,
-              "text": "01   /   04",
-              "fontSize": 15,
-              "fill": "#19334B"
-            },
-            {
-              "id": "0f6af594-70f2-4b8b-a4ec-dedaf32199af",
-              "tag": "Text",
-              "x": 117,
-              "y": 227,
               "text": "Проблема",
-              "fontSize": 24,
-              "fill": "#19334B"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#315DC4"
             },
             {
-              "id": "9a8beb3f-f7f5-4801-9ab5-de58c84d5605",
+              "id": "29fb526b-bb86-595e-bcb0-6e7790fcf6b8",
               "tag": "Rect",
-              "x": 110,
-              "y": 281,
-              "width": 191,
-              "height": 132,
+              "x": 107,
+              "y": 244,
+              "width": 195,
+              "height": 163,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "7907f625-f525-467d-a72b-71057e6abd64",
-              "tag": "Text",
-              "x": 122,
-              "y": 299,
-              "text": "[Целевая аудитория]",
-              "fontSize": 14,
-              "fill": "#19334B"
-            },
-            {
-              "id": "cd7ad078-ab88-4d0f-8013-dd37f0405b69",
+              "id": "8bb81277-9155-5bb1-908d-8c6be9e6f7f5",
               "tag": "Rect",
-              "x": 110,
-              "y": 429,
-              "width": 191,
-              "height": 132,
-              "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "x": 118,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
             },
             {
-              "id": "cf680556-c614-49f8-a4ee-304a405c71d0",
+              "id": "29332029-5572-5c57-9692-1b305fc82d48",
               "tag": "Text",
-              "x": 122,
-              "y": 447,
-              "text": "[Затруднение]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "2d425f23-e0d7-4ec4-8dee-e6b4a311049b",
-              "tag": "Rect",
-              "x": 329,
-              "y": 173,
-              "width": 215,
-              "height": 453,
-              "fill": "#FFF1D6",
-              "cornerRadius": 15
-            },
-            {
-              "id": "560c827c-cfb8-4408-935a-a81fc12595bc",
-              "tag": "Text",
-              "x": 348,
-              "y": 192,
-              "text": "02   /   04",
+              "x": 132,
+              "y": 253,
+              "text": "Целевая аудитория",
               "fontSize": 15,
-              "fill": "#19334B"
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "9f9f8fde-25e0-44f7-afa9-c93cbb429b05",
+              "id": "e88f5445-f833-5064-b901-3825c0c1d2af",
+              "tag": "Rect",
+              "x": 120,
+              "y": 385,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "41b6ab45-047c-5212-80be-8603f344b31a",
+              "tag": "Rect",
+              "x": 107,
+              "y": 416,
+              "width": 195,
+              "height": 163,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "9f35771b-0686-540f-afb4-bfdccd3e3d4d",
+              "tag": "Rect",
+              "x": 118,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "443b6692-c013-513b-b012-bcf7f57b394e",
               "tag": "Text",
-              "x": 348,
-              "y": 227,
+              "x": 132,
+              "y": 425,
+              "text": "Затруднение",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "3bf786bb-fe79-579a-945e-8d0b80963510",
+              "tag": "Rect",
+              "x": 120,
+              "y": 557,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "3ca0cb05-4dcb-59ee-8d0a-a5bc05db80a9",
+              "tag": "Rect",
+              "x": 327,
+              "y": 164,
+              "width": 217,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "41a525c7-a716-50d8-82e9-fedf451855f8",
+              "tag": "Rect",
+              "x": 327,
+              "y": 164,
+              "width": 217,
+              "height": 67,
+              "fill": "#F5E9FF",
+              "cornerRadius": 12
+            },
+            {
+              "id": "a789b9d0-414a-5328-b1d9-92f42f32b2f1",
+              "tag": "Rect",
+              "x": 342,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "a0d8c108-c572-5e34-bc15-31483f72af25",
+              "tag": "Text",
+              "x": 341,
+              "y": 192,
               "text": "Новые идеи",
-              "fontSize": 24,
-              "fill": "#19334B"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#8649BD"
             },
             {
-              "id": "8de76a40-4555-4dfd-b411-69a4b64bf000",
+              "id": "b21f86b3-a3fc-5990-9851-fcd21ec9cf6c",
               "tag": "Rect",
-              "x": 341,
-              "y": 281,
-              "width": 191,
-              "height": 132,
+              "x": 338,
+              "y": 244,
+              "width": 195,
+              "height": 163,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "b7d30157-61fb-4bc9-9fb4-14c1fcd60380",
-              "tag": "Text",
-              "x": 353,
-              "y": 299,
-              "text": "[Вариант]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "33302eaf-d3fb-460b-90ce-12fc0577ca0a",
+              "id": "bb28b962-0b66-5c84-9a47-62d47a5ec6d9",
               "tag": "Rect",
-              "x": 341,
-              "y": 429,
-              "width": 191,
-              "height": 132,
+              "x": 349,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "bfd343da-dc22-52eb-b2cc-856ee358c2c4",
+              "tag": "Text",
+              "x": 363,
+              "y": 253,
+              "text": "Вариант",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "4167d401-ea00-5c3f-9395-9592dcb0aea3",
+              "tag": "Rect",
+              "x": 351,
+              "y": 385,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "c30982ae-841a-54b3-8f8b-8a8697a9dac7",
+              "tag": "Rect",
+              "x": 338,
+              "y": 416,
+              "width": 195,
+              "height": 163,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "d10bc8af-45da-4853-88e7-73b168f66da0",
-              "tag": "Text",
-              "x": 353,
-              "y": 447,
-              "text": "[Преимущества]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "38db112c-2d7a-4db9-bca6-bf801bba2075",
+              "id": "08031e66-7fec-5c18-b86b-92d2515a292e",
               "tag": "Rect",
-              "x": 560,
-              "y": 173,
-              "width": 215,
-              "height": 453,
-              "fill": "#E4ECFF",
-              "cornerRadius": 15
+              "x": 349,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
             },
             {
-              "id": "de822a0a-2a62-41d7-90c8-7a615e2650b1",
+              "id": "f9b04c45-255e-5233-8ae4-ce77327ca298",
               "tag": "Text",
-              "x": 579,
+              "x": 363,
+              "y": 425,
+              "text": "Преимущества",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "fdb3ee8d-696a-51a5-9458-15a93b7e70cb",
+              "tag": "Rect",
+              "x": 351,
+              "y": 557,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "615e76c3-8713-59b7-812a-cbb34093bca2",
+              "tag": "Rect",
+              "x": 558,
+              "y": 164,
+              "width": 217,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "7f551f53-3809-535f-af6e-3e5f9139bf3c",
+              "tag": "Rect",
+              "x": 558,
+              "y": 164,
+              "width": 217,
+              "height": 67,
+              "fill": "#DFF4EA",
+              "cornerRadius": 12
+            },
+            {
+              "id": "8995b1c1-8a31-55f5-bda3-53e859c6e851",
+              "tag": "Rect",
+              "x": 573,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "24247fa2-f86b-5efa-817c-baf9619df992",
+              "tag": "Text",
+              "x": 572,
               "y": 192,
-              "text": "03   /   04",
-              "fontSize": 15,
-              "fill": "#19334B"
-            },
-            {
-              "id": "7548720e-5b5a-4ec6-a25f-1f4a4c06e5de",
-              "tag": "Text",
-              "x": 579,
-              "y": 227,
               "text": "Объединить",
-              "fontSize": 24,
-              "fill": "#19334B"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#0A725D"
             },
             {
-              "id": "7e58b150-0df3-4c8d-908b-9ece3ed132b8",
+              "id": "9ddb467d-471a-51f7-b124-045d0c442e38",
               "tag": "Rect",
-              "x": 572,
-              "y": 281,
-              "width": 191,
-              "height": 132,
+              "x": 569,
+              "y": 244,
+              "width": 195,
+              "height": 163,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "997c12cf-5ec3-4b61-bbc3-015c9a5281ac",
-              "tag": "Text",
-              "x": 584,
-              "y": 299,
-              "text": "[Основная мысль]",
-              "fontSize": 17,
-              "fill": "#19334B"
-            },
-            {
-              "id": "0dd6bc74-4e9e-42cb-9d9b-56efc5657c96",
+              "id": "1e615c9f-37a0-56f9-bfa5-f16caf5dad06",
               "tag": "Rect",
-              "x": 572,
-              "y": 429,
-              "width": 191,
-              "height": 132,
+              "x": 580,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "5221e800-3968-5602-a082-b173da8a39e4",
+              "tag": "Text",
+              "x": 594,
+              "y": 253,
+              "text": "Основная мысль",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "3f5fca8b-d1cc-592e-8548-fbd41689a47e",
+              "tag": "Rect",
+              "x": 582,
+              "y": 385,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "abb20663-03b8-55ec-8043-1e34511b3086",
+              "tag": "Rect",
+              "x": 569,
+              "y": 416,
+              "width": 195,
+              "height": 163,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "bb9e6ccf-3142-4eed-afe9-b2b40ef8d90b",
-              "tag": "Text",
-              "x": 584,
-              "y": 447,
-              "text": "[Отличия]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "c6f7cd5b-4a4a-4422-86a3-80cbcd93dfdb",
+              "id": "b56d1fb4-cd07-5526-b75e-77b65c60c0e3",
               "tag": "Rect",
-              "x": 791,
-              "y": 173,
-              "width": 215,
-              "height": 453,
-              "fill": "#F9E6EA",
-              "cornerRadius": 15
+              "x": 580,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
             },
             {
-              "id": "34c1065b-6e33-4087-afdb-a19bf0c617d4",
+              "id": "7cb6ffa6-d133-51a5-860c-c0f8c75ddda6",
               "tag": "Text",
-              "x": 810,
+              "x": 594,
+              "y": 425,
+              "text": "Отличия",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "b99a92df-f9b5-5213-9759-926081f00dd9",
+              "tag": "Rect",
+              "x": 582,
+              "y": 557,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "98546922-8964-568a-aba8-871ca4279468",
+              "tag": "Rect",
+              "x": 789,
+              "y": 164,
+              "width": 217,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "af37bfc9-18db-5220-a301-7d4c507d7cc9",
+              "tag": "Rect",
+              "x": 789,
+              "y": 164,
+              "width": 217,
+              "height": 67,
+              "fill": "#FFF0D9",
+              "cornerRadius": 12
+            },
+            {
+              "id": "9a4f53fd-8cf3-58d3-9da8-9c844a6d3635",
+              "tag": "Rect",
+              "x": 804,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#A95512",
+              "cornerRadius": 3
+            },
+            {
+              "id": "69387270-4cbb-5155-8999-a09e24f66a49",
+              "tag": "Text",
+              "x": 803,
               "y": 192,
-              "text": "04   /   04",
-              "fontSize": 15,
-              "fill": "#19334B"
-            },
-            {
-              "id": "1a4483f7-dd75-4616-ad6f-1ab19b3064e2",
-              "tag": "Text",
-              "x": 810,
-              "y": 227,
               "text": "Применение",
-              "fontSize": 24,
-              "fill": "#19334B"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#A95512"
             },
             {
-              "id": "2246b120-1f09-4b30-b335-7d3740eb4ade",
+              "id": "44fb0c8c-b063-5402-9484-b56199fd5734",
               "tag": "Rect",
-              "x": 803,
-              "y": 281,
-              "width": 191,
-              "height": 132,
+              "x": 800,
+              "y": 244,
+              "width": 195,
+              "height": 163,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "0053c9ad-bf92-4d77-bef7-b656375fcfbe",
-              "tag": "Text",
-              "x": 815,
-              "y": 299,
-              "text": "[Метод]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "0c6ea171-a599-4213-a3cb-1ce2ca920282",
+              "id": "117755e0-0479-5e66-93dc-b6410c20d7a8",
               "tag": "Rect",
-              "x": 803,
-              "y": 429,
-              "width": 191,
-              "height": 132,
-              "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "x": 811,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#A95512",
+              "cornerRadius": 3
             },
             {
-              "id": "842c5c8d-cc2e-49a5-bc8b-6fdede764f56",
+              "id": "36c3bb3d-3bc6-53a7-b39e-6f9a4d75eb71",
               "tag": "Text",
-              "x": 815,
-              "y": 447,
-              "text": "[Условия успеха]",
-              "fontSize": 17,
-              "fill": "#19334B"
+              "x": 825,
+              "y": 253,
+              "text": "Метод",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "af99e848-6b23-5d86-b525-79bfe3e2b1e8",
+              "tag": "Rect",
+              "x": 813,
+              "y": 385,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "5b56b698-1641-51c8-9509-2f199a45f601",
+              "tag": "Rect",
+              "x": 800,
+              "y": 416,
+              "width": 195,
+              "height": 163,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "b6639bb1-9b2c-5ff6-a632-fd2947097be8",
+              "tag": "Rect",
+              "x": 811,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#A95512",
+              "cornerRadius": 3
+            },
+            {
+              "id": "8380c712-d03a-534b-9ff8-029ffc41cabd",
+              "tag": "Text",
+              "x": 825,
+              "y": 425,
+              "text": "Условия успеха",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "c88a377c-8b40-5084-b21b-a06829c7104f",
+              "tag": "Rect",
+              "x": 813,
+              "y": 557,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             }
           ]
         }

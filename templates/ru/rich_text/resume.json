@@ -3,205 +3,300 @@
   "templates": [
     {
       "id": "7a91be58-cf7d-4343-9fed-8d29a6a823d1",
-      "edition": 1,
+      "edition": 2,
       "format": "rich_text",
       "title": "Резюме",
       "category": "Персонал и подбор",
       "summary": "Подберите для вакансии примеры действий и измеримых результатов.",
       "content": [
         {
-          "id": "761d9cfb-06e7-469e-a0bc-442ba4528cbc",
           "type": "paragraph",
-          "children": [
-            {
-              "text": "Резюме",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "75b19980-1780-4601-918f-3a7ab61db8be",
-          "type": "paragraph",
+          "id": "03252443-08cf-55c7-a1f2-f3b299d54747",
           "children": [
             {
               "text": "[Имя]   /   [Должность]",
+              "color": "#362355",
               "bold": true
             }
-          ]
+          ],
+          "title": "h1"
         },
         {
-          "id": "5dc5458f-12a6-451d-b0c9-57ade6c91b17",
           "type": "paragraph",
+          "id": "75fddefb-714d-5c3f-876f-dd2a8cd19303",
           "children": [
             {
-              "text": "[Электронная почта]    ·    [Телефон]"
+              "text": "[Электронная почта]    ·    [Телефон]",
+              "color": "#6944C2",
+              "fontSize": 15
             }
           ]
         },
         {
-          "id": "d73da597-fc40-4c91-be49-4a98bdd5c4a9",
           "type": "paragraph",
+          "id": "d6c839fb-ce3f-57fc-a21a-b785ee06bf70",
           "children": [
             {
-              "text": "01   О себе",
-              "bold": true
+              "text": " 01 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  О себе",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "84e0ba45-8d7c-5aa8-8111-aa8a0565e978",
+          "children": [
+            {
+              "text": "Сильные стороны   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "7dc8e05d-e461-4495-b607-0bfc4120244e",
           "type": "paragraph",
+          "id": "3c7dec71-afff-5d9b-818c-bd3fadb8c108",
           "children": [
             {
-              "text": "•  [Сильные стороны]"
+              "text": "Опыт работы   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "c8af3dc5-0c7b-48d7-8ceb-1e7f8fbc10f3",
           "type": "paragraph",
+          "id": "449aef98-5abd-5224-9024-65710c9d08c9",
           "children": [
             {
-              "text": "•  [Опыт работы]"
+              "text": " 02 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  Опыт работы",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "cba98f01-c27b-594d-b627-010c2429b0fb",
+          "children": [
+            {
+              "text": " Пример ",
+              "bold": true,
+              "backgroundColor": "#EEE8FF",
+              "color": "#6944C2",
+              "fontSize": 14
+            },
+            {
+              "text": "   Время еженедельной сверки сократилось с 3 часов до 40 минут.",
+              "color": "#40526D",
+              "fontSize": 15
             }
           ]
         },
         {
-          "id": "f6d113fa-2fa3-4c30-9271-4932b98f34b4",
           "type": "paragraph",
+          "id": "e2c03ab0-8eb3-5b7d-9eb2-07f92c9ebfc4",
           "children": [
             {
-              "text": "02   Опыт работы",
-              "bold": true
+              "text": "[Компания]     [Должность]     [Период]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "d7c328d0-14db-471b-88ef-f70cab210e2a",
           "type": "paragraph",
+          "id": "7c1715a4-d611-50bd-b1fe-e52fb0dc793d",
           "children": [
             {
-              "text": "Пример  ·  Время еженедельной сверки сократилось с 3 часов до 40 минут."
+              "text": "Обязанности   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "0dcdd86c-6571-45b2-8473-f804a4fb963e",
           "type": "paragraph",
+          "id": "bfe51f86-bc55-51de-8f72-ce397bc95279",
           "children": [
             {
-              "text": "•  [Компания]     [Должность]     [Период]"
+              "text": "Измеримый результат   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "87a07b19-cd05-4de7-a820-55b078de3886",
           "type": "paragraph",
+          "id": "d8bc94cc-13ae-5f12-8e87-40eb46c0bfb1",
           "children": [
             {
-              "text": "•  [Обязанности]"
+              "text": " 03 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  Название проекта",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "dbaa1f8e-bca6-52e0-8ca4-f3890dc2a5a0",
+          "children": [
+            {
+              "text": "[Название проекта]     [Должность]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "07a8e41f-6926-4951-8abd-b9e72a21835c",
           "type": "paragraph",
+          "id": "6a24b553-459e-5743-8566-3035f642ab4f",
           "children": [
             {
-              "text": "•  [Измеримый результат]"
+              "text": "Проблема   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "0559b259-3e61-4405-ba0c-8a59355849e3",
           "type": "paragraph",
+          "id": "e9f9010d-5b28-59cf-ba60-df1e6a2161d6",
           "children": [
             {
-              "text": "03   Название проекта",
-              "bold": true
+              "text": "Действие   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "7a31e633-801e-4ed9-8ebc-cad0f676c8f8",
           "type": "paragraph",
+          "id": "16415f86-60ec-5c75-bf19-e453359e013d",
           "children": [
             {
-              "text": "•  [Название проекта]     [Должность]"
+              "text": "[Измеримый результат]     [Портфолио]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "45644266-30cc-472f-a846-76a2f6ade728",
           "type": "paragraph",
+          "id": "2ce19f09-762f-506a-b71d-9463b2584462",
           "children": [
             {
-              "text": "•  [Проблема]"
+              "text": " 04 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  Образование",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "621ae448-809b-54f3-b5d3-847be395a156",
+          "children": [
+            {
+              "text": "[Учебное заведение]     [Специальность]     [Степень]     [Период]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "6ab31c69-1e0a-496a-abfd-dd9758923029",
           "type": "paragraph",
+          "id": "fc3e597d-a8cd-5b69-aed8-37155c5b48f0",
           "children": [
             {
-              "text": "•  [Действие]"
+              "text": " 05 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  Навыки",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "ceb34684-bd38-5b7b-a347-96e4319d497f",
+          "children": [
+            {
+              "text": "[Навыки]     [Уровень]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "e42e1462-e5c9-4805-8370-c71d1b1d0d78",
           "type": "paragraph",
+          "id": "f4252fa0-9ee1-5720-9fad-516e699e0e8b",
           "children": [
             {
-              "text": "•  [Измеримый результат]     [Портфолио]"
-            }
-          ]
-        },
-        {
-          "id": "c0b737d2-4bd3-45fa-96ac-3e5417945447",
-          "type": "paragraph",
-          "children": [
+              "text": "Пример   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
             {
-              "text": "04   Образование",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "433a8d08-9017-4d43-881b-a56fda7441d8",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [Учебное заведение]     [Специальность]     [Степень]     [Период]"
-            }
-          ]
-        },
-        {
-          "id": "aac05c20-488d-45f8-9d1d-c5fde6fcd25a",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "05   Навыки",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "18e8a627-2aa3-4afa-bc58-cb15e29b4c40",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [Навыки]     [Уровень]"
-            }
-          ]
-        },
-        {
-          "id": "f3b478f7-f5d3-41db-8494-b0576101ffb1",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [Пример]"
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         }

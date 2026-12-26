@@ -3,7 +3,7 @@
   "templates": [
     {
       "id": "b0cc8455-73e3-4a2a-b9e8-a43544eb7138",
-      "edition": 1,
+      "edition": 2,
       "format": "presentation",
       "title": "季度經營報告",
       "category": "工作報告",
@@ -26,22 +26,43 @@
         "slides": {
           "slide-643621e7-baf1-427a-8d0f-6d11f05c871d": {
             "id": "slide-643621e7-baf1-427a-8d0f-6d11f05c871d",
-            "background": "#273553",
+            "background": "#16345C",
             "elementOrder": [
-              "text-c4cee5ee-92c0-4c19-9f14-840d4a965f5e",
-              "text-89f5f227-3ce9-4e3f-8fa3-61ab1bab97e5",
-              "text-c56cb2f9-7be2-4cc9-af8b-2c136590dc61",
-              "text-d501cb8e-6688-4fe9-9aa4-f2661b4bc4ce"
+              "shape-8b1b950b-a568-5828-9941-fee644dc9ade",
+              "text-d001ce6a-1cc7-5840-8a53-305f1d75f0b7",
+              "text-591f8a2e-14b2-549b-ac15-eec5dfab0208",
+              "text-f79e52e8-81a4-5032-9097-d067c6b4531d",
+              "text-1682d11e-05f1-5d48-a0ad-a845b64c4f9c",
+              "shape-1f358101-3e81-5c3f-b885-416107bf7b29",
+              "shape-2bdc98e6-472a-595e-9758-7130d796bb8e",
+              "shape-2dca2080-60ff-5613-94e9-f56c3ff88768",
+              "shape-05c440cf-aa63-5894-8fb6-990a7492c855",
+              "shape-53c1d7e7-041f-53bc-8ac8-79f1e10376fd"
             ],
             "elements": {
-              "text-c4cee5ee-92c0-4c19-9f14-840d4a965f5e": {
-                "id": "text-c4cee5ee-92c0-4c19-9f14-840d4a965f5e",
+              "shape-8b1b950b-a568-5828-9941-fee644dc9ade": {
+                "id": "shape-8b1b950b-a568-5828-9941-fee644dc9ade",
+                "type": "shape",
+                "transform": {
+                  "x": 685800,
+                  "y": 685800,
+                  "width": 95250,
+                  "height": 257175,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#92CDFF",
+                "strokeWidth": 0,
+                "stroke": "#92CDFF"
+              },
+              "text-d001ce6a-1cc7-5840-8a53-305f1d75f0b7": {
+                "id": "text-d001ce6a-1cc7-5840-8a53-305f1d75f0b7",
                 "type": "text",
                 "transform": {
-                  "x": 840000,
-                  "y": 555000,
-                  "width": 10400000,
-                  "height": 480000,
+                  "x": 971550,
+                  "y": 571500,
+                  "width": 6286500,
+                  "height": 476250,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -49,23 +70,26 @@
                     "type": "paragraph",
                     "children": [
                       {
-                        "text": "01  /  05     ",
-                        "fontSize": 16,
-                        "color": "#FFCE82"
+                        "text": "工作報告",
+                        "color": "#92CDFF",
+                        "fontSize": 17,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#FFCE82"
+                "padding": 0,
+                "fill": "#92CDFF",
+                "verticalAlign": "middle"
               },
-              "text-89f5f227-3ce9-4e3f-8fa3-61ab1bab97e5": {
-                "id": "text-89f5f227-3ce9-4e3f-8fa3-61ab1bab97e5",
+              "text-591f8a2e-14b2-549b-ac15-eec5dfab0208": {
+                "id": "text-591f8a2e-14b2-549b-ac15-eec5dfab0208",
                 "type": "text",
                 "transform": {
-                  "x": 840000,
-                  "y": 1800000,
-                  "width": 10400000,
-                  "height": 1120000,
+                  "x": 666750,
+                  "y": 1752600,
+                  "width": 6772275,
+                  "height": 1133475,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -74,22 +98,25 @@
                     "children": [
                       {
                         "text": "季度經營報告",
-                        "fontSize": 44,
-                        "color": "#FFFFFF"
+                        "color": "#FFFFFF",
+                        "fontSize": 58,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#FFFFFF"
+                "padding": 0,
+                "fill": "#FFFFFF",
+                "verticalAlign": "middle"
               },
-              "text-c56cb2f9-7be2-4cc9-af8b-2c136590dc61": {
-                "id": "text-c56cb2f9-7be2-4cc9-af8b-2c136590dc61",
+              "text-f79e52e8-81a4-5032-9097-d067c6b4531d": {
+                "id": "text-f79e52e8-81a4-5032-9097-d067c6b4531d",
                 "type": "text",
                 "transform": {
-                  "x": 860000,
-                  "y": 3460000,
-                  "width": 10100000,
-                  "height": 780000,
+                  "x": 704850,
+                  "y": 2952750,
+                  "width": 6496050,
+                  "height": 571500,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -98,22 +125,25 @@
                     "children": [
                       {
                         "text": "[部門]",
-                        "fontSize": 26,
-                        "color": "#FFFFFF"
+                        "color": "#DFEBFF",
+                        "fontSize": 25,
+                        "bold": false
                       }
                     ]
                   }
                 ],
-                "fill": "#FFFFFF"
+                "padding": 0,
+                "fill": "#DFEBFF",
+                "verticalAlign": "middle"
               },
-              "text-d501cb8e-6688-4fe9-9aa4-f2661b4bc4ce": {
-                "id": "text-d501cb8e-6688-4fe9-9aa4-f2661b4bc4ce",
+              "text-1682d11e-05f1-5d48-a0ad-a845b64c4f9c": {
+                "id": "text-1682d11e-05f1-5d48-a0ad-a845b64c4f9c",
                 "type": "text",
                 "transform": {
-                  "x": 860000,
-                  "y": 4330000,
-                  "width": 10100000,
-                  "height": 780000,
+                  "x": 704850,
+                  "y": 5591175,
+                  "width": 6477000,
+                  "height": 571500,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -122,42 +152,145 @@
                     "children": [
                       {
                         "text": "[起止日期]",
-                        "fontSize": 20,
-                        "color": "#FFCE82"
+                        "color": "#FFFFFF",
+                        "fontSize": 17,
+                        "bold": false
                       }
                     ]
                   }
                 ],
-                "fill": "#FFCE82"
+                "padding": 0,
+                "fill": "#FFFFFF",
+                "verticalAlign": "middle"
+              },
+              "shape-1f358101-3e81-5c3f-b885-416107bf7b29": {
+                "id": "shape-1f358101-3e81-5c3f-b885-416107bf7b29",
+                "type": "shape",
+                "transform": {
+                  "x": 7715250,
+                  "y": 590550,
+                  "width": 3867150,
+                  "height": 5676900,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#265CDE",
+                "strokeWidth": 0,
+                "stroke": "#265CDE"
+              },
+              "shape-2bdc98e6-472a-595e-9758-7130d796bb8e": {
+                "id": "shape-2bdc98e6-472a-595e-9758-7130d796bb8e",
+                "type": "shape",
+                "transform": {
+                  "x": 8143875,
+                  "y": 4391025,
+                  "width": 581025,
+                  "height": 1123950,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#DFEBFF",
+                "strokeWidth": 0,
+                "stroke": "#DFEBFF"
+              },
+              "shape-2dca2080-60ff-5613-94e9-f56c3ff88768": {
+                "id": "shape-2dca2080-60ff-5613-94e9-f56c3ff88768",
+                "type": "shape",
+                "transform": {
+                  "x": 8934450,
+                  "y": 3609975,
+                  "width": 581025,
+                  "height": 1905000,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#92CDFF",
+                "strokeWidth": 0,
+                "stroke": "#92CDFF"
+              },
+              "shape-05c440cf-aa63-5894-8fb6-990a7492c855": {
+                "id": "shape-05c440cf-aa63-5894-8fb6-990a7492c855",
+                "type": "shape",
+                "transform": {
+                  "x": 9725025,
+                  "y": 2705100,
+                  "width": 581025,
+                  "height": 2809875,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#DFEBFF",
+                "strokeWidth": 0,
+                "stroke": "#DFEBFF"
+              },
+              "shape-53c1d7e7-041f-53bc-8ac8-79f1e10376fd": {
+                "id": "shape-53c1d7e7-041f-53bc-8ac8-79f1e10376fd",
+                "type": "shape",
+                "transform": {
+                  "x": 10515600,
+                  "y": 1495425,
+                  "width": 581025,
+                  "height": 4019550,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#FFFFFF",
+                "strokeWidth": 0,
+                "stroke": "#FFFFFF"
               }
             }
           },
           "slide-f84596b9-1d96-463f-b5c8-a20b14fe7aca": {
             "id": "slide-f84596b9-1d96-463f-b5c8-a20b14fe7aca",
-            "background": "#F5F7FA",
+            "background": "#F6F8FC",
             "elementOrder": [
-              "text-e20dea20-7a5a-452a-817f-1129720a115c",
-              "text-3624f8a0-93ad-4575-a7ce-580e7c280385",
-              "text-4bedb49e-6e2e-49e6-b2a1-77a600014e6f",
-              "text-0e43ee39-fec4-4597-8aea-1714609793e7",
-              "text-c8da605e-e701-4344-82ba-a9c1c878606e",
-              "text-663a6ccd-45ac-4bed-968f-bd47edba59e0",
-              "text-35a6afb4-ca5e-4bd3-a634-394335f1c495",
-              "text-b1ee1c8f-1958-4aae-8845-305cdfb2661e",
-              "text-25401504-847f-47ee-a3d3-5ee5de9a3a4e",
-              "text-ac97e919-69e9-4f53-935c-10da0b99fd2c",
-              "text-e45b1212-a3db-4f09-a029-3c2c1cba6f1d",
-              "text-0111ec80-5ac7-4d5a-b266-1463990b2354"
+              "shape-7216756c-f710-578b-ba1f-e6d16276d7d4",
+              "text-4e04f4ae-9c9c-55b1-b1f2-a132d10c22a4",
+              "text-24bc637a-e6cb-5e8c-923c-83b8cabfa14a",
+              "text-f4734f0b-d1f8-5651-9e93-393517220a68",
+              "text-2dc3c33f-5096-5231-8ad9-c5c45ccaf4f0",
+              "shape-67ceccc4-476d-5ba4-be3d-673d2e0ec7ff",
+              "shape-3443256b-c5d1-508d-aec6-b4e1241c511d",
+              "text-c8c8b0dd-7080-5a98-85f0-8d5363f0332b",
+              "text-a25bb215-27bc-576f-96a4-15ecf6d477c7",
+              "text-e42ca104-8cce-5a5c-b74c-f1b11981e2ba",
+              "shape-0756f34b-1794-5759-be19-20995ac685ac",
+              "shape-2246aba9-042c-5817-9cc6-bbbad3ee12b1",
+              "text-08d23aaa-a229-53fd-8f77-e9f77799827d",
+              "text-881da4ab-12fd-5007-9f8c-d89c812cc1c4",
+              "text-419d44fc-fadf-5783-bf3d-fcd9803d5a98",
+              "shape-b54e9519-a027-540d-925d-b37b63fb0d11",
+              "shape-2c3a142a-3525-5816-853a-5671290d30f9",
+              "text-b66af1ca-6161-5593-8817-332961b901be",
+              "text-e316bde9-22e4-5832-bb7c-3fcf96ff32f6",
+              "text-3c556451-3be2-5526-aa2d-473337278684",
+              "shape-cc133f9a-f68c-566c-ae20-0a5533eb8ac7",
+              "shape-f0f327c5-65bb-5ff5-9b33-a2a8f4824c6b"
             ],
             "elements": {
-              "text-e20dea20-7a5a-452a-817f-1129720a115c": {
-                "id": "text-e20dea20-7a5a-452a-817f-1129720a115c",
+              "shape-7216756c-f710-578b-ba1f-e6d16276d7d4": {
+                "id": "shape-7216756c-f710-578b-ba1f-e6d16276d7d4",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 542925,
+                  "width": 361950,
+                  "height": 66675,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#265CDE",
+                "strokeWidth": 0,
+                "stroke": "#265CDE"
+              },
+              "text-4e04f4ae-9c9c-55b1-b1f2-a132d10c22a4": {
+                "id": "text-4e04f4ae-9c9c-55b1-b1f2-a132d10c22a4",
                 "type": "text",
                 "transform": {
-                  "x": 840000,
-                  "y": 555000,
-                  "width": 10400000,
-                  "height": 480000,
+                  "x": 1162050,
+                  "y": 342900,
+                  "width": 8963025,
+                  "height": 457200,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -165,23 +298,53 @@
                     "type": "paragraph",
                     "children": [
                       {
-                        "text": "02  /  05     季度經營報告",
-                        "fontSize": 16,
-                        "color": "#206D66"
+                        "text": "季度經營報告",
+                        "color": "#265CDE",
+                        "fontSize": 15,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#206D66"
+                "padding": 0,
+                "fill": "#265CDE",
+                "verticalAlign": "middle"
               },
-              "text-3624f8a0-93ad-4575-a7ce-580e7c280385": {
-                "id": "text-3624f8a0-93ad-4575-a7ce-580e7c280385",
+              "text-24bc637a-e6cb-5e8c-923c-83b8cabfa14a": {
+                "id": "text-24bc637a-e6cb-5e8c-923c-83b8cabfa14a",
                 "type": "text",
                 "transform": {
-                  "x": 840000,
-                  "y": 1290000,
-                  "width": 10400000,
-                  "height": 1120000,
+                  "x": 10429875,
+                  "y": 342900,
+                  "width": 1152525,
+                  "height": 457200,
+                  "rotation": 0
+                },
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "children": [
+                      {
+                        "text": "02  /  05",
+                        "color": "#16345C",
+                        "fontSize": 14,
+                        "bold": false
+                      }
+                    ]
+                  }
+                ],
+                "padding": 0,
+                "fill": "#16345C",
+                "verticalAlign": "middle"
+              },
+              "text-f4734f0b-d1f8-5651-9e93-393517220a68": {
+                "id": "text-f4734f0b-d1f8-5651-9e93-393517220a68",
+                "type": "text",
+                "transform": {
+                  "x": 647700,
+                  "y": 962025,
+                  "width": 10877550,
+                  "height": 876300,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -190,22 +353,25 @@
                     "children": [
                       {
                         "text": "衡量指標",
-                        "fontSize": 37,
-                        "color": "#273553"
+                        "color": "#16345C",
+                        "fontSize": 39,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#273553"
+                "padding": 0,
+                "fill": "#16345C",
+                "verticalAlign": "middle"
               },
-              "text-4bedb49e-6e2e-49e6-b2a1-77a600014e6f": {
-                "id": "text-4bedb49e-6e2e-49e6-b2a1-77a600014e6f",
+              "text-2dc3c33f-5096-5231-8ad9-c5c45ccaf4f0": {
+                "id": "text-2dc3c33f-5096-5231-8ad9-c5c45ccaf4f0",
                 "type": "text",
                 "transform": {
-                  "x": 880000,
-                  "y": 5960000,
-                  "width": 9800000,
-                  "height": 520000,
+                  "x": 666750,
+                  "y": 1866900,
+                  "width": 6381750,
+                  "height": 409575,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -214,22 +380,55 @@
                     "children": [
                       {
                         "text": "具體事例",
+                        "color": "#265CDE",
                         "fontSize": 15,
-                        "color": "#206D66"
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#206D66"
+                "padding": 0,
+                "fill": "#265CDE",
+                "verticalAlign": "middle"
               },
-              "text-0e43ee39-fec4-4597-8aea-1714609793e7": {
-                "id": "text-0e43ee39-fec4-4597-8aea-1714609793e7",
+              "shape-67ceccc4-476d-5ba4-be3d-673d2e0ec7ff": {
+                "id": "shape-67ceccc4-476d-5ba4-be3d-673d2e0ec7ff",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 2457450,
+                  "width": 3486150,
+                  "height": 3305175,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#16345C",
+                "strokeWidth": 0,
+                "stroke": "#16345C"
+              },
+              "shape-3443256b-c5d1-508d-aec6-b4e1241c511d": {
+                "id": "shape-3443256b-c5d1-508d-aec6-b4e1241c511d",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 2457450,
+                  "width": 3486150,
+                  "height": 66675,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#92CDFF",
+                "strokeWidth": 0,
+                "stroke": "#92CDFF"
+              },
+              "text-c8c8b0dd-7080-5a98-85f0-8d5363f0332b": {
+                "id": "text-c8c8b0dd-7080-5a98-85f0-8d5363f0332b",
                 "type": "text",
                 "transform": {
-                  "x": 865000,
-                  "y": 2730000,
-                  "width": 900000,
-                  "height": 740000,
+                  "x": 904875,
+                  "y": 2828925,
+                  "width": 2667000,
+                  "height": 533400,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -238,22 +437,25 @@
                     "children": [
                       {
                         "text": "01",
-                        "fontSize": 19,
-                        "color": "#206D66"
+                        "color": "#92CDFF",
+                        "fontSize": 32,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#206D66"
+                "padding": 0,
+                "fill": "#92CDFF",
+                "verticalAlign": "middle"
               },
-              "text-c8da605e-e701-4344-82ba-a9c1c878606e": {
-                "id": "text-c8da605e-e701-4344-82ba-a9c1c878606e",
+              "text-a25bb215-27bc-576f-96a4-15ecf6d477c7": {
+                "id": "text-a25bb215-27bc-576f-96a4-15ecf6d477c7",
                 "type": "text",
                 "transform": {
-                  "x": 1870000,
-                  "y": 2710000,
-                  "width": 3300000,
-                  "height": 810000,
+                  "x": 904875,
+                  "y": 3619500,
+                  "width": 3009900,
+                  "height": 561975,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -262,22 +464,25 @@
                     "children": [
                       {
                         "text": "衡量指標",
-                        "fontSize": 20,
-                        "color": "#206D66"
+                        "color": "#92CDFF",
+                        "fontSize": 18,
+                        "bold": false
                       }
                     ]
                   }
                 ],
-                "fill": "#206D66"
+                "padding": 0,
+                "fill": "#92CDFF",
+                "verticalAlign": "middle"
               },
-              "text-663a6ccd-45ac-4bed-968f-bd47edba59e0": {
-                "id": "text-663a6ccd-45ac-4bed-968f-bd47edba59e0",
+              "text-e42ca104-8cce-5a5c-b74c-f1b11981e2ba": {
+                "id": "text-e42ca104-8cce-5a5c-b74c-f1b11981e2ba",
                 "type": "text",
                 "transform": {
-                  "x": 5390000,
-                  "y": 2687000,
-                  "width": 5900000,
-                  "height": 820000,
+                  "x": 904875,
+                  "y": 4267200,
+                  "width": 3009900,
+                  "height": 876300,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -286,22 +491,55 @@
                     "children": [
                       {
                         "text": "試用轉化率",
-                        "fontSize": 26,
-                        "color": "#273553"
+                        "color": "#FFFFFF",
+                        "fontSize": 24,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#273553"
+                "padding": 0,
+                "fill": "#FFFFFF",
+                "verticalAlign": "middle"
               },
-              "text-35a6afb4-ca5e-4bd3-a634-394335f1c495": {
-                "id": "text-35a6afb4-ca5e-4bd3-a634-394335f1c495",
+              "shape-0756f34b-1794-5759-be19-20995ac685ac": {
+                "id": "shape-0756f34b-1794-5759-be19-20995ac685ac",
+                "type": "shape",
+                "transform": {
+                  "x": 4343400,
+                  "y": 2457450,
+                  "width": 3486150,
+                  "height": 3305175,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#FFFFFF",
+                "strokeWidth": 0,
+                "stroke": "#FFFFFF"
+              },
+              "shape-2246aba9-042c-5817-9cc6-bbbad3ee12b1": {
+                "id": "shape-2246aba9-042c-5817-9cc6-bbbad3ee12b1",
+                "type": "shape",
+                "transform": {
+                  "x": 4343400,
+                  "y": 2457450,
+                  "width": 3486150,
+                  "height": 66675,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#265CDE",
+                "strokeWidth": 0,
+                "stroke": "#265CDE"
+              },
+              "text-08d23aaa-a229-53fd-8f77-e9f77799827d": {
+                "id": "text-08d23aaa-a229-53fd-8f77-e9f77799827d",
                 "type": "text",
                 "transform": {
-                  "x": 865000,
-                  "y": 3820000,
-                  "width": 900000,
-                  "height": 740000,
+                  "x": 4600575,
+                  "y": 2828925,
+                  "width": 2667000,
+                  "height": 533400,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -310,22 +548,25 @@
                     "children": [
                       {
                         "text": "02",
-                        "fontSize": 19,
-                        "color": "#206D66"
+                        "color": "#265CDE",
+                        "fontSize": 32,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#206D66"
+                "padding": 0,
+                "fill": "#265CDE",
+                "verticalAlign": "middle"
               },
-              "text-b1ee1c8f-1958-4aae-8845-305cdfb2661e": {
-                "id": "text-b1ee1c8f-1958-4aae-8845-305cdfb2661e",
+              "text-881da4ab-12fd-5007-9f8c-d89c812cc1c4": {
+                "id": "text-881da4ab-12fd-5007-9f8c-d89c812cc1c4",
                 "type": "text",
                 "transform": {
-                  "x": 1870000,
-                  "y": 3800000,
-                  "width": 3300000,
-                  "height": 810000,
+                  "x": 4600575,
+                  "y": 3619500,
+                  "width": 3009900,
+                  "height": 561975,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -334,22 +575,25 @@
                     "children": [
                       {
                         "text": "目標值",
-                        "fontSize": 20,
-                        "color": "#206D66"
+                        "color": "#265CDE",
+                        "fontSize": 18,
+                        "bold": false
                       }
                     ]
                   }
                 ],
-                "fill": "#206D66"
+                "padding": 0,
+                "fill": "#265CDE",
+                "verticalAlign": "middle"
               },
-              "text-25401504-847f-47ee-a3d3-5ee5de9a3a4e": {
-                "id": "text-25401504-847f-47ee-a3d3-5ee5de9a3a4e",
+              "text-419d44fc-fadf-5783-bf3d-fcd9803d5a98": {
+                "id": "text-419d44fc-fadf-5783-bf3d-fcd9803d5a98",
                 "type": "text",
                 "transform": {
-                  "x": 5390000,
-                  "y": 3777000,
-                  "width": 5900000,
-                  "height": 820000,
+                  "x": 4600575,
+                  "y": 4267200,
+                  "width": 3009900,
+                  "height": 876300,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -358,22 +602,55 @@
                     "children": [
                       {
                         "text": "30%",
-                        "fontSize": 26,
-                        "color": "#273553"
+                        "color": "#16345C",
+                        "fontSize": 24,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#273553"
+                "padding": 0,
+                "fill": "#16345C",
+                "verticalAlign": "middle"
               },
-              "text-ac97e919-69e9-4f53-935c-10da0b99fd2c": {
-                "id": "text-ac97e919-69e9-4f53-935c-10da0b99fd2c",
+              "shape-b54e9519-a027-540d-925d-b37b63fb0d11": {
+                "id": "shape-b54e9519-a027-540d-925d-b37b63fb0d11",
+                "type": "shape",
+                "transform": {
+                  "x": 8039100,
+                  "y": 2457450,
+                  "width": 3486150,
+                  "height": 3305175,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#FFFFFF",
+                "strokeWidth": 0,
+                "stroke": "#FFFFFF"
+              },
+              "shape-2c3a142a-3525-5816-853a-5671290d30f9": {
+                "id": "shape-2c3a142a-3525-5816-853a-5671290d30f9",
+                "type": "shape",
+                "transform": {
+                  "x": 8039100,
+                  "y": 2457450,
+                  "width": 3486150,
+                  "height": 66675,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#265CDE",
+                "strokeWidth": 0,
+                "stroke": "#265CDE"
+              },
+              "text-b66af1ca-6161-5593-8817-332961b901be": {
+                "id": "text-b66af1ca-6161-5593-8817-332961b901be",
                 "type": "text",
                 "transform": {
-                  "x": 865000,
-                  "y": 4910000,
-                  "width": 900000,
-                  "height": 740000,
+                  "x": 8296275,
+                  "y": 2828925,
+                  "width": 2667000,
+                  "height": 533400,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -382,22 +659,25 @@
                     "children": [
                       {
                         "text": "03",
-                        "fontSize": 19,
-                        "color": "#206D66"
+                        "color": "#265CDE",
+                        "fontSize": 32,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#206D66"
+                "padding": 0,
+                "fill": "#265CDE",
+                "verticalAlign": "middle"
               },
-              "text-e45b1212-a3db-4f09-a029-3c2c1cba6f1d": {
-                "id": "text-e45b1212-a3db-4f09-a029-3c2c1cba6f1d",
+              "text-e316bde9-22e4-5832-bb7c-3fcf96ff32f6": {
+                "id": "text-e316bde9-22e4-5832-bb7c-3fcf96ff32f6",
                 "type": "text",
                 "transform": {
-                  "x": 1870000,
-                  "y": 4890000,
-                  "width": 3300000,
-                  "height": 810000,
+                  "x": 8296275,
+                  "y": 3619500,
+                  "width": 3009900,
+                  "height": 561975,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -406,22 +686,25 @@
                     "children": [
                       {
                         "text": "實際值",
-                        "fontSize": 20,
-                        "color": "#206D66"
+                        "color": "#265CDE",
+                        "fontSize": 18,
+                        "bold": false
                       }
                     ]
                   }
                 ],
-                "fill": "#206D66"
+                "padding": 0,
+                "fill": "#265CDE",
+                "verticalAlign": "middle"
               },
-              "text-0111ec80-5ac7-4d5a-b266-1463990b2354": {
-                "id": "text-0111ec80-5ac7-4d5a-b266-1463990b2354",
+              "text-3c556451-3be2-5526-aa2d-473337278684": {
+                "id": "text-3c556451-3be2-5526-aa2d-473337278684",
                 "type": "text",
                 "transform": {
-                  "x": 5390000,
-                  "y": 4867000,
-                  "width": 5900000,
-                  "height": 820000,
+                  "x": 8296275,
+                  "y": 4267200,
+                  "width": 3009900,
+                  "height": 876300,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -430,38 +713,96 @@
                     "children": [
                       {
                         "text": "27%",
-                        "fontSize": 26,
-                        "color": "#273553"
+                        "color": "#16345C",
+                        "fontSize": 24,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#273553"
+                "padding": 0,
+                "fill": "#16345C",
+                "verticalAlign": "middle"
+              },
+              "shape-cc133f9a-f68c-566c-ae20-0a5533eb8ac7": {
+                "id": "shape-cc133f9a-f68c-566c-ae20-0a5533eb8ac7",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 6362700,
+                  "width": 10896600,
+                  "height": 38100,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#DCE3EF",
+                "strokeWidth": 0,
+                "stroke": "#DCE3EF"
+              },
+              "shape-f0f327c5-65bb-5ff5-9b33-a2a8f4824c6b": {
+                "id": "shape-f0f327c5-65bb-5ff5-9b33-a2a8f4824c6b",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 6362700,
+                  "width": 4358640,
+                  "height": 38100,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#265CDE",
+                "strokeWidth": 0,
+                "stroke": "#265CDE"
               }
             }
           },
           "slide-6e5c6c62-0bef-4880-9e37-a2b20e339869": {
             "id": "slide-6e5c6c62-0bef-4880-9e37-a2b20e339869",
-            "background": "#F5F7FA",
+            "background": "#F6F8FC",
             "elementOrder": [
-              "text-a1057021-d21f-4015-a750-2d61460b29dd",
-              "text-210bdf24-ddb4-4d76-bbbf-9db5ef60a221",
-              "text-9b1bc68a-4630-4739-9499-8d6bf212dca9",
-              "text-fe09b09e-65bf-4c55-8fa1-a287c38f93cf",
-              "text-6cedb6b1-1019-432f-8d63-73acf705cc68",
-              "text-61de1ddf-dbd1-437a-9f8b-36500dfc0f46",
-              "text-0a5d99d2-2662-4db9-bef9-1fa42bd1dfe6",
-              "text-31ca32c3-cec7-40b5-8c11-1e9a369ac02e"
+              "shape-26aba821-94ba-5456-85c2-820de03e5c3f",
+              "text-49f4845e-6f7e-5078-ba83-50db798f393c",
+              "text-f1d0f450-6ca4-55e6-a107-6d165e1822f3",
+              "text-016ac9ab-3978-58cd-a790-c571c55a75cd",
+              "shape-0437e82d-21f8-5501-9fea-5c8af4d3297b",
+              "shape-a9676ba1-1b69-5264-8b25-726a0b323c28",
+              "text-c8d9630b-0b26-5d36-afe8-42f4c5b4c1ca",
+              "text-df5dee1d-caec-5e0e-a828-69c71bd87285",
+              "shape-27ef8cbd-0747-51ed-b5b5-4ef03071b2ab",
+              "shape-526ee20d-f889-5bdf-99d0-a9945f48dc71",
+              "text-e7cb38ca-66c0-51a4-89f8-d673533e0239",
+              "text-840b546b-da38-573d-b3ce-372ffab5c4d7",
+              "shape-200962e4-a087-573c-878e-ac3c9c468fa4",
+              "shape-9ee4f8ab-ab2c-5abe-b34e-1a78f3e0f07b",
+              "text-b665dc60-13d8-5831-a73d-83162a28a445",
+              "text-2eaf836b-a816-571a-979c-0eb8db584554",
+              "shape-316650af-7472-57d4-8915-ac3d3ca99ab6",
+              "shape-697edfac-76ed-5923-9a93-a5961b906357"
             ],
             "elements": {
-              "text-a1057021-d21f-4015-a750-2d61460b29dd": {
-                "id": "text-a1057021-d21f-4015-a750-2d61460b29dd",
+              "shape-26aba821-94ba-5456-85c2-820de03e5c3f": {
+                "id": "shape-26aba821-94ba-5456-85c2-820de03e5c3f",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 542925,
+                  "width": 361950,
+                  "height": 66675,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#265CDE",
+                "strokeWidth": 0,
+                "stroke": "#265CDE"
+              },
+              "text-49f4845e-6f7e-5078-ba83-50db798f393c": {
+                "id": "text-49f4845e-6f7e-5078-ba83-50db798f393c",
                 "type": "text",
                 "transform": {
-                  "x": 840000,
-                  "y": 555000,
-                  "width": 10400000,
-                  "height": 480000,
+                  "x": 1162050,
+                  "y": 342900,
+                  "width": 8963025,
+                  "height": 457200,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -469,23 +810,53 @@
                     "type": "paragraph",
                     "children": [
                       {
-                        "text": "03  /  05     季度經營報告",
-                        "fontSize": 16,
-                        "color": "#206D66"
+                        "text": "季度經營報告",
+                        "color": "#265CDE",
+                        "fontSize": 15,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#206D66"
+                "padding": 0,
+                "fill": "#265CDE",
+                "verticalAlign": "middle"
               },
-              "text-210bdf24-ddb4-4d76-bbbf-9db5ef60a221": {
-                "id": "text-210bdf24-ddb4-4d76-bbbf-9db5ef60a221",
+              "text-f1d0f450-6ca4-55e6-a107-6d165e1822f3": {
+                "id": "text-f1d0f450-6ca4-55e6-a107-6d165e1822f3",
                 "type": "text",
                 "transform": {
-                  "x": 840000,
-                  "y": 1290000,
-                  "width": 10400000,
-                  "height": 1120000,
+                  "x": 10429875,
+                  "y": 342900,
+                  "width": 1152525,
+                  "height": 457200,
+                  "rotation": 0
+                },
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "children": [
+                      {
+                        "text": "03  /  05",
+                        "color": "#16345C",
+                        "fontSize": 14,
+                        "bold": false
+                      }
+                    ]
+                  }
+                ],
+                "padding": 0,
+                "fill": "#16345C",
+                "verticalAlign": "middle"
+              },
+              "text-016ac9ab-3978-58cd-a790-c571c55a75cd": {
+                "id": "text-016ac9ab-3978-58cd-a790-c571c55a75cd",
+                "type": "text",
+                "transform": {
+                  "x": 647700,
+                  "y": 962025,
+                  "width": 10877550,
+                  "height": 876300,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -494,22 +865,55 @@
                     "children": [
                       {
                         "text": "差距",
-                        "fontSize": 37,
-                        "color": "#273553"
+                        "color": "#16345C",
+                        "fontSize": 39,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#273553"
+                "padding": 0,
+                "fill": "#16345C",
+                "verticalAlign": "middle"
               },
-              "text-9b1bc68a-4630-4739-9499-8d6bf212dca9": {
-                "id": "text-9b1bc68a-4630-4739-9499-8d6bf212dca9",
+              "shape-0437e82d-21f8-5501-9fea-5c8af4d3297b": {
+                "id": "shape-0437e82d-21f8-5501-9fea-5c8af4d3297b",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 2314575,
+                  "width": 10896600,
+                  "height": 1076325,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#FFFFFF",
+                "strokeWidth": 0,
+                "stroke": "#FFFFFF"
+              },
+              "shape-a9676ba1-1b69-5264-8b25-726a0b323c28": {
+                "id": "shape-a9676ba1-1b69-5264-8b25-726a0b323c28",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 2314575,
+                  "width": 1028700,
+                  "height": 1076325,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#16345C",
+                "strokeWidth": 0,
+                "stroke": "#16345C"
+              },
+              "text-c8d9630b-0b26-5d36-afe8-42f4c5b4c1ca": {
+                "id": "text-c8d9630b-0b26-5d36-afe8-42f4c5b4c1ca",
                 "type": "text",
                 "transform": {
-                  "x": 865000,
-                  "y": 2730000,
-                  "width": 900000,
-                  "height": 740000,
+                  "x": 923925,
+                  "y": 2505075,
+                  "width": 704850,
+                  "height": 695325,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -518,22 +922,25 @@
                     "children": [
                       {
                         "text": "01",
-                        "fontSize": 19,
-                        "color": "#206D66"
+                        "color": "#FFFFFF",
+                        "fontSize": 23,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#206D66"
+                "padding": 0,
+                "fill": "#FFFFFF",
+                "verticalAlign": "middle"
               },
-              "text-fe09b09e-65bf-4c55-8fa1-a287c38f93cf": {
-                "id": "text-fe09b09e-65bf-4c55-8fa1-a287c38f93cf",
+              "text-df5dee1d-caec-5e0e-a828-69c71bd87285": {
+                "id": "text-df5dee1d-caec-5e0e-a828-69c71bd87285",
                 "type": "text",
                 "transform": {
-                  "x": 1870000,
-                  "y": 2700000,
-                  "width": 9200000,
-                  "height": 820000,
+                  "x": 2038350,
+                  "y": 2495550,
+                  "width": 9096375,
+                  "height": 714375,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -542,22 +949,55 @@
                     "children": [
                       {
                         "text": "[原因]",
-                        "fontSize": 26,
-                        "color": "#273553"
+                        "color": "#16345C",
+                        "fontSize": 23,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#273553"
+                "padding": 0,
+                "fill": "#16345C",
+                "verticalAlign": "middle"
               },
-              "text-6cedb6b1-1019-432f-8d63-73acf705cc68": {
-                "id": "text-6cedb6b1-1019-432f-8d63-73acf705cc68",
+              "shape-27ef8cbd-0747-51ed-b5b5-4ef03071b2ab": {
+                "id": "shape-27ef8cbd-0747-51ed-b5b5-4ef03071b2ab",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 3571875,
+                  "width": 10896600,
+                  "height": 1076325,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#FFFFFF",
+                "strokeWidth": 0,
+                "stroke": "#FFFFFF"
+              },
+              "shape-526ee20d-f889-5bdf-99d0-a9945f48dc71": {
+                "id": "shape-526ee20d-f889-5bdf-99d0-a9945f48dc71",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 3571875,
+                  "width": 1028700,
+                  "height": 1076325,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#DFEBFF",
+                "strokeWidth": 0,
+                "stroke": "#DFEBFF"
+              },
+              "text-e7cb38ca-66c0-51a4-89f8-d673533e0239": {
+                "id": "text-e7cb38ca-66c0-51a4-89f8-d673533e0239",
                 "type": "text",
                 "transform": {
-                  "x": 865000,
-                  "y": 3820000,
-                  "width": 900000,
-                  "height": 740000,
+                  "x": 923925,
+                  "y": 3762375,
+                  "width": 704850,
+                  "height": 695325,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -566,22 +1006,25 @@
                     "children": [
                       {
                         "text": "02",
-                        "fontSize": 19,
-                        "color": "#206D66"
+                        "color": "#265CDE",
+                        "fontSize": 23,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#206D66"
+                "padding": 0,
+                "fill": "#265CDE",
+                "verticalAlign": "middle"
               },
-              "text-61de1ddf-dbd1-437a-9f8b-36500dfc0f46": {
-                "id": "text-61de1ddf-dbd1-437a-9f8b-36500dfc0f46",
+              "text-840b546b-da38-573d-b3ce-372ffab5c4d7": {
+                "id": "text-840b546b-da38-573d-b3ce-372ffab5c4d7",
                 "type": "text",
                 "transform": {
-                  "x": 1870000,
-                  "y": 3790000,
-                  "width": 9200000,
-                  "height": 820000,
+                  "x": 2038350,
+                  "y": 3752850,
+                  "width": 9096375,
+                  "height": 714375,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -590,22 +1033,55 @@
                     "children": [
                       {
                         "text": "[影響範圍]",
-                        "fontSize": 26,
-                        "color": "#273553"
+                        "color": "#16345C",
+                        "fontSize": 23,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#273553"
+                "padding": 0,
+                "fill": "#16345C",
+                "verticalAlign": "middle"
               },
-              "text-0a5d99d2-2662-4db9-bef9-1fa42bd1dfe6": {
-                "id": "text-0a5d99d2-2662-4db9-bef9-1fa42bd1dfe6",
+              "shape-200962e4-a087-573c-878e-ac3c9c468fa4": {
+                "id": "shape-200962e4-a087-573c-878e-ac3c9c468fa4",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 4829175,
+                  "width": 10896600,
+                  "height": 1076325,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#FFFFFF",
+                "strokeWidth": 0,
+                "stroke": "#FFFFFF"
+              },
+              "shape-9ee4f8ab-ab2c-5abe-b34e-1a78f3e0f07b": {
+                "id": "shape-9ee4f8ab-ab2c-5abe-b34e-1a78f3e0f07b",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 4829175,
+                  "width": 1028700,
+                  "height": 1076325,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#DFEBFF",
+                "strokeWidth": 0,
+                "stroke": "#DFEBFF"
+              },
+              "text-b665dc60-13d8-5831-a73d-83162a28a445": {
+                "id": "text-b665dc60-13d8-5831-a73d-83162a28a445",
                 "type": "text",
                 "transform": {
-                  "x": 865000,
-                  "y": 4910000,
-                  "width": 900000,
-                  "height": 740000,
+                  "x": 923925,
+                  "y": 5019675,
+                  "width": 704850,
+                  "height": 695325,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -614,22 +1090,25 @@
                     "children": [
                       {
                         "text": "03",
-                        "fontSize": 19,
-                        "color": "#206D66"
+                        "color": "#265CDE",
+                        "fontSize": 23,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#206D66"
+                "padding": 0,
+                "fill": "#265CDE",
+                "verticalAlign": "middle"
               },
-              "text-31ca32c3-cec7-40b5-8c11-1e9a369ac02e": {
-                "id": "text-31ca32c3-cec7-40b5-8c11-1e9a369ac02e",
+              "text-2eaf836b-a816-571a-979c-0eb8db584554": {
+                "id": "text-2eaf836b-a816-571a-979c-0eb8db584554",
                 "type": "text",
                 "transform": {
-                  "x": 1870000,
-                  "y": 4880000,
-                  "width": 9200000,
-                  "height": 820000,
+                  "x": 2038350,
+                  "y": 5010150,
+                  "width": 9096375,
+                  "height": 714375,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -638,38 +1117,96 @@
                     "children": [
                       {
                         "text": "[資料或例項]",
-                        "fontSize": 26,
-                        "color": "#273553"
+                        "color": "#16345C",
+                        "fontSize": 23,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#273553"
+                "padding": 0,
+                "fill": "#16345C",
+                "verticalAlign": "middle"
+              },
+              "shape-316650af-7472-57d4-8915-ac3d3ca99ab6": {
+                "id": "shape-316650af-7472-57d4-8915-ac3d3ca99ab6",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 6362700,
+                  "width": 10896600,
+                  "height": 38100,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#DCE3EF",
+                "strokeWidth": 0,
+                "stroke": "#DCE3EF"
+              },
+              "shape-697edfac-76ed-5923-9a93-a5961b906357": {
+                "id": "shape-697edfac-76ed-5923-9a93-a5961b906357",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 6362700,
+                  "width": 6537960,
+                  "height": 38100,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#265CDE",
+                "strokeWidth": 0,
+                "stroke": "#265CDE"
               }
             }
           },
           "slide-2ed09d12-2a38-41c7-b896-d9fc39dfc5a9": {
             "id": "slide-2ed09d12-2a38-41c7-b896-d9fc39dfc5a9",
-            "background": "#F5F7FA",
+            "background": "#F6F8FC",
             "elementOrder": [
-              "text-84f76738-ba27-491b-b601-4d7123ae5a3b",
-              "text-b68dcf0b-a7d6-4836-b2d6-2339093e4c3d",
-              "text-965bd0a2-34e0-43f1-b39f-633398236abc",
-              "text-47b6ea44-49f3-4de5-8b83-2d198b5500c2",
-              "text-f6d986d9-461a-44d1-b88e-c4afc92df671",
-              "text-e68588fc-e0d7-42f0-a1ba-af7c19104a60",
-              "text-56f8786a-71c3-4765-a2a8-47e5ebd7e751",
-              "text-e8da58b3-2a58-45ae-be51-b30d27864d57"
+              "shape-882f43f2-ce48-5d7f-a4f6-d555b7e91f7b",
+              "text-dbdafebb-e7cf-5140-ad09-7c9ed8302acc",
+              "text-f95ac68c-c0fd-5f82-accb-a10fc84f1c55",
+              "text-088818b0-e1c5-563b-a98f-b108d6b184dd",
+              "shape-4529de68-b9d0-52f1-a621-d2cf1e4fb3cb",
+              "shape-e77cdbcc-2373-5928-90a8-2e6c91d9d98b",
+              "text-45945416-5ccb-5969-8f47-db651bd90c6c",
+              "text-efbe46d9-bc04-52be-aa22-6cce978e4b22",
+              "shape-ad15ebeb-8325-5a9f-b771-d2fcce0a2c6c",
+              "shape-807b30b3-5c0d-564a-91d1-f7bef4e9c7ee",
+              "text-72d42895-37a1-5b48-8374-ec937f1cb753",
+              "text-a436832e-bfe7-509e-9990-9574b2dd03b3",
+              "shape-39464cd5-aa4b-5416-bb5f-c9d91bbb1d78",
+              "shape-25cd57d0-c3fb-550b-94fa-7b05c7b7a405",
+              "text-00817915-ca7d-5e6d-a26c-da05606c4f79",
+              "text-42c32edf-bffe-5518-b017-e230be67f28e",
+              "shape-807333cf-1b11-52d6-a2dc-afe2911fef5a",
+              "shape-6550a389-70db-5d8f-a325-300b6fea1c94"
             ],
             "elements": {
-              "text-84f76738-ba27-491b-b601-4d7123ae5a3b": {
-                "id": "text-84f76738-ba27-491b-b601-4d7123ae5a3b",
+              "shape-882f43f2-ce48-5d7f-a4f6-d555b7e91f7b": {
+                "id": "shape-882f43f2-ce48-5d7f-a4f6-d555b7e91f7b",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 542925,
+                  "width": 361950,
+                  "height": 66675,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#265CDE",
+                "strokeWidth": 0,
+                "stroke": "#265CDE"
+              },
+              "text-dbdafebb-e7cf-5140-ad09-7c9ed8302acc": {
+                "id": "text-dbdafebb-e7cf-5140-ad09-7c9ed8302acc",
                 "type": "text",
                 "transform": {
-                  "x": 840000,
-                  "y": 555000,
-                  "width": 10400000,
-                  "height": 480000,
+                  "x": 1162050,
+                  "y": 342900,
+                  "width": 8963025,
+                  "height": 457200,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -677,23 +1214,53 @@
                     "type": "paragraph",
                     "children": [
                       {
-                        "text": "04  /  05     季度經營報告",
-                        "fontSize": 16,
-                        "color": "#206D66"
+                        "text": "季度經營報告",
+                        "color": "#265CDE",
+                        "fontSize": 15,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#206D66"
+                "padding": 0,
+                "fill": "#265CDE",
+                "verticalAlign": "middle"
               },
-              "text-b68dcf0b-a7d6-4836-b2d6-2339093e4c3d": {
-                "id": "text-b68dcf0b-a7d6-4836-b2d6-2339093e4c3d",
+              "text-f95ac68c-c0fd-5f82-accb-a10fc84f1c55": {
+                "id": "text-f95ac68c-c0fd-5f82-accb-a10fc84f1c55",
                 "type": "text",
                 "transform": {
-                  "x": 840000,
-                  "y": 1290000,
-                  "width": 10400000,
-                  "height": 1120000,
+                  "x": 10429875,
+                  "y": 342900,
+                  "width": 1152525,
+                  "height": 457200,
+                  "rotation": 0
+                },
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "children": [
+                      {
+                        "text": "04  /  05",
+                        "color": "#16345C",
+                        "fontSize": 14,
+                        "bold": false
+                      }
+                    ]
+                  }
+                ],
+                "padding": 0,
+                "fill": "#16345C",
+                "verticalAlign": "middle"
+              },
+              "text-088818b0-e1c5-563b-a98f-b108d6b184dd": {
+                "id": "text-088818b0-e1c5-563b-a98f-b108d6b184dd",
+                "type": "text",
+                "transform": {
+                  "x": 647700,
+                  "y": 962025,
+                  "width": 10877550,
+                  "height": 876300,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -702,22 +1269,55 @@
                     "children": [
                       {
                         "text": "經驗教訓",
-                        "fontSize": 37,
-                        "color": "#273553"
+                        "color": "#16345C",
+                        "fontSize": 39,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#273553"
+                "padding": 0,
+                "fill": "#16345C",
+                "verticalAlign": "middle"
               },
-              "text-965bd0a2-34e0-43f1-b39f-633398236abc": {
-                "id": "text-965bd0a2-34e0-43f1-b39f-633398236abc",
+              "shape-4529de68-b9d0-52f1-a621-d2cf1e4fb3cb": {
+                "id": "shape-4529de68-b9d0-52f1-a621-d2cf1e4fb3cb",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 2457450,
+                  "width": 3486150,
+                  "height": 3305175,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#16345C",
+                "strokeWidth": 0,
+                "stroke": "#16345C"
+              },
+              "shape-e77cdbcc-2373-5928-90a8-2e6c91d9d98b": {
+                "id": "shape-e77cdbcc-2373-5928-90a8-2e6c91d9d98b",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 2457450,
+                  "width": 3486150,
+                  "height": 66675,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#92CDFF",
+                "strokeWidth": 0,
+                "stroke": "#92CDFF"
+              },
+              "text-45945416-5ccb-5969-8f47-db651bd90c6c": {
+                "id": "text-45945416-5ccb-5969-8f47-db651bd90c6c",
                 "type": "text",
                 "transform": {
-                  "x": 865000,
-                  "y": 2730000,
-                  "width": 900000,
-                  "height": 740000,
+                  "x": 904875,
+                  "y": 2828925,
+                  "width": 2667000,
+                  "height": 533400,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -726,22 +1326,25 @@
                     "children": [
                       {
                         "text": "01",
-                        "fontSize": 19,
-                        "color": "#206D66"
+                        "color": "#92CDFF",
+                        "fontSize": 32,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#206D66"
+                "padding": 0,
+                "fill": "#92CDFF",
+                "verticalAlign": "middle"
               },
-              "text-47b6ea44-49f3-4de5-8b83-2d198b5500c2": {
-                "id": "text-47b6ea44-49f3-4de5-8b83-2d198b5500c2",
+              "text-efbe46d9-bc04-52be-aa22-6cce978e4b22": {
+                "id": "text-efbe46d9-bc04-52be-aa22-6cce978e4b22",
                 "type": "text",
                 "transform": {
-                  "x": 1870000,
-                  "y": 2700000,
-                  "width": 9200000,
-                  "height": 820000,
+                  "x": 904875,
+                  "y": 3762375,
+                  "width": 3009900,
+                  "height": 876300,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -750,22 +1353,55 @@
                     "children": [
                       {
                         "text": "[繼續保持]",
-                        "fontSize": 26,
-                        "color": "#273553"
+                        "color": "#FFFFFF",
+                        "fontSize": 24,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#273553"
+                "padding": 0,
+                "fill": "#FFFFFF",
+                "verticalAlign": "middle"
               },
-              "text-f6d986d9-461a-44d1-b88e-c4afc92df671": {
-                "id": "text-f6d986d9-461a-44d1-b88e-c4afc92df671",
+              "shape-ad15ebeb-8325-5a9f-b771-d2fcce0a2c6c": {
+                "id": "shape-ad15ebeb-8325-5a9f-b771-d2fcce0a2c6c",
+                "type": "shape",
+                "transform": {
+                  "x": 4343400,
+                  "y": 2457450,
+                  "width": 3486150,
+                  "height": 3305175,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#FFFFFF",
+                "strokeWidth": 0,
+                "stroke": "#FFFFFF"
+              },
+              "shape-807b30b3-5c0d-564a-91d1-f7bef4e9c7ee": {
+                "id": "shape-807b30b3-5c0d-564a-91d1-f7bef4e9c7ee",
+                "type": "shape",
+                "transform": {
+                  "x": 4343400,
+                  "y": 2457450,
+                  "width": 3486150,
+                  "height": 66675,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#265CDE",
+                "strokeWidth": 0,
+                "stroke": "#265CDE"
+              },
+              "text-72d42895-37a1-5b48-8374-ec937f1cb753": {
+                "id": "text-72d42895-37a1-5b48-8374-ec937f1cb753",
                 "type": "text",
                 "transform": {
-                  "x": 865000,
-                  "y": 3820000,
-                  "width": 900000,
-                  "height": 740000,
+                  "x": 4600575,
+                  "y": 2828925,
+                  "width": 2667000,
+                  "height": 533400,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -774,22 +1410,25 @@
                     "children": [
                       {
                         "text": "02",
-                        "fontSize": 19,
-                        "color": "#206D66"
+                        "color": "#265CDE",
+                        "fontSize": 32,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#206D66"
+                "padding": 0,
+                "fill": "#265CDE",
+                "verticalAlign": "middle"
               },
-              "text-e68588fc-e0d7-42f0-a1ba-af7c19104a60": {
-                "id": "text-e68588fc-e0d7-42f0-a1ba-af7c19104a60",
+              "text-a436832e-bfe7-509e-9990-9574b2dd03b3": {
+                "id": "text-a436832e-bfe7-509e-9990-9574b2dd03b3",
                 "type": "text",
                 "transform": {
-                  "x": 1870000,
-                  "y": 3790000,
-                  "width": 9200000,
-                  "height": 820000,
+                  "x": 4600575,
+                  "y": 3762375,
+                  "width": 3009900,
+                  "height": 876300,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -798,22 +1437,55 @@
                     "children": [
                       {
                         "text": "[需要改進]",
-                        "fontSize": 26,
-                        "color": "#273553"
+                        "color": "#16345C",
+                        "fontSize": 24,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#273553"
+                "padding": 0,
+                "fill": "#16345C",
+                "verticalAlign": "middle"
               },
-              "text-56f8786a-71c3-4765-a2a8-47e5ebd7e751": {
-                "id": "text-56f8786a-71c3-4765-a2a8-47e5ebd7e751",
+              "shape-39464cd5-aa4b-5416-bb5f-c9d91bbb1d78": {
+                "id": "shape-39464cd5-aa4b-5416-bb5f-c9d91bbb1d78",
+                "type": "shape",
+                "transform": {
+                  "x": 8039100,
+                  "y": 2457450,
+                  "width": 3486150,
+                  "height": 3305175,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#FFFFFF",
+                "strokeWidth": 0,
+                "stroke": "#FFFFFF"
+              },
+              "shape-25cd57d0-c3fb-550b-94fa-7b05c7b7a405": {
+                "id": "shape-25cd57d0-c3fb-550b-94fa-7b05c7b7a405",
+                "type": "shape",
+                "transform": {
+                  "x": 8039100,
+                  "y": 2457450,
+                  "width": 3486150,
+                  "height": 66675,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#265CDE",
+                "strokeWidth": 0,
+                "stroke": "#265CDE"
+              },
+              "text-00817915-ca7d-5e6d-a26c-da05606c4f79": {
+                "id": "text-00817915-ca7d-5e6d-a26c-da05606c4f79",
                 "type": "text",
                 "transform": {
-                  "x": 865000,
-                  "y": 4910000,
-                  "width": 900000,
-                  "height": 740000,
+                  "x": 8296275,
+                  "y": 2828925,
+                  "width": 2667000,
+                  "height": 533400,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -822,22 +1494,25 @@
                     "children": [
                       {
                         "text": "03",
-                        "fontSize": 19,
-                        "color": "#206D66"
+                        "color": "#265CDE",
+                        "fontSize": 32,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#206D66"
+                "padding": 0,
+                "fill": "#265CDE",
+                "verticalAlign": "middle"
               },
-              "text-e8da58b3-2a58-45ae-be51-b30d27864d57": {
-                "id": "text-e8da58b3-2a58-45ae-be51-b30d27864d57",
+              "text-42c32edf-bffe-5518-b017-e230be67f28e": {
+                "id": "text-42c32edf-bffe-5518-b017-e230be67f28e",
                 "type": "text",
                 "transform": {
-                  "x": 1870000,
-                  "y": 4880000,
-                  "width": 9200000,
-                  "height": 820000,
+                  "x": 8296275,
+                  "y": 3762375,
+                  "width": 3009900,
+                  "height": 876300,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -846,38 +1521,96 @@
                     "children": [
                       {
                         "text": "[風險]",
-                        "fontSize": 26,
-                        "color": "#273553"
+                        "color": "#16345C",
+                        "fontSize": 24,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#273553"
+                "padding": 0,
+                "fill": "#16345C",
+                "verticalAlign": "middle"
+              },
+              "shape-807333cf-1b11-52d6-a2dc-afe2911fef5a": {
+                "id": "shape-807333cf-1b11-52d6-a2dc-afe2911fef5a",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 6362700,
+                  "width": 10896600,
+                  "height": 38100,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#DCE3EF",
+                "strokeWidth": 0,
+                "stroke": "#DCE3EF"
+              },
+              "shape-6550a389-70db-5d8f-a325-300b6fea1c94": {
+                "id": "shape-6550a389-70db-5d8f-a325-300b6fea1c94",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 6362700,
+                  "width": 8717280,
+                  "height": 38100,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#265CDE",
+                "strokeWidth": 0,
+                "stroke": "#265CDE"
               }
             }
           },
           "slide-06e40682-242c-4cee-94bc-86a358a491cc": {
             "id": "slide-06e40682-242c-4cee-94bc-86a358a491cc",
-            "background": "#273553",
+            "background": "#F6F8FC",
             "elementOrder": [
-              "text-5e249d7a-31fa-47cf-9d09-345b3ae3be12",
-              "text-1c2c5b99-648b-4a55-86b0-6c9ea2f73709",
-              "text-8f3be3ac-0e02-4167-98b9-21d1206d7794",
-              "text-09932443-a321-4a62-b641-3817836e16b9",
-              "text-3a5f41e7-ed3a-437e-bedd-a3e488b88ff9",
-              "text-a1cdb683-9434-43c0-a9b4-6ed8e845b7d9",
-              "text-b5d22f38-9215-4876-80a0-a3a82a434dae",
-              "text-c8a393fb-1f31-4644-8afe-3a98d7df55ed"
+              "shape-3b78e368-102c-5591-b3bb-0e7685ac2792",
+              "text-bdf62386-8643-5976-8baf-d12ee6745dd4",
+              "text-418cf00f-c7e5-5fee-a892-80aac62c4d16",
+              "text-2b733092-eec3-559c-bcc2-f1ac9747c174",
+              "shape-004dbf5f-6624-5e46-ada2-99020f35c8ba",
+              "shape-d6905cb8-7957-5451-b592-7ac12b0f4faa",
+              "text-aa4bef26-20da-51c6-a5a7-bc61e0f3be86",
+              "text-d6b2f58e-bdd3-5371-a886-fea17d3bd25a",
+              "shape-3f53b357-d634-5cef-bea8-8b2aa70d0cec",
+              "shape-0e9b905b-a968-5a99-bbf6-9b868990f347",
+              "text-55076947-575f-5b8a-bf5e-c85b74af3140",
+              "text-355c8413-a8d3-5eb8-8d97-a973e59f3b20",
+              "shape-c4325598-b806-5d7e-aa9a-8d30d0f79132",
+              "shape-3d6de5c0-c192-56ea-9b1e-fd7503b43ff8",
+              "text-2ba41287-fcc7-506e-a5d1-6a73f74b6cc5",
+              "text-0ab18dfa-5e08-5f70-b611-73a49f038531",
+              "shape-1df00df2-b7df-52f7-8160-d68111990ce0",
+              "shape-e9ec51b5-887b-54e6-8191-c30dcadbecf3"
             ],
             "elements": {
-              "text-5e249d7a-31fa-47cf-9d09-345b3ae3be12": {
-                "id": "text-5e249d7a-31fa-47cf-9d09-345b3ae3be12",
+              "shape-3b78e368-102c-5591-b3bb-0e7685ac2792": {
+                "id": "shape-3b78e368-102c-5591-b3bb-0e7685ac2792",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 542925,
+                  "width": 361950,
+                  "height": 66675,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#265CDE",
+                "strokeWidth": 0,
+                "stroke": "#265CDE"
+              },
+              "text-bdf62386-8643-5976-8baf-d12ee6745dd4": {
+                "id": "text-bdf62386-8643-5976-8baf-d12ee6745dd4",
                 "type": "text",
                 "transform": {
-                  "x": 840000,
-                  "y": 555000,
-                  "width": 10400000,
-                  "height": 480000,
+                  "x": 1162050,
+                  "y": 342900,
+                  "width": 8963025,
+                  "height": 457200,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -885,23 +1618,53 @@
                     "type": "paragraph",
                     "children": [
                       {
-                        "text": "05  /  05     季度經營報告",
-                        "fontSize": 16,
-                        "color": "#FFCE82"
+                        "text": "季度經營報告",
+                        "color": "#265CDE",
+                        "fontSize": 15,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#FFCE82"
+                "padding": 0,
+                "fill": "#265CDE",
+                "verticalAlign": "middle"
               },
-              "text-1c2c5b99-648b-4a55-86b0-6c9ea2f73709": {
-                "id": "text-1c2c5b99-648b-4a55-86b0-6c9ea2f73709",
+              "text-418cf00f-c7e5-5fee-a892-80aac62c4d16": {
+                "id": "text-418cf00f-c7e5-5fee-a892-80aac62c4d16",
                 "type": "text",
                 "transform": {
-                  "x": 840000,
-                  "y": 1290000,
-                  "width": 10400000,
-                  "height": 1120000,
+                  "x": 10429875,
+                  "y": 342900,
+                  "width": 1152525,
+                  "height": 457200,
+                  "rotation": 0
+                },
+                "paragraphs": [
+                  {
+                    "type": "paragraph",
+                    "children": [
+                      {
+                        "text": "05  /  05",
+                        "color": "#16345C",
+                        "fontSize": 14,
+                        "bold": false
+                      }
+                    ]
+                  }
+                ],
+                "padding": 0,
+                "fill": "#16345C",
+                "verticalAlign": "middle"
+              },
+              "text-2b733092-eec3-559c-bcc2-f1ac9747c174": {
+                "id": "text-2b733092-eec3-559c-bcc2-f1ac9747c174",
+                "type": "text",
+                "transform": {
+                  "x": 647700,
+                  "y": 962025,
+                  "width": 10877550,
+                  "height": 876300,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -910,22 +1673,55 @@
                     "children": [
                       {
                         "text": "下季度計畫",
-                        "fontSize": 37,
-                        "color": "#FFFFFF"
+                        "color": "#16345C",
+                        "fontSize": 39,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#FFFFFF"
+                "padding": 0,
+                "fill": "#16345C",
+                "verticalAlign": "middle"
               },
-              "text-8f3be3ac-0e02-4167-98b9-21d1206d7794": {
-                "id": "text-8f3be3ac-0e02-4167-98b9-21d1206d7794",
+              "shape-004dbf5f-6624-5e46-ada2-99020f35c8ba": {
+                "id": "shape-004dbf5f-6624-5e46-ada2-99020f35c8ba",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 2314575,
+                  "width": 10896600,
+                  "height": 1076325,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#FFFFFF",
+                "strokeWidth": 0,
+                "stroke": "#FFFFFF"
+              },
+              "shape-d6905cb8-7957-5451-b592-7ac12b0f4faa": {
+                "id": "shape-d6905cb8-7957-5451-b592-7ac12b0f4faa",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 2314575,
+                  "width": 1028700,
+                  "height": 1076325,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#16345C",
+                "strokeWidth": 0,
+                "stroke": "#16345C"
+              },
+              "text-aa4bef26-20da-51c6-a5a7-bc61e0f3be86": {
+                "id": "text-aa4bef26-20da-51c6-a5a7-bc61e0f3be86",
                 "type": "text",
                 "transform": {
-                  "x": 865000,
-                  "y": 2730000,
-                  "width": 900000,
-                  "height": 740000,
+                  "x": 923925,
+                  "y": 2505075,
+                  "width": 704850,
+                  "height": 695325,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -934,22 +1730,25 @@
                     "children": [
                       {
                         "text": "01",
-                        "fontSize": 19,
-                        "color": "#FFCE82"
+                        "color": "#FFFFFF",
+                        "fontSize": 23,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#FFCE82"
+                "padding": 0,
+                "fill": "#FFFFFF",
+                "verticalAlign": "middle"
               },
-              "text-09932443-a321-4a62-b641-3817836e16b9": {
-                "id": "text-09932443-a321-4a62-b641-3817836e16b9",
+              "text-d6b2f58e-bdd3-5371-a886-fea17d3bd25a": {
+                "id": "text-d6b2f58e-bdd3-5371-a886-fea17d3bd25a",
                 "type": "text",
                 "transform": {
-                  "x": 1870000,
-                  "y": 2700000,
-                  "width": 9200000,
-                  "height": 820000,
+                  "x": 2038350,
+                  "y": 2495550,
+                  "width": 9096375,
+                  "height": 714375,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -958,22 +1757,55 @@
                     "children": [
                       {
                         "text": "[目標]",
-                        "fontSize": 26,
-                        "color": "#FFFFFF"
+                        "color": "#16345C",
+                        "fontSize": 23,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#FFFFFF"
+                "padding": 0,
+                "fill": "#16345C",
+                "verticalAlign": "middle"
               },
-              "text-3a5f41e7-ed3a-437e-bedd-a3e488b88ff9": {
-                "id": "text-3a5f41e7-ed3a-437e-bedd-a3e488b88ff9",
+              "shape-3f53b357-d634-5cef-bea8-8b2aa70d0cec": {
+                "id": "shape-3f53b357-d634-5cef-bea8-8b2aa70d0cec",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 3571875,
+                  "width": 10896600,
+                  "height": 1076325,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#FFFFFF",
+                "strokeWidth": 0,
+                "stroke": "#FFFFFF"
+              },
+              "shape-0e9b905b-a968-5a99-bbf6-9b868990f347": {
+                "id": "shape-0e9b905b-a968-5a99-bbf6-9b868990f347",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 3571875,
+                  "width": 1028700,
+                  "height": 1076325,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#DFEBFF",
+                "strokeWidth": 0,
+                "stroke": "#DFEBFF"
+              },
+              "text-55076947-575f-5b8a-bf5e-c85b74af3140": {
+                "id": "text-55076947-575f-5b8a-bf5e-c85b74af3140",
                 "type": "text",
                 "transform": {
-                  "x": 865000,
-                  "y": 3820000,
-                  "width": 900000,
-                  "height": 740000,
+                  "x": 923925,
+                  "y": 3762375,
+                  "width": 704850,
+                  "height": 695325,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -982,22 +1814,25 @@
                     "children": [
                       {
                         "text": "02",
-                        "fontSize": 19,
-                        "color": "#FFCE82"
+                        "color": "#265CDE",
+                        "fontSize": 23,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#FFCE82"
+                "padding": 0,
+                "fill": "#265CDE",
+                "verticalAlign": "middle"
               },
-              "text-a1cdb683-9434-43c0-a9b4-6ed8e845b7d9": {
-                "id": "text-a1cdb683-9434-43c0-a9b4-6ed8e845b7d9",
+              "text-355c8413-a8d3-5eb8-8d97-a973e59f3b20": {
+                "id": "text-355c8413-a8d3-5eb8-8d97-a973e59f3b20",
                 "type": "text",
                 "transform": {
-                  "x": 1870000,
-                  "y": 3790000,
-                  "width": 9200000,
-                  "height": 820000,
+                  "x": 2038350,
+                  "y": 3752850,
+                  "width": 9096375,
+                  "height": 714375,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -1006,22 +1841,55 @@
                     "children": [
                       {
                         "text": "[具體行動]",
-                        "fontSize": 26,
-                        "color": "#FFFFFF"
+                        "color": "#16345C",
+                        "fontSize": 23,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#FFFFFF"
+                "padding": 0,
+                "fill": "#16345C",
+                "verticalAlign": "middle"
               },
-              "text-b5d22f38-9215-4876-80a0-a3a82a434dae": {
-                "id": "text-b5d22f38-9215-4876-80a0-a3a82a434dae",
+              "shape-c4325598-b806-5d7e-aa9a-8d30d0f79132": {
+                "id": "shape-c4325598-b806-5d7e-aa9a-8d30d0f79132",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 4829175,
+                  "width": 10896600,
+                  "height": 1076325,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#FFFFFF",
+                "strokeWidth": 0,
+                "stroke": "#FFFFFF"
+              },
+              "shape-3d6de5c0-c192-56ea-9b1e-fd7503b43ff8": {
+                "id": "shape-3d6de5c0-c192-56ea-9b1e-fd7503b43ff8",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 4829175,
+                  "width": 1028700,
+                  "height": 1076325,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#DFEBFF",
+                "strokeWidth": 0,
+                "stroke": "#DFEBFF"
+              },
+              "text-2ba41287-fcc7-506e-a5d1-6a73f74b6cc5": {
+                "id": "text-2ba41287-fcc7-506e-a5d1-6a73f74b6cc5",
                 "type": "text",
                 "transform": {
-                  "x": 865000,
-                  "y": 4910000,
-                  "width": 900000,
-                  "height": 740000,
+                  "x": 923925,
+                  "y": 5019675,
+                  "width": 704850,
+                  "height": 695325,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -1030,22 +1898,25 @@
                     "children": [
                       {
                         "text": "03",
-                        "fontSize": 19,
-                        "color": "#FFCE82"
+                        "color": "#265CDE",
+                        "fontSize": 23,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#FFCE82"
+                "padding": 0,
+                "fill": "#265CDE",
+                "verticalAlign": "middle"
               },
-              "text-c8a393fb-1f31-4644-8afe-3a98d7df55ed": {
-                "id": "text-c8a393fb-1f31-4644-8afe-3a98d7df55ed",
+              "text-0ab18dfa-5e08-5f70-b611-73a49f038531": {
+                "id": "text-0ab18dfa-5e08-5f70-b611-73a49f038531",
                 "type": "text",
                 "transform": {
-                  "x": 1870000,
-                  "y": 4880000,
-                  "width": 9200000,
-                  "height": 820000,
+                  "x": 2038350,
+                  "y": 5010150,
+                  "width": 9096375,
+                  "height": 714375,
                   "rotation": 0
                 },
                 "paragraphs": [
@@ -1054,13 +1925,46 @@
                     "children": [
                       {
                         "text": "[所需資源]",
-                        "fontSize": 26,
-                        "color": "#FFFFFF"
+                        "color": "#16345C",
+                        "fontSize": 23,
+                        "bold": true
                       }
                     ]
                   }
                 ],
-                "fill": "#FFFFFF"
+                "padding": 0,
+                "fill": "#16345C",
+                "verticalAlign": "middle"
+              },
+              "shape-1df00df2-b7df-52f7-8160-d68111990ce0": {
+                "id": "shape-1df00df2-b7df-52f7-8160-d68111990ce0",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 6362700,
+                  "width": 10896600,
+                  "height": 38100,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#DCE3EF",
+                "strokeWidth": 0,
+                "stroke": "#DCE3EF"
+              },
+              "shape-e9ec51b5-887b-54e6-8191-c30dcadbecf3": {
+                "id": "shape-e9ec51b5-887b-54e6-8191-c30dcadbecf3",
+                "type": "shape",
+                "transform": {
+                  "x": 647700,
+                  "y": 6362700,
+                  "width": 10896600,
+                  "height": 38100,
+                  "rotation": 0
+                },
+                "shape": "rect",
+                "fill": "#265CDE",
+                "strokeWidth": 0,
+                "stroke": "#265CDE"
               }
             }
           }

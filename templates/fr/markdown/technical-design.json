@@ -3,12 +3,12 @@
   "templates": [
     {
       "id": "a2c91259-8b73-45dd-aa00-51949bcbac49",
-      "edition": 1,
+      "edition": 2,
       "format": "markdown",
       "title": "Revue de conception technique",
       "category": "Produit et développement",
       "summary": "Comparez les coûts, les risques et les conditions de retour arrière.",
-      "content": "# Revue de conception technique\n\n[Nom du projet]  ·  [Responsable]  ·  [Vérificateur]\n\n## Contexte et motivation\n\n- [Pratique actuelle]\n- [Problème]\n- [Objectif]\n\n## Périmètre\n\n- [Inclus]\n- [Hors périmètre]\n\n## Option\n\n| Option | Avantages | Coût | Risque |\n| --- | --- | --- | --- |\n| A |   |   |   |\n| B |   |   |   |\n| C |   |   |   |\n\n## Choix retenu\n\n> Exemple  ·  Mettez les lectures en cache sans modifier les écritures.\n\n- [Méthode]\n- [Chiffres ou exemple]\n- [Entrée] · [Sortie]\n\n## Méthode de contrôle\n\n| Cas d’usage | Résultat attendu | Indicateur |\n| --- | --- | --- |\n|   |   |   |\n|   |   |   |\n|   |   |   |\n\n## Plan de retour arrière\n\n- [Déclencheur]\n- [Étapes]\n- [Responsable]\n"
+      "content": "# Revue de conception technique\n\n> **Produit et développement**  ·  Comparez les coûts, les risques et les conditions de retour arrière.\n\n[Nom du projet]  ·  [Responsable]  ·  [Vérificateur]\n\n## 01　Contexte et motivation\n\n- **Pratique actuelle**　…\n- **Problème**　…\n- **Objectif**　…\n\n## 02　Périmètre\n\n- **Inclus**　…\n- **Hors périmètre**　…\n\n## 03　Option\n\n| Option | Avantages | Coût | Risque |\n| --- | --- | --- | --- |\n| A | Avancement | Heures réelles | Écart |\n| B |   |   |   |\n| C |   |   |   |\n\n## 04　Choix retenu\n\n> **Exemple**　Mettez les lectures en cache sans modifier les écritures.\n\n- **Méthode**　…\n- **Chiffres ou exemple**　…\n- [Entrée] · [Sortie]\n\n## 05　Méthode de contrôle\n\n| Cas d’usage | Résultat attendu | Indicateur |\n| --- | --- | --- |\n| Tests | Terminé | 99% |\n|   |   |   |\n|   |   |   |\n\n## 06　Plan de retour arrière\n\n- **Déclencheur**　…\n- **Étapes**　…\n- **Responsable**　…\n"
     }
   ]
 }

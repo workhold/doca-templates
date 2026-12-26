@@ -3,7 +3,7 @@
   "templates": [
     {
       "id": "752a12a6-2a66-4d19-90ef-b45481c23d35",
-      "edition": 1,
+      "edition": 2,
       "format": "canvas",
       "title": "团队复盘画布",
       "category": "团队协作",
@@ -14,196 +14,634 @@
         "scene": {
           "children": [
             {
-              "id": "7a1319a2-a09e-44e3-9df9-f3a1112560fa",
+              "id": "30e7efb5-9e2f-5697-bf74-fdb7945ade90",
               "tag": "Rect",
-              "x": 0,
-              "y": 0,
-              "width": 340,
-              "height": 420,
-              "fill": "#DDF3E9",
-              "cornerRadius": 22
+              "x": 96,
+              "y": 79,
+              "width": 7,
+              "height": 58,
+              "fill": "#0D393C",
+              "cornerRadius": 3
             },
             {
-              "id": "d58786c7-b3de-452b-8cd1-d5d0ba23fea5",
+              "id": "5a8178de-692e-52a7-b8f1-c29c2dac4c65",
               "tag": "Text",
-              "x": 26,
-              "y": 28,
-              "text": "KEEP",
+              "x": 120,
+              "y": 72,
+              "text": "团队复盘画布",
+              "fontSize": 30,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "c2a73a1b-8891-5c4b-89d8-a2d1c19514a4",
+              "tag": "Text",
+              "x": 120,
+              "y": 114,
+              "text": "用三栏记录观察与影响，明确下一次行动。",
               "fontSize": 16,
-              "fill": "#203347"
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "060fbecd-6bf6-4e95-8732-8466d001cd58",
+              "id": "ce808692-5eeb-5428-9ce0-681ce63c734a",
+              "tag": "Rect",
+              "x": 96,
+              "y": 164,
+              "width": 294,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "9dee36a0-2361-5ef7-abc0-8e4bc95f22c0",
+              "tag": "Rect",
+              "x": 96,
+              "y": 164,
+              "width": 294,
+              "height": 67,
+              "fill": "#E5EDFE",
+              "cornerRadius": 12
+            },
+            {
+              "id": "1772b418-c684-5c03-aa63-8865cc999f00",
+              "tag": "Rect",
+              "x": 111,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "79fbd52e-d141-5318-9719-9f43e7aa75b8",
               "tag": "Text",
-              "x": 26,
-              "y": 65,
+              "x": 110,
+              "y": 192,
               "text": "继续保持",
-              "fontSize": 30,
-              "fill": "#203347"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#315DC4"
             },
             {
-              "id": "52aeef66-a776-43ce-b8d7-863824a5433f",
+              "id": "16fc876e-0a77-5467-944f-4871a767c078",
+              "tag": "Rect",
+              "x": 107,
+              "y": 244,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "5d07f74f-b858-5543-9139-6f58784403d1",
+              "tag": "Rect",
+              "x": 118,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "d2daf2e7-be16-5a76-8e3e-2524972affb3",
               "tag": "Text",
-              "x": 26,
-              "y": 135,
+              "x": 132,
+              "y": 253,
               "text": "哪件事值得重复？",
-              "fontSize": 20,
-              "fill": "#203347"
-            },
-            {
-              "id": "98526895-ab09-416f-b06d-06ce44cbaf0e",
-              "tag": "Text",
-              "x": 26,
-              "y": 205,
-              "text": "观察　[记录具体事件]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "0fa20df8-bc96-4894-bd3c-84b958a2ebee",
-              "tag": "Text",
-              "x": 26,
-              "y": 250,
-              "text": "影响　[补充事实]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "dc368713-9a09-4861-baa8-62f63c27d02f",
-              "tag": "Text",
-              "x": 26,
-              "y": 330,
-              "text": "行动　[负责人和日期]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "3d3f28a8-b390-47a8-83ea-20f4477f08e6",
-              "tag": "Rect",
-              "x": 370,
-              "y": 0,
-              "width": 340,
-              "height": 420,
-              "fill": "#FFE9D7",
-              "cornerRadius": 22
-            },
-            {
-              "id": "1b577f18-c356-4f7f-9961-a23da1eaff43",
-              "tag": "Text",
-              "x": 396,
-              "y": 28,
-              "text": "STOP",
               "fontSize": 16,
-              "fill": "#203347"
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "9954b3de-11be-4049-b733-c13dea7206f1",
+              "id": "ddbf4b76-ed25-5655-91ba-193e8bb96ec7",
+              "tag": "Rect",
+              "x": 120,
+              "y": 299,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "4fc08872-4d23-547b-a68c-f59136b3365a",
+              "tag": "Rect",
+              "x": 107,
+              "y": 330,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "fd26d0c6-b734-578f-b580-4eae05a2a988",
+              "tag": "Rect",
+              "x": 118,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "e9d2d888-b306-52aa-a2db-13b7484e54ab",
               "tag": "Text",
-              "x": 396,
-              "y": 65,
+              "x": 132,
+              "y": 339,
+              "text": "观察　[记录具体事件]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "e3f03b07-70b4-5215-bb4b-4febf84f32c5",
+              "tag": "Rect",
+              "x": 120,
+              "y": 385,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "b396883a-10f1-5d81-bbd0-f834aeca15ef",
+              "tag": "Rect",
+              "x": 107,
+              "y": 416,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "f039555c-7d54-590f-a906-456a02ddb226",
+              "tag": "Rect",
+              "x": 118,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "6c3ae02f-52da-5875-83b5-f4ba92344116",
+              "tag": "Text",
+              "x": 132,
+              "y": 425,
+              "text": "影响　[补充事实]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "227992fa-d414-5464-94ce-3c9fbf6e1945",
+              "tag": "Rect",
+              "x": 120,
+              "y": 471,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "9eb0886a-03d1-5540-8bdf-da179cea8221",
+              "tag": "Rect",
+              "x": 107,
+              "y": 502,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "3d47e764-c042-582f-885e-71199aaa2ae1",
+              "tag": "Rect",
+              "x": 118,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "54866716-0533-58fe-84fa-2e7219a52a65",
+              "tag": "Text",
+              "x": 132,
+              "y": 511,
+              "text": "行动　[负责人和日期]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "7b596719-3fee-5842-90ac-1beda814f0f7",
+              "tag": "Rect",
+              "x": 120,
+              "y": 557,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "dce59ff5-2df0-5874-ad62-5f3988a5798b",
+              "tag": "Rect",
+              "x": 404,
+              "y": 164,
+              "width": 294,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "350e3496-e70a-504d-83c7-b9048fe4a628",
+              "tag": "Rect",
+              "x": 404,
+              "y": 164,
+              "width": 294,
+              "height": 67,
+              "fill": "#F5E9FF",
+              "cornerRadius": 12
+            },
+            {
+              "id": "afa89584-48f3-5c3c-b180-e73bb7dde777",
+              "tag": "Rect",
+              "x": 419,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "8e015e5e-2bb2-5012-a7af-1ca3569d3301",
+              "tag": "Text",
+              "x": 418,
+              "y": 192,
               "text": "停止做",
-              "fontSize": 30,
-              "fill": "#203347"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#8649BD"
             },
             {
-              "id": "defd2f6f-32e9-47a2-a466-3aae130db800",
-              "tag": "Text",
-              "x": 396,
-              "y": 135,
-              "text": "什么阻碍了协作？",
-              "fontSize": 20,
-              "fill": "#203347"
-            },
-            {
-              "id": "b00b3fe4-b665-416f-9511-22c4be44f194",
-              "tag": "Text",
-              "x": 396,
-              "y": 205,
-              "text": "观察　[记录具体事件]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "78175beb-d847-4233-bd52-a2451afd15ba",
-              "tag": "Text",
-              "x": 396,
-              "y": 250,
-              "text": "影响　[补充事实]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "5cc47285-ba46-441b-a318-cac1756c4f51",
-              "tag": "Text",
-              "x": 396,
-              "y": 330,
-              "text": "行动　[负责人和日期]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "a93c564f-fb07-4555-8a6a-8b9410f016b6",
+              "id": "b6578ad0-ef82-5fd1-94cb-38aaf6abba05",
               "tag": "Rect",
-              "x": 740,
-              "y": 0,
-              "width": 340,
-              "height": 420,
-              "fill": "#E6E8FF",
-              "cornerRadius": 22
+              "x": 415,
+              "y": 244,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
             },
             {
-              "id": "acac379c-0975-4d5c-aa2a-3122af902565",
+              "id": "c549bfb8-6331-595e-94e2-7b02557d6bb1",
+              "tag": "Rect",
+              "x": 426,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "c26382b4-b43f-5aec-8a32-564dcc6b861a",
               "tag": "Text",
-              "x": 766,
-              "y": 28,
-              "text": "START",
+              "x": 440,
+              "y": 253,
+              "text": "什么阻碍了协作？",
               "fontSize": 16,
-              "fill": "#203347"
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "af25674d-d85a-4012-8380-ba45c7272882",
-              "tag": "Text",
-              "x": 766,
-              "y": 65,
-              "text": "开始尝试",
-              "fontSize": 30,
-              "fill": "#203347"
+              "id": "26c19f07-479b-5d4e-94d5-cc16135c4f27",
+              "tag": "Rect",
+              "x": 428,
+              "y": 299,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             },
             {
-              "id": "38cbf4c3-c819-4025-ae18-be1499e4c931",
-              "tag": "Text",
-              "x": 766,
-              "y": 135,
-              "text": "下次试一个什么改变？",
-              "fontSize": 20,
-              "fill": "#203347"
-            },
-            {
-              "id": "8f915d36-928e-4b1a-956d-4d2310b11ada",
-              "tag": "Text",
-              "x": 766,
-              "y": 205,
-              "text": "观察　[记录具体事件]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "d28be654-6b94-4010-9a25-c0a269e2bd8c",
-              "tag": "Text",
-              "x": 766,
-              "y": 250,
-              "text": "影响　[补充事实]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "0deda852-c9ac-45b4-bd6b-ec237a245da1",
-              "tag": "Text",
-              "x": 766,
+              "id": "f79c3fc0-7845-53de-af53-0ffe4d32b4e3",
+              "tag": "Rect",
+              "x": 415,
               "y": 330,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "bac4be7d-e7bb-53d3-9c65-08b434a63e94",
+              "tag": "Rect",
+              "x": 426,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "1c4c05c2-cf8e-5a66-9150-dc86d9d5eb4e",
+              "tag": "Text",
+              "x": 440,
+              "y": 339,
+              "text": "观察　[记录具体事件]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "a39274fd-378d-58e7-a09d-67d0165e9bc8",
+              "tag": "Rect",
+              "x": 428,
+              "y": 385,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "ba95ced3-3672-5e2c-a3b2-2eec4a46b757",
+              "tag": "Rect",
+              "x": 415,
+              "y": 416,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "d3b7261d-4661-5da5-80bd-4cf574145d62",
+              "tag": "Rect",
+              "x": 426,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "5e2c3a6c-8e8d-504f-a6b3-c8c42b4de56f",
+              "tag": "Text",
+              "x": 440,
+              "y": 425,
+              "text": "影响　[补充事实]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "a8ad0e20-f59e-5c55-adcd-dc8f78031a56",
+              "tag": "Rect",
+              "x": 428,
+              "y": 471,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "322c8286-c06d-583f-b50f-8d9a23f6b958",
+              "tag": "Rect",
+              "x": 415,
+              "y": 502,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "b90aa58a-39d9-59ca-adf8-1acb741be4c4",
+              "tag": "Rect",
+              "x": 426,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "4157bd1c-3a3a-5971-93a5-bcac5527e273",
+              "tag": "Text",
+              "x": 440,
+              "y": 511,
               "text": "行动　[负责人和日期]",
-              "fontSize": 18,
-              "fill": "#203347"
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "9715b71a-a1a1-5b8c-b2c6-cf922361f25a",
+              "tag": "Rect",
+              "x": 428,
+              "y": 557,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "8410e23e-7ad2-53f3-8e6e-bbe3c864206f",
+              "tag": "Rect",
+              "x": 712,
+              "y": 164,
+              "width": 294,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "8cac3657-2cc2-5f1f-a037-d7f7eab10f89",
+              "tag": "Rect",
+              "x": 712,
+              "y": 164,
+              "width": 294,
+              "height": 67,
+              "fill": "#DFF4EA",
+              "cornerRadius": 12
+            },
+            {
+              "id": "fefe6a03-9158-5e07-8660-ea9dbd33f584",
+              "tag": "Rect",
+              "x": 727,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "4a534743-99e7-53a4-9898-1b5679424a23",
+              "tag": "Text",
+              "x": 726,
+              "y": 192,
+              "text": "开始尝试",
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#0A725D"
+            },
+            {
+              "id": "8b34b4ba-2fcf-55bf-86fc-8ab226e8c960",
+              "tag": "Rect",
+              "x": 723,
+              "y": 244,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "8176cf45-2613-52df-9953-198d997ecdb6",
+              "tag": "Rect",
+              "x": 734,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "9b72794e-577b-515f-a239-133214aefec2",
+              "tag": "Text",
+              "x": 748,
+              "y": 253,
+              "text": "下次试一个什么改变？",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "29f02071-28c3-5bac-a051-8fbeec5e1833",
+              "tag": "Rect",
+              "x": 736,
+              "y": 299,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "0a685ff3-b214-5787-8f39-e42a2d3769e0",
+              "tag": "Rect",
+              "x": 723,
+              "y": 330,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "7cbe9d9e-4ac8-5c94-bf8c-064d0ee9357a",
+              "tag": "Rect",
+              "x": 734,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "1cc3ecca-cdb9-5c30-9c2f-26b0f6b140fe",
+              "tag": "Text",
+              "x": 748,
+              "y": 339,
+              "text": "观察　[记录具体事件]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "36e3790e-05aa-5036-b780-168dbde2b3a7",
+              "tag": "Rect",
+              "x": 736,
+              "y": 385,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "cc77719c-a35a-56d4-9484-aa54a43bb806",
+              "tag": "Rect",
+              "x": 723,
+              "y": 416,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "1589c969-1467-5270-9866-538c921a51e9",
+              "tag": "Rect",
+              "x": 734,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "f403a9f6-7168-5c31-8942-3bd235cd83bd",
+              "tag": "Text",
+              "x": 748,
+              "y": 425,
+              "text": "影响　[补充事实]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "d184c99e-af51-5bd2-93c0-667b16063a50",
+              "tag": "Rect",
+              "x": 736,
+              "y": 471,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "305d054c-b7ae-5839-8121-ee6e6aa90b5d",
+              "tag": "Rect",
+              "x": 723,
+              "y": 502,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "06fefbdb-af62-5998-a86d-159d8ab73827",
+              "tag": "Rect",
+              "x": 734,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "718a220f-9a3a-5d17-925b-6f7f68026f17",
+              "tag": "Text",
+              "x": 748,
+              "y": 511,
+              "text": "行动　[负责人和日期]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "7eb4088e-a0f8-575b-bcdf-ad611c07808a",
+              "tag": "Rect",
+              "x": 736,
+              "y": 557,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             }
           ]
         }

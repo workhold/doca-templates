@@ -3,7 +3,7 @@
   "templates": [
     {
       "id": "2fe2c777-54a4-49e6-84f0-22f7f54fa4fa",
-      "edition": 1,
+      "edition": 2,
       "format": "canvas",
       "title": "头脑风暴画布",
       "category": "团队协作",
@@ -14,286 +14,514 @@
         "scene": {
           "children": [
             {
-              "id": "db04d657-075f-48e4-ac5b-7ebddcf1bd38",
+              "id": "6bd72df2-da4d-581f-9e50-06586fc45e04",
+              "tag": "Rect",
+              "x": 96,
+              "y": 79,
+              "width": 7,
+              "height": 58,
+              "fill": "#0D393C",
+              "cornerRadius": 3
+            },
+            {
+              "id": "765c217d-a45f-567a-a592-d29f424462b5",
               "tag": "Text",
-              "x": 98,
-              "y": 73,
+              "x": 120,
+              "y": 72,
               "text": "头脑风暴画布",
-              "fontSize": 32,
-              "fill": "#19334B"
+              "fontSize": 30,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "f4fda4c1-f077-4b59-80a5-5366c4f5dca1",
+              "id": "dbd2d61f-c59a-5a72-8f2c-4a5e9fa2ed91",
               "tag": "Text",
-              "x": 98,
-              "y": 117,
+              "x": 120,
+              "y": 114,
               "text": "从问题出发，组合想法并设计一次小实验。",
-              "fontSize": 17,
-              "fill": "#42566A"
+              "fontSize": 16,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "76649e1b-1df9-4f4d-9ff9-549643404e1d",
+              "id": "de5cfb56-97d2-5fbd-996e-d54eed9685cf",
               "tag": "Rect",
-              "x": 98,
-              "y": 173,
-              "width": 215,
-              "height": 453,
-              "fill": "#E3F3ED",
-              "cornerRadius": 15
+              "x": 96,
+              "y": 164,
+              "width": 217,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
             },
             {
-              "id": "a297bb19-c1c5-4337-83c5-510335f81d99",
+              "id": "dfdfda23-f2d2-57c6-983a-4592eb05df8f",
+              "tag": "Rect",
+              "x": 96,
+              "y": 164,
+              "width": 217,
+              "height": 67,
+              "fill": "#E5EDFE",
+              "cornerRadius": 12
+            },
+            {
+              "id": "ea0bad0d-5af5-5074-8c3d-8c6a117343c1",
+              "tag": "Rect",
+              "x": 111,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "e5ad93d6-8aa3-541d-8466-0524f526b3d8",
               "tag": "Text",
-              "x": 117,
+              "x": 110,
               "y": 192,
-              "text": "01   /   04",
-              "fontSize": 15,
-              "fill": "#19334B"
-            },
-            {
-              "id": "6ba396cb-e3b8-404a-bf53-810af7b914a1",
-              "tag": "Text",
-              "x": 117,
-              "y": 227,
               "text": "问题",
-              "fontSize": 24,
-              "fill": "#19334B"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#315DC4"
             },
             {
-              "id": "5bf0ff44-c51d-48dd-9039-a7eaf9fc2909",
+              "id": "9cb948d6-e520-5cb8-b283-809d7002da6e",
               "tag": "Rect",
-              "x": 110,
-              "y": 281,
-              "width": 191,
-              "height": 132,
+              "x": 107,
+              "y": 244,
+              "width": 195,
+              "height": 163,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "c611be80-3505-4816-8b26-e6284182c35d",
-              "tag": "Text",
-              "x": 122,
-              "y": 299,
-              "text": "[目标用户]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "0f963aab-13c1-4095-afb7-647e9cd6baa1",
+              "id": "076b32e9-6370-556b-b63e-e27bcac47828",
               "tag": "Rect",
-              "x": 110,
-              "y": 429,
-              "width": 191,
-              "height": 132,
+              "x": 118,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "e4ece1c0-07cd-5e09-ac73-65e276740769",
+              "tag": "Text",
+              "x": 132,
+              "y": 253,
+              "text": "目标用户",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "fde89ea2-1e37-5d12-92a8-0290838115a9",
+              "tag": "Rect",
+              "x": 120,
+              "y": 385,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "d0d4186f-156a-5750-8e24-6d67fc856d3f",
+              "tag": "Rect",
+              "x": 107,
+              "y": 416,
+              "width": 195,
+              "height": 163,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "983b0471-f928-4c77-9146-2efcd1d2a154",
-              "tag": "Text",
-              "x": 122,
-              "y": 447,
-              "text": "[痛点]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "95378b2d-c669-4062-8227-73cc4f4d9973",
+              "id": "1be01a6a-456e-5434-8bee-003e075b56f9",
               "tag": "Rect",
-              "x": 329,
-              "y": 173,
-              "width": 215,
-              "height": 453,
-              "fill": "#FFF1D6",
-              "cornerRadius": 15
+              "x": 118,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
             },
             {
-              "id": "fbb574fb-2545-4681-978c-7a9023d7e4bb",
+              "id": "12f5a507-2500-5881-912b-e34304de297d",
               "tag": "Text",
-              "x": 348,
+              "x": 132,
+              "y": 425,
+              "text": "痛点",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "60bf7d19-4e82-5304-a8ff-08dea595b5dd",
+              "tag": "Rect",
+              "x": 120,
+              "y": 557,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "396fd704-72ab-52c4-aafb-ba75312d4cd0",
+              "tag": "Rect",
+              "x": 327,
+              "y": 164,
+              "width": 217,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "1223afde-7bf1-5665-9fe2-ab58e68d63a4",
+              "tag": "Rect",
+              "x": 327,
+              "y": 164,
+              "width": 217,
+              "height": 67,
+              "fill": "#F5E9FF",
+              "cornerRadius": 12
+            },
+            {
+              "id": "6a640143-7bd0-5a3d-8d6f-d38ca691bdb1",
+              "tag": "Rect",
+              "x": 342,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "14275f84-d760-59d4-9324-4c219b81f2ba",
+              "tag": "Text",
+              "x": 341,
               "y": 192,
-              "text": "02   /   04",
-              "fontSize": 15,
-              "fill": "#19334B"
-            },
-            {
-              "id": "78e582b7-5a34-47da-a6fb-40bbe168a476",
-              "tag": "Text",
-              "x": 348,
-              "y": 227,
               "text": "新想法",
-              "fontSize": 24,
-              "fill": "#19334B"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#8649BD"
             },
             {
-              "id": "a6afca49-5591-4cbb-8c11-9f15a27ad75b",
+              "id": "587e59cc-1895-570e-9755-86e40945b73f",
               "tag": "Rect",
-              "x": 341,
-              "y": 281,
-              "width": 191,
-              "height": 132,
+              "x": 338,
+              "y": 244,
+              "width": 195,
+              "height": 163,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "0adbccfd-ef69-448d-8042-d3bf0c884c2b",
-              "tag": "Text",
-              "x": 353,
-              "y": 299,
-              "text": "[方案]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "22c76d55-ef6d-4dd3-b638-69be3b5115e6",
+              "id": "5bb785f6-92b5-5807-b1fa-3fb1965c0a22",
               "tag": "Rect",
-              "x": 341,
-              "y": 429,
-              "width": 191,
-              "height": 132,
+              "x": 349,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "fcc4b869-df27-56ee-8e20-c2f3170d715d",
+              "tag": "Text",
+              "x": 363,
+              "y": 253,
+              "text": "方案",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "61edb08a-8106-5348-89b2-dbe1b4408f6e",
+              "tag": "Rect",
+              "x": 351,
+              "y": 385,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "4f77f2e1-654d-5c69-b029-095b423c5371",
+              "tag": "Rect",
+              "x": 338,
+              "y": 416,
+              "width": 195,
+              "height": 163,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "1d518aef-3434-4133-bca3-56d415b6b2e1",
-              "tag": "Text",
-              "x": 353,
-              "y": 447,
-              "text": "[收益]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "839840e8-5c80-48d5-9d7d-c35897d6a56e",
+              "id": "d381cc83-ac89-59ae-9917-9f61bb81ef9c",
               "tag": "Rect",
-              "x": 560,
-              "y": 173,
-              "width": 215,
-              "height": 453,
-              "fill": "#E4ECFF",
-              "cornerRadius": 15
+              "x": 349,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
             },
             {
-              "id": "37a2ce67-47b3-4783-acaa-aca5449b6cab",
+              "id": "820dd6d2-90c4-5f2b-8749-a310c3f59a1a",
               "tag": "Text",
-              "x": 579,
+              "x": 363,
+              "y": 425,
+              "text": "收益",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "8de3fecf-91c6-5421-8771-5c378450eb7e",
+              "tag": "Rect",
+              "x": 351,
+              "y": 557,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "708c078d-5e34-5d5d-8bdc-e625f8510e43",
+              "tag": "Rect",
+              "x": 558,
+              "y": 164,
+              "width": 217,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "7e7944a4-3a57-5f90-854c-be904f8f668b",
+              "tag": "Rect",
+              "x": 558,
+              "y": 164,
+              "width": 217,
+              "height": 67,
+              "fill": "#DFF4EA",
+              "cornerRadius": 12
+            },
+            {
+              "id": "dd4b819d-d0e6-5f3f-8915-7d885fe1ccc3",
+              "tag": "Rect",
+              "x": 573,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "d35c79ac-28d5-5aa3-b6ca-aecdffb9f3e8",
+              "tag": "Text",
+              "x": 572,
               "y": 192,
-              "text": "03   /   04",
-              "fontSize": 15,
-              "fill": "#19334B"
-            },
-            {
-              "id": "9d1287e4-22cc-47bb-8b96-186e618f49d0",
-              "tag": "Text",
-              "x": 579,
-              "y": 227,
               "text": "组合优化",
-              "fontSize": 24,
-              "fill": "#19334B"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#0A725D"
             },
             {
-              "id": "bb873771-056e-4073-a7bb-15a2af16a042",
+              "id": "e8a713b3-5495-567c-8ea1-a0d7b5b04be2",
               "tag": "Rect",
-              "x": 572,
-              "y": 281,
-              "width": 191,
-              "height": 132,
+              "x": 569,
+              "y": 244,
+              "width": 195,
+              "height": 163,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "4b582496-3a48-4114-9e15-f64f3626e2b6",
-              "tag": "Text",
-              "x": 584,
-              "y": 299,
-              "text": "[核心观点]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "6acc3eee-3eb2-4c7d-a43f-d93e930a9efb",
+              "id": "fe51a3f4-6e95-59bc-b840-db31fac9814b",
               "tag": "Rect",
-              "x": 572,
-              "y": 429,
-              "width": 191,
-              "height": 132,
+              "x": 580,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "bb8557e5-77ba-59a5-8b5a-4047ae479a39",
+              "tag": "Text",
+              "x": 594,
+              "y": 253,
+              "text": "核心观点",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "ff658e34-85e2-59ca-bcc4-2be3d315248b",
+              "tag": "Rect",
+              "x": 582,
+              "y": 385,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "8aa0a115-aa71-5496-971f-20067e5b0dc3",
+              "tag": "Rect",
+              "x": 569,
+              "y": 416,
+              "width": 195,
+              "height": 163,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "3aa94124-c53b-46ad-8cab-39d0b0ab2d20",
-              "tag": "Text",
-              "x": 584,
-              "y": 447,
-              "text": "[差异化优势]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "c8a9c36c-ad92-4ce4-8bb2-3d6731015c88",
+              "id": "8f19fa9a-9194-5142-9aee-2a1543f4fd43",
               "tag": "Rect",
-              "x": 791,
-              "y": 173,
-              "width": 215,
-              "height": 453,
-              "fill": "#F9E6EA",
-              "cornerRadius": 15
+              "x": 580,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
             },
             {
-              "id": "4cb75f08-12c8-4fba-8241-30149fcf4c5a",
+              "id": "99a84344-d7a2-53f3-9a26-20c946883ef5",
               "tag": "Text",
-              "x": 810,
+              "x": 594,
+              "y": 425,
+              "text": "差异化优势",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "77434730-0aa1-537c-9ca1-a0a320cf24be",
+              "tag": "Rect",
+              "x": 582,
+              "y": 557,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "824961e9-36aa-5fc5-aec7-2690f29cb220",
+              "tag": "Rect",
+              "x": 789,
+              "y": 164,
+              "width": 217,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "4c4c4d74-b7b7-5354-889c-8d66be794c76",
+              "tag": "Rect",
+              "x": 789,
+              "y": 164,
+              "width": 217,
+              "height": 67,
+              "fill": "#FFF0D9",
+              "cornerRadius": 12
+            },
+            {
+              "id": "15573223-d8d1-5e3a-803f-7d391b619e4d",
+              "tag": "Rect",
+              "x": 804,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#A95512",
+              "cornerRadius": 3
+            },
+            {
+              "id": "b84a6fc0-4624-58ee-aca3-8d74a8ee85d5",
+              "tag": "Text",
+              "x": 803,
               "y": 192,
-              "text": "04   /   04",
-              "fontSize": 15,
-              "fill": "#19334B"
-            },
-            {
-              "id": "c6d78827-d5d4-44ad-8e65-05cabaa0b8ee",
-              "tag": "Text",
-              "x": 810,
-              "y": 227,
               "text": "尝试应用",
-              "fontSize": 24,
-              "fill": "#19334B"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#A95512"
             },
             {
-              "id": "93ca87fc-fab4-4cdc-a866-ee196df019bb",
+              "id": "4970dfac-6f86-52b1-9c04-1e99d7216898",
               "tag": "Rect",
-              "x": 803,
-              "y": 281,
-              "width": 191,
-              "height": 132,
+              "x": 800,
+              "y": 244,
+              "width": 195,
+              "height": 163,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "2fce7317-f4cb-46e5-bb61-5064bb2f42ae",
-              "tag": "Text",
-              "x": 815,
-              "y": 299,
-              "text": "[方法]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "4560ef8d-bc74-4c97-8fe8-4900b5e39535",
+              "id": "f54deda3-3c3f-5467-8c85-9d87660dc0a9",
               "tag": "Rect",
-              "x": 803,
-              "y": 429,
-              "width": 191,
-              "height": 132,
-              "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "x": 811,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#A95512",
+              "cornerRadius": 3
             },
             {
-              "id": "8afdf14a-3ccd-421f-85ec-ebdc9f9426e4",
+              "id": "43402aee-b326-50ca-8ab2-68abd357be9f",
               "tag": "Text",
-              "x": 815,
-              "y": 447,
-              "text": "[通过条件]",
-              "fontSize": 18,
-              "fill": "#19334B"
+              "x": 825,
+              "y": 253,
+              "text": "方法",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "6b60fc84-5dac-599f-b420-c63b948b5f9a",
+              "tag": "Rect",
+              "x": 813,
+              "y": 385,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "09c95bae-48da-5805-8022-fc5e7e693100",
+              "tag": "Rect",
+              "x": 800,
+              "y": 416,
+              "width": 195,
+              "height": 163,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "4251cbdb-2fa8-556a-938f-ec2d094e6eb3",
+              "tag": "Rect",
+              "x": 811,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#A95512",
+              "cornerRadius": 3
+            },
+            {
+              "id": "6c9cd003-ebf9-50aa-b17c-64eb3093ba7b",
+              "tag": "Text",
+              "x": 825,
+              "y": 425,
+              "text": "通过条件",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "74cfe789-c69c-5dfb-b4b5-3a346545ab3d",
+              "tag": "Rect",
+              "x": 813,
+              "y": 557,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             }
           ]
         }

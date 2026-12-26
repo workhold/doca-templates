@@ -3,7 +3,7 @@
   "templates": [
     {
       "id": "4b04d096-7ef5-4f68-a9be-e2d72dcf0f69",
-      "edition": 1,
+      "edition": 2,
       "format": "canvas",
       "title": "SWOT 분석",
       "category": "프로젝트 관리",
@@ -14,206 +14,394 @@
         "scene": {
           "children": [
             {
-              "id": "2eddc458-d71e-486b-bc16-fecb6a76e6bf",
+              "id": "6f5ef834-3643-5de8-8a54-d642059a817b",
+              "tag": "Rect",
+              "x": 96,
+              "y": 79,
+              "width": 7,
+              "height": 58,
+              "fill": "#0D393C",
+              "cornerRadius": 3
+            },
+            {
+              "id": "4af50cd0-8b31-52f4-b7b4-c927797984f2",
               "tag": "Text",
-              "x": 98,
-              "y": 73,
+              "x": 120,
+              "y": 72,
               "text": "SWOT 분석",
-              "fontSize": 32,
-              "fill": "#19334B"
+              "fontSize": 30,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "70eb5140-0cd8-4a77-884d-e154ce8e5936",
+              "id": "54748a2f-2df0-51bf-aa9f-abd1b66ae935",
               "tag": "Text",
-              "x": 98,
-              "y": 117,
+              "x": 120,
+              "y": 114,
               "text": "내부 강점과 약점, 외부 기회와 위협을 구분하세요.",
-              "fontSize": 17,
-              "fill": "#42566A"
+              "fontSize": 16,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "0bf3da67-9a70-4b66-bb98-576b380c940e",
+              "id": "befde833-5214-5f8c-887c-a84366a81890",
               "tag": "Rect",
-              "x": 98,
-              "y": 173,
-              "width": 447,
-              "height": 222,
-              "fill": "#E3F3ED",
+              "x": 96,
+              "y": 164,
+              "width": 448,
+              "height": 217,
+              "fill": "#E5EDFE",
               "cornerRadius": 15
             },
             {
-              "id": "cdceb355-4c9d-40f0-97c0-a068c3feca1c",
-              "tag": "Text",
-              "x": 120,
-              "y": 193,
-              "text": "01   /   내부",
-              "fontSize": 16,
-              "fill": "#19334B"
+              "id": "3bd64761-4ff4-5c5a-bf4b-ff63cac90b2e",
+              "tag": "Rect",
+              "x": 114,
+              "y": 184,
+              "width": 40,
+              "height": 26,
+              "fill": "#315DC4",
+              "cornerRadius": 6
             },
             {
-              "id": "f3b95c6d-fd1b-465c-bb46-5e5fa3952908",
+              "id": "85a3bd69-204f-51dc-b935-75135d0c6e02",
               "tag": "Text",
-              "x": 120,
-              "y": 227,
+              "x": 122,
+              "y": 188,
+              "text": "01",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "d934abbe-894c-5d37-bff8-69d01ed8592e",
+              "tag": "Text",
+              "x": 168,
+              "y": 187,
+              "text": "내부",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#315DC4"
+            },
+            {
+              "id": "f8e7a443-0f56-5ba9-826c-7697361ce443",
+              "tag": "Text",
+              "x": 116,
+              "y": 221,
               "text": "강점",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "64a8d0ca-a0ec-4664-bd39-6fd54368089d",
+              "id": "3b03ddf5-f704-5af0-b3d6-9558997578f9",
+              "tag": "Rect",
+              "x": 115,
+              "y": 267,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "61958ac2-1ae0-5480-87df-917281da6371",
               "tag": "Text",
-              "x": 120,
-              "y": 288,
+              "x": 128,
+              "y": 277,
               "text": "[수치 또는 사례]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "d2ee4bf1-7954-451e-90c7-1fc93bf088e4",
+              "id": "c76dde1b-1a95-5ffd-b6c2-fa1ef4fc8216",
+              "tag": "Rect",
+              "x": 115,
+              "y": 319,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "58d8e82c-cdc6-591c-8636-9dedd9c148d8",
               "tag": "Text",
-              "x": 120,
-              "y": 335,
+              "x": 128,
+              "y": 329,
               "text": "[유지할 점]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "494a1b5e-4d80-40eb-a852-f21a6aec1631",
+              "id": "dc761518-0fb4-5ff7-b3de-bd87a68c990a",
               "tag": "Rect",
-              "x": 561,
-              "y": 173,
-              "width": 447,
-              "height": 222,
-              "fill": "#FFF1D6",
+              "x": 558,
+              "y": 164,
+              "width": 448,
+              "height": 217,
+              "fill": "#F5E9FF",
               "cornerRadius": 15
             },
             {
-              "id": "9ced1c15-0fe1-460f-acc1-d1d26687fb8c",
-              "tag": "Text",
-              "x": 583,
-              "y": 193,
-              "text": "02   /   내부",
-              "fontSize": 16,
-              "fill": "#19334B"
+              "id": "281988e3-5e36-5f3f-b261-983b080a104c",
+              "tag": "Rect",
+              "x": 576,
+              "y": 184,
+              "width": 40,
+              "height": 26,
+              "fill": "#8649BD",
+              "cornerRadius": 6
             },
             {
-              "id": "87e65afe-65d9-413d-9948-63aa0e3dccb4",
+              "id": "f42b2132-4b03-5e6a-a19c-8c203d4e950d",
               "tag": "Text",
-              "x": 583,
-              "y": 227,
+              "x": 584,
+              "y": 188,
+              "text": "02",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "820f767b-810f-54e2-a5fb-ed1dead18233",
+              "tag": "Text",
+              "x": 630,
+              "y": 187,
+              "text": "내부",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#8649BD"
+            },
+            {
+              "id": "af3181c3-3d0c-5920-9e93-fae12c787dd4",
+              "tag": "Text",
+              "x": 578,
+              "y": 221,
               "text": "약점",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "39cbc427-f4e7-49f5-82a3-4e2610bded0a",
+              "id": "7f3b6b64-a361-5343-8756-42323b9a6b68",
+              "tag": "Rect",
+              "x": 577,
+              "y": 267,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "ef4976ce-6b68-5d77-a943-21ab1b2b58d1",
               "tag": "Text",
-              "x": 583,
-              "y": 288,
+              "x": 590,
+              "y": 277,
               "text": "[원인]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "0a401cbf-de3e-4381-ad10-4e3c15636cda",
+              "id": "c7e8fd63-5d96-5069-bfbc-1f0092d7f43b",
+              "tag": "Rect",
+              "x": 577,
+              "y": 319,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "00465e23-e4d8-5ae1-95ad-37c5a40598a9",
               "tag": "Text",
-              "x": 583,
-              "y": 335,
+              "x": 590,
+              "y": 329,
               "text": "[개선할 점]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "1169cc7c-ffaa-48eb-b6f2-46524e408b4e",
+              "id": "02be2de8-4bac-5106-81e9-b67c60bc8587",
               "tag": "Rect",
-              "x": 98,
-              "y": 411,
-              "width": 447,
-              "height": 222,
-              "fill": "#E4ECFF",
+              "x": 96,
+              "y": 395,
+              "width": 448,
+              "height": 217,
+              "fill": "#DFF4EA",
               "cornerRadius": 15
             },
             {
-              "id": "53f47ffb-f837-4a37-b87c-156c40a5e9b3",
-              "tag": "Text",
-              "x": 120,
-              "y": 431,
-              "text": "03   /   외부",
-              "fontSize": 16,
-              "fill": "#19334B"
+              "id": "f1b96bb5-3870-5311-8f42-43d45f729905",
+              "tag": "Rect",
+              "x": 114,
+              "y": 415,
+              "width": 40,
+              "height": 26,
+              "fill": "#0A725D",
+              "cornerRadius": 6
             },
             {
-              "id": "e31cf471-bf89-4779-b7b8-26066f5ae227",
+              "id": "c94e2150-3354-5bfd-9603-4d76e71648b0",
               "tag": "Text",
-              "x": 120,
-              "y": 465,
+              "x": 122,
+              "y": 419,
+              "text": "03",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "0b6aa5c4-fa12-57c2-8ce4-6b3f9aaa5caf",
+              "tag": "Text",
+              "x": 168,
+              "y": 418,
+              "text": "외부",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0A725D"
+            },
+            {
+              "id": "eb08955c-745e-5bb5-a579-10ab115a91a7",
+              "tag": "Text",
+              "x": 116,
+              "y": 452,
               "text": "기회",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "d0629e2b-16bd-4924-94ef-7c6d998cd8f2",
-              "tag": "Text",
-              "x": 120,
-              "y": 526,
-              "text": "[경고 신호]",
-              "fontSize": 20,
-              "fill": "#19334B"
-            },
-            {
-              "id": "36d90a23-e3ae-45da-924e-e94bd82910d2",
-              "tag": "Text",
-              "x": 120,
-              "y": 573,
-              "text": "[적용해 보기]",
-              "fontSize": 20,
-              "fill": "#19334B"
-            },
-            {
-              "id": "e7ec486d-f0f8-47a0-8d41-0e368063a6e6",
+              "id": "4dae5f47-6b94-5818-913e-691a013ba326",
               "tag": "Rect",
-              "x": 561,
-              "y": 411,
-              "width": 447,
-              "height": 222,
-              "fill": "#F9E6EA",
+              "x": 115,
+              "y": 498,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "bfe03190-55ab-5894-ab23-fb0594721ad9",
+              "tag": "Text",
+              "x": 128,
+              "y": 508,
+              "text": "[경고 신호]",
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
+            },
+            {
+              "id": "c83b181b-3ae9-563f-87ca-b0b1f22a2d01",
+              "tag": "Rect",
+              "x": 115,
+              "y": 550,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "d12cb733-6837-5921-9723-3712214a3f4c",
+              "tag": "Text",
+              "x": 128,
+              "y": 560,
+              "text": "[적용해 보기]",
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
+            },
+            {
+              "id": "93330771-5058-5d98-9a00-9939b7adfee7",
+              "tag": "Rect",
+              "x": 558,
+              "y": 395,
+              "width": 448,
+              "height": 217,
+              "fill": "#FFF0D9",
               "cornerRadius": 15
             },
             {
-              "id": "276b3bdb-d88f-46ce-b11a-b406b56b0a06",
+              "id": "6bb56cb9-7143-5ed8-9baf-2c1abc28a78f",
+              "tag": "Rect",
+              "x": 576,
+              "y": 415,
+              "width": 40,
+              "height": 26,
+              "fill": "#A95512",
+              "cornerRadius": 6
+            },
+            {
+              "id": "d0d4d75e-ac54-58b8-be38-c79fc2ad6140",
               "tag": "Text",
-              "x": 583,
-              "y": 431,
-              "text": "04   /   외부",
+              "x": 584,
+              "y": 419,
+              "text": "04",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "bddf2201-3346-527e-bd90-9dccf056343b",
+              "tag": "Text",
+              "x": 630,
+              "y": 418,
+              "text": "외부",
               "fontSize": 16,
-              "fill": "#19334B"
+              "fontWeight": 700,
+              "fill": "#A95512"
             },
             {
-              "id": "d1cba145-758f-45b5-a388-5d5bfa3a465c",
+              "id": "8d1909d8-76d3-507a-92e2-3827618bd316",
               "tag": "Text",
-              "x": 583,
-              "y": 465,
+              "x": 578,
+              "y": 452,
               "text": "위협",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "cc56169a-d97e-4730-a542-3db1a08e648e",
+              "id": "74ca4b5c-496b-571d-90d5-83540fd5e082",
+              "tag": "Rect",
+              "x": 577,
+              "y": 498,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "47b741c0-b3f1-5fce-80c7-73357a3fcf1f",
               "tag": "Text",
-              "x": 583,
-              "y": 526,
+              "x": 590,
+              "y": 508,
               "text": "[영향 범위]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "3b066798-0933-4033-b03d-57dd72bf72e3",
+              "id": "0bdb828b-e155-5c8d-bc8f-e3f4af8d1848",
+              "tag": "Rect",
+              "x": 577,
+              "y": 550,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "434a6ac3-4a7c-5a2f-93fd-f8bb614a2c80",
               "tag": "Text",
-              "x": 583,
-              "y": 573,
+              "x": 590,
+              "y": 560,
               "text": "[대안]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             }
           ]
         }

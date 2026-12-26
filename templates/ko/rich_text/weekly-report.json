@@ -3,113 +3,502 @@
   "templates": [
     {
       "id": "7448b20d-3c52-44ee-ab75-953c3b911210",
-      "edition": 1,
+      "edition": 2,
       "format": "rich_text",
       "title": "프로젝트 주간 보고서",
       "category": "프로젝트 관리",
       "summary": "진행 상황과 검토 결과, 위험 요소, 다음 주 계획을 공유합니다.",
       "content": [
         {
-          "id": "2ebc6fe1-afbe-479a-9087-d59a2d01f6c0",
           "type": "paragraph",
+          "id": "057cd062-8ca4-5e89-b69a-1e3810751bc9",
+          "children": [
+            {
+              "text": "  프로젝트 관리  ",
+              "color": "#265CDE",
+              "backgroundColor": "#DFEBFF",
+              "bold": true,
+              "fontSize": 13
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "485f1254-a1aa-5b04-b12a-2143484ff9f7",
           "children": [
             {
               "text": "프로젝트 주간 보고서",
+              "color": "#16345C",
               "bold": true
             }
-          ]
+          ],
+          "title": "h1"
         },
         {
-          "id": "2e9b56f6-c1b6-49ad-ad3c-da83f59f9ad1",
           "type": "paragraph",
+          "id": "02942c14-4363-572b-afa1-79432e654f0a",
           "children": [
             {
-              "text": "프로젝트 [이름]    보고 기간 [시작일~종료일]    담당자 [이름]"
+              "text": "프로젝트 [이름]    보고 기간 [시작일~종료일]    담당자 [이름]",
+              "color": "#265CDE",
+              "bold": true,
+              "fontSize": 14
             }
           ]
         },
         {
-          "id": "a41811fa-5b5a-4d7e-89a7-3de7a466dfb9",
           "type": "paragraph",
+          "id": "25956e8f-55d6-50ca-816e-757d13a067c5",
           "children": [
             {
-              "text": "이번 주 요약",
-              "bold": true
+              "text": "진행 상황과 검토 결과, 위험 요소, 다음 주 계획을 공유합니다.",
+              "italic": true,
+              "color": "#546481",
+              "fontSize": 15
+            }
+          ],
+          "quote": true
+        },
+        {
+          "type": "paragraph",
+          "id": "19a5eefc-ed32-5077-80c2-116d25d14258",
+          "children": [
+            {
+              "text": " 01 ",
+              "color": "#265CDE",
+              "backgroundColor": "#DFEBFF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  이번 주 요약",
+              "bold": true,
+              "color": "#16345C"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "7505b056-9948-553a-b917-382dfe55d69c",
+          "children": [
+            {
+              "text": " 80% ",
+              "bold": true,
+              "color": "#265CDE",
+              "backgroundColor": "#DFEBFF",
+              "fontSize": 18
+            },
+            {
+              "text": "  순조롭게 진행 중이며 10명 중 8명이 완료했습니다.",
+              "color": "#16345C"
             }
           ]
         },
         {
-          "id": "88abedf0-0145-4820-ac99-b43ed843c01b",
           "type": "paragraph",
+          "id": "8f195822-12d3-5c5e-a9e0-4a6246adddcb",
           "children": [
             {
-              "text": "일정대로 진행되고 있는지, 가장 주목할 변화는 무엇인지 한 문장으로 정리하세요."
+              "text": "일정대로 진행되고 있는지, 가장 주목할 변화는 무엇인지 한 문장으로 정리하세요.",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "11c5ef32-2d65-4dc9-a788-465fdd4408a4",
           "type": "paragraph",
+          "id": "4b74bde6-7a07-5bb0-8029-13be0958d23a",
           "children": [
             {
-              "text": "산출물과 근거",
-              "bold": true
+              "text": " 02 ",
+              "color": "#265CDE",
+              "backgroundColor": "#DFEBFF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  산출물과 근거",
+              "bold": true,
+              "color": "#16345C"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "table",
+          "id": "ce44de2c-0b24-5776-aa6a-719397e63ad9",
+          "children": [
+            {
+              "id": "9a970b9b-2548-5938-beb5-b3e87718ac2c",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "e3969cb4-0c59-5711-862b-fffacfc4021b",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "32582a8d-a4b6-53a8-99e2-06ad74f0caa0",
+                      "children": [
+                        {
+                          "text": "산출물",
+                          "color": "#16345C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "4426af8a-eee0-5242-8453-c45fefcfa9b8",
+                  "rowId": "9a970b9b-2548-5938-beb5-b3e87718ac2c",
+                  "backgroundColor": "#DFEBFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "b1313046-e526-5932-824b-2d3e04fd06be",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "126bb16c-3801-579b-8d46-8222370a41fa",
+                      "children": [
+                        {
+                          "text": "담당자",
+                          "color": "#16345C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "661995a1-6e87-5465-a161-93b6cf84cc62",
+                  "rowId": "9a970b9b-2548-5938-beb5-b3e87718ac2c",
+                  "backgroundColor": "#DFEBFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "54d27dae-b056-54d5-b307-5d9de4e9d7cf",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "7887a18e-8fc0-5865-9a4e-e097acca87a7",
+                      "children": [
+                        {
+                          "text": "목표값",
+                          "color": "#16345C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "3d62dd7b-3683-5a40-9cc1-91e659c5ecf6",
+                  "rowId": "9a970b9b-2548-5938-beb5-b3e87718ac2c",
+                  "backgroundColor": "#DFEBFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "214c224c-4508-5ef5-b411-e2dd2c75d10a",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "1b76e1a6-c3ad-5184-ab27-de5ea5245d90",
+                      "children": [
+                        {
+                          "text": "실제값",
+                          "color": "#16345C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "9dd799de-3757-524c-b4c3-b301257f76b4",
+                  "rowId": "9a970b9b-2548-5938-beb5-b3e87718ac2c",
+                  "backgroundColor": "#DFEBFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "0b30ce9e-9529-5fda-95b9-44fe5ae12553",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "97fc9120-a2c4-5042-90d4-bb81d5721105",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "4a467b8f-ec6c-50cb-946c-94fa67136bec",
+                      "children": [
+                        {
+                          "text": "신규 사용자 안내서",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "4426af8a-eee0-5242-8453-c45fefcfa9b8",
+                  "rowId": "0b30ce9e-9529-5fda-95b9-44fe5ae12553",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "53dc3c8d-015d-5c83-a537-14feb2c6f79b",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "290a36b9-72c8-5c62-91b5-4c2de36af93e",
+                      "children": [
+                        {
+                          "text": "[A]",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "661995a1-6e87-5465-a161-93b6cf84cc62",
+                  "rowId": "0b30ce9e-9529-5fda-95b9-44fe5ae12553",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "1ca52f06-cb50-5b30-bbd4-ccf784d1bc5b",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "4ce58774-15d2-5794-9b47-6162b4b77c9a",
+                      "children": [
+                        {
+                          "text": "10",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "3d62dd7b-3683-5a40-9cc1-91e659c5ecf6",
+                  "rowId": "0b30ce9e-9529-5fda-95b9-44fe5ae12553",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "adf956b2-f4ae-5be2-8414-8eb83657c14e",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "2c3dccf0-30a5-58a5-ac35-732a21e86d1c",
+                      "children": [
+                        {
+                          "text": "8",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "9dd799de-3757-524c-b4c3-b301257f76b4",
+                  "rowId": "0b30ce9e-9529-5fda-95b9-44fe5ae12553",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "9fb339dc-c37d-533f-a79c-fddd7719c9e2",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "cae6e012-a520-5ccb-af95-dd78d7b22c4e",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "eb5b408b-3ff6-5c25-909a-ce4abdfeea09",
+                      "children": [
+                        {
+                          "text": "시연",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "4426af8a-eee0-5242-8453-c45fefcfa9b8",
+                  "rowId": "9fb339dc-c37d-533f-a79c-fddd7719c9e2",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "cfb173f8-0823-53f8-8d7b-980aca09961b",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "e5a0adf9-34b5-5904-8160-ef44863736f3",
+                      "children": [
+                        {
+                          "text": "[B]",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "661995a1-6e87-5465-a161-93b6cf84cc62",
+                  "rowId": "9fb339dc-c37d-533f-a79c-fddd7719c9e2",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "edbf8141-f8be-56d2-9f7f-4d7195c46280",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "855e484c-ff1a-5d6d-a0c7-c8d839189201",
+                      "children": [
+                        {
+                          "text": "2",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "3d62dd7b-3683-5a40-9cc1-91e659c5ecf6",
+                  "rowId": "9fb339dc-c37d-533f-a79c-fddd7719c9e2",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "d6ec01af-e000-5f9f-895d-27a3680cf391",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "68cf3aed-956c-5d72-8bf7-8643f116a6b7",
+                      "children": [
+                        {
+                          "text": "2",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "9dd799de-3757-524c-b4c3-b301257f76b4",
+                  "rowId": "9fb339dc-c37d-533f-a79c-fddd7719c9e2",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "4426af8a-eee0-5242-8453-c45fefcfa9b8",
+              "width": 240
+            },
+            {
+              "id": "661995a1-6e87-5465-a161-93b6cf84cc62",
+              "width": 120
+            },
+            {
+              "id": "3d62dd7b-3683-5a40-9cc1-91e659c5ecf6",
+              "width": 120
+            },
+            {
+              "id": "9dd799de-3757-524c-b4c3-b301257f76b4",
+              "width": 120
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "06f8a9eb-fc9a-5197-90fe-5937689f43e5",
+          "children": [
+            {
+              "text": "검토자 [이름]    의견 및 개선 사항 [기록]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "4e41501d-0f43-48fd-85a6-9fc0d3c5b5b0",
           "type": "paragraph",
+          "id": "13b975e7-de71-5bed-a923-3b9d3a6c043f",
           "children": [
             {
-              "text": "산출물 [결과]    목표 [수치]    실적 [수치]"
+              "text": " 03 ",
+              "color": "#265CDE",
+              "backgroundColor": "#DFEBFF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  위험 요소와 지원 요청",
+              "bold": true,
+              "color": "#16345C"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "625e7d82-00e4-5d07-b00e-af9d532a4ff3",
+          "children": [
+            {
+              "text": "[위험 요소]가 [주요 일정]에 영향을 줄 수 있습니다. [결정권자]님은 [날짜]까지 [대안]을 검토해 주세요.",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "f696c874-9029-4e9e-a538-562916800dae",
           "type": "paragraph",
+          "id": "cd81a8c2-8df9-55ff-91a5-ebd3fc4d2a96",
           "children": [
             {
-              "text": "검토자 [이름]    의견 및 개선 사항 [기록]"
+              "text": " 04 ",
+              "color": "#265CDE",
+              "backgroundColor": "#DFEBFF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  다음 주 계획",
+              "bold": true,
+              "color": "#16345C"
             }
-          ]
+          ],
+          "title": "h2"
         },
         {
-          "id": "78d1d8b0-2839-43f6-9713-613b889e4a55",
           "type": "paragraph",
+          "id": "3888c310-eaef-538f-9c28-21b910e1a507",
           "children": [
             {
-              "text": "위험 요소와 지원 요청",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "bd7b645f-dad7-4799-a594-7235fd0dae7c",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "[위험 요소]가 [주요 일정]에 영향을 줄 수 있습니다. [결정권자]님은 [날짜]까지 [대안]을 검토해 주세요."
-            }
-          ]
-        },
-        {
-          "id": "3f55141f-1174-4e72-836c-0e4b33402657",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "다음 주 계획",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "09c75eb2-6f9b-4801-8af7-180e0979a0b0",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "[담당자]가 [날짜]까지 [산출물]을 제출하고 [검토자]가 [기준]에 따라 확인합니다."
+              "text": "[담당자]가 [날짜]까지 [산출물]을 제출하고 [검토자]가 [기준]에 따라 확인합니다.",
+              "color": "#354661"
             }
           ]
         }

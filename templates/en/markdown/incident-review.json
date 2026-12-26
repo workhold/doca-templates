@@ -3,12 +3,12 @@
   "templates": [
     {
       "id": "d7365106-ae8f-46d9-bbfb-d9f103ef184b",
-      "edition": 1,
+      "edition": 2,
       "format": "markdown",
       "title": "Incident review",
       "category": "Product & engineering",
       "summary": "Trace the first alert through recovery and assign preventive actions.",
-      "content": "# Incident review\n\n[Title]  ·  [Date]  ·  [Owner]\n\n## Impact\n\n- [Target users]\n- [Duration]\n- [Data or example]\n\n## Timeline\n\n| Time | Event | Action | Outcome |\n| --- | --- | --- | --- |\n|   |   |   |   |\n|   |   |   |   |\n|   |   |   |   |\n\n## Cause\n\n> Example  ·  The import queue grew while alerts covered only failures.\n\n- [Trigger]\n- [Cause]\n- [Data or example]\n\n## Recovery\n\n- [Steps]\n- [Verification method]\n\n## Prevention\n\n| Action | Owner | Due date | Pass criteria |\n| --- | --- | --- | --- |\n|   |   |   |   |\n|   |   |   |   |\n|   |   |   |   |\n"
+      "content": "# Incident review\n\n> **Product & engineering**  ·  Trace the first alert through recovery and assign preventive actions.\n\n[Title]  ·  [Date]  ·  [Owner]\n\n## 01　Impact\n\n- **Target users**　…\n- **Duration**　…\n- **Data or example**　…\n\n## 02　Timeline\n\n| Time | Event | Action | Outcome |\n| --- | --- | --- | --- |\n| 09:12 | Warning sign | Recovery | In progress |\n|   |   |   |   |\n|   |   |   |   |\n\n## 03　Cause\n\n> **Example**　The import queue grew while alerts covered only failures.\n\n- **Trigger**　…\n- **Cause**　…\n- **Data or example**　…\n\n## 04　Recovery\n\n- **Steps**　…\n- **Verification method**　…\n\n## 05　Prevention\n\n| Action | Owner | Due date | Pass criteria |\n| --- | --- | --- | --- |\n| Error rate and latency checked | A | 04/16 | Pass criteria |\n|   |   |   |   |\n|   |   |   |   |\n"
     }
   ]
 }

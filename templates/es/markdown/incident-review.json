@@ -3,12 +3,12 @@
   "templates": [
     {
       "id": "21f51863-420e-4755-bd93-02b401d58cf7",
-      "edition": 1,
+      "edition": 2,
       "format": "markdown",
       "title": "Análisis de incidente",
       "category": "Producto y desarrollo",
       "summary": "Reconstruye el incidente y asigna medidas preventivas.",
-      "content": "# Análisis de incidente\n\n[Título]  ·  [Fecha]  ·  [Responsable]\n\n## Impacto\n\n- [Usuarios objetivo]\n- [Duración]\n- [Datos o ejemplo]\n\n## Cronología\n\n| Hora | Evento | Acción | Resultado |\n| --- | --- | --- | --- |\n|   |   |   |   |\n|   |   |   |   |\n|   |   |   |   |\n\n## Causa\n\n> Ejemplo  ·  La cola creció, pero solo se vigilaban los fallos.\n\n- [Desencadenante]\n- [Causa]\n- [Datos o ejemplo]\n\n## Recuperación\n\n- [Pasos]\n- [Método de verificación]\n\n## Prevención\n\n| Acción | Responsable | Fecha límite | Criterios de éxito |\n| --- | --- | --- | --- |\n|   |   |   |   |\n|   |   |   |   |\n|   |   |   |   |\n"
+      "content": "# Análisis de incidente\n\n> **Producto y desarrollo**  ·  Reconstruye el incidente y asigna medidas preventivas.\n\n[Título]  ·  [Fecha]  ·  [Responsable]\n\n## 01　Impacto\n\n- **Usuarios objetivo**　…\n- **Duración**　…\n- **Datos o ejemplo**　…\n\n## 02　Cronología\n\n| Hora | Evento | Acción | Resultado |\n| --- | --- | --- | --- |\n| 09:12 | Señal de alerta | Recuperación | En curso |\n|   |   |   |   |\n|   |   |   |   |\n\n## 03　Causa\n\n> **Ejemplo**　La cola creció, pero solo se vigilaban los fallos.\n\n- **Desencadenante**　…\n- **Causa**　…\n- **Datos o ejemplo**　…\n\n## 04　Recuperación\n\n- **Pasos**　…\n- **Método de verificación**　…\n\n## 05　Prevención\n\n| Acción | Responsable | Fecha límite | Criterios de éxito |\n| --- | --- | --- | --- |\n| Errores y latencia revisados | A | 04/16 | Criterios de éxito |\n|   |   |   |   |\n|   |   |   |   |\n"
     }
   ]
 }

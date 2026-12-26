@@ -3,7 +3,7 @@
   "templates": [
     {
       "id": "4a256677-39e4-45d9-abf6-a740a4426908",
-      "edition": 1,
+      "edition": 2,
       "format": "canvas",
       "title": "Parcours client",
       "category": "Produit et développement",
@@ -14,438 +14,834 @@
         "scene": {
           "children": [
             {
-              "id": "b42d4c7e-b793-4460-8563-07576661261b",
+              "id": "b80f9faa-7531-5df8-9422-914eae786da8",
+              "tag": "Rect",
+              "x": 96,
+              "y": 79,
+              "width": 7,
+              "height": 58,
+              "fill": "#0D393C",
+              "cornerRadius": 3
+            },
+            {
+              "id": "a50db3e0-8c60-5978-a734-942d4342a3c8",
               "tag": "Text",
-              "x": 98,
-              "y": 73,
+              "x": 120,
+              "y": 72,
               "text": "Parcours client",
-              "fontSize": 32,
-              "fill": "#19334B"
+              "fontSize": 30,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "99fba148-a447-4959-b757-9faa760cb7cf",
+              "id": "c57dcadd-275b-5ec6-9155-53ed36e7f739",
               "tag": "Text",
-              "x": 98,
-              "y": 117,
+              "x": 120,
+              "y": 114,
               "text": "Repérez les émotions et difficultés à chaque étape.",
-              "fontSize": 17,
-              "fill": "#42566A"
+              "fontSize": 16,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "fddd0b7b-defc-4a17-96d4-57ad817ed29b",
+              "id": "e7be1a9b-41b8-507a-bc90-731fe24f2150",
               "tag": "Rect",
-              "x": 98,
-              "y": 173,
-              "width": 215,
-              "height": 453,
-              "fill": "#E3F3ED",
-              "cornerRadius": 15
+              "x": 96,
+              "y": 164,
+              "width": 217,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
             },
             {
-              "id": "d55a8d70-db55-4dfe-9867-9ed2192223e8",
+              "id": "dba1192c-3ac8-5a73-a25b-8a2682f31813",
+              "tag": "Rect",
+              "x": 96,
+              "y": 164,
+              "width": 217,
+              "height": 67,
+              "fill": "#E5EDFE",
+              "cornerRadius": 12
+            },
+            {
+              "id": "c34c2d25-6907-5290-a3f9-1303e09d7789",
+              "tag": "Rect",
+              "x": 111,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "7e7bd73c-c4b9-5605-a732-b8ce8f909a32",
               "tag": "Text",
-              "x": 117,
+              "x": 110,
               "y": 192,
-              "text": "01   /   04",
-              "fontSize": 15,
-              "fill": "#19334B"
-            },
-            {
-              "id": "c57e2277-e219-4304-9b2c-21887ae5c507",
-              "tag": "Text",
-              "x": 117,
-              "y": 227,
               "text": "Découverte",
-              "fontSize": 24,
-              "fill": "#19334B"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#315DC4"
             },
             {
-              "id": "40c76299-4739-41e1-9a3f-7d8ff140b61d",
+              "id": "7dc688eb-abf5-52fb-a993-5d2ed361bd9a",
               "tag": "Rect",
-              "x": 110,
-              "y": 281,
-              "width": 191,
-              "height": 69,
+              "x": 107,
+              "y": 244,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "ab4c14af-9534-4d34-bf87-cad09c16fc58",
+              "id": "ce30501b-9bc0-5c4b-9d35-50c2ab4b9f9d",
+              "tag": "Rect",
+              "x": 118,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "14aa2db7-59ce-5d46-8671-f5a0dc81b428",
               "tag": "Text",
-              "x": 122,
+              "x": 132,
+              "y": 253,
+              "text": "Point de contact",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "4e85c3e2-323c-5cc2-8963-cd433fb5c5f4",
+              "tag": "Rect",
+              "x": 120,
               "y": 299,
-              "text": "[Point de contact]",
-              "fontSize": 15,
-              "fill": "#19334B"
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             },
             {
-              "id": "13c0e6f4-e92d-4eeb-ba26-f17de9daf7e7",
+              "id": "9b540bdd-86c1-5fe6-99a9-d149c0915076",
               "tag": "Rect",
-              "x": 110,
-              "y": 361,
-              "width": 191,
-              "height": 69,
+              "x": 107,
+              "y": 330,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "db36616b-791e-4249-b036-4bf113177dfa",
-              "tag": "Text",
-              "x": 122,
-              "y": 379,
-              "text": "[Ressenti]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "dfbdff0a-1445-4298-b759-7221d79cb396",
+              "id": "497d01c8-1e01-5404-9f46-7f226097c7fa",
               "tag": "Rect",
-              "x": 110,
-              "y": 441,
-              "width": 191,
-              "height": 69,
+              "x": 118,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "109bb45f-e41b-596f-97b0-f450e6356d57",
+              "tag": "Text",
+              "x": 132,
+              "y": 339,
+              "text": "Ressenti",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "2fabc075-fe50-5917-b81c-58b7729f7ddb",
+              "tag": "Rect",
+              "x": 120,
+              "y": 385,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "6c82efc1-d3d4-583a-81df-3508c87f390e",
+              "tag": "Rect",
+              "x": 107,
+              "y": 416,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "2e082c0d-da0c-4fb9-bdbc-f378d6cac804",
-              "tag": "Text",
-              "x": 122,
-              "y": 459,
-              "text": "[Difficulté]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "107d91e0-9591-46c9-ad13-d47041fd4086",
+              "id": "79ec959e-c06d-5d79-a606-9626b35d6fb4",
               "tag": "Rect",
-              "x": 110,
-              "y": 521,
-              "width": 191,
-              "height": 69,
+              "x": 118,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "476e43f4-6d10-589a-8226-acffcd3c4f3a",
+              "tag": "Text",
+              "x": 132,
+              "y": 425,
+              "text": "Difficulté",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "cc03e221-1b93-5bc0-86c5-ad5ba91114b5",
+              "tag": "Rect",
+              "x": 120,
+              "y": 471,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "18ac68b6-783d-5f00-8773-96c79addd272",
+              "tag": "Rect",
+              "x": 107,
+              "y": 502,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "6ab82507-a879-4c85-938e-19161ff5ba77",
-              "tag": "Text",
-              "x": 122,
-              "y": 539,
-              "text": "[À améliorer]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "4af29cb6-edca-423e-8faf-bec8dabbcc1e",
+              "id": "be1c365a-1e12-5717-9364-919f2b33e255",
               "tag": "Rect",
-              "x": 329,
-              "y": 173,
-              "width": 215,
-              "height": 453,
-              "fill": "#FFF1D6",
-              "cornerRadius": 15
+              "x": 118,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
             },
             {
-              "id": "80608ba3-bbe7-4266-ac19-fa70fcc98295",
+              "id": "62f6b43f-1ecc-5ae2-a0c6-7fb10f53e87b",
               "tag": "Text",
-              "x": 348,
+              "x": 132,
+              "y": 511,
+              "text": "À améliorer",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "c9f2b1a7-6d89-5ec8-9a8e-02db98289e73",
+              "tag": "Rect",
+              "x": 120,
+              "y": 557,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "1025f2ac-4b24-5b2b-93e4-9682108a9b3e",
+              "tag": "Rect",
+              "x": 327,
+              "y": 164,
+              "width": 217,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "68e51fe7-e4e1-5255-b6a9-751c42dd16d5",
+              "tag": "Rect",
+              "x": 327,
+              "y": 164,
+              "width": 217,
+              "height": 67,
+              "fill": "#F5E9FF",
+              "cornerRadius": 12
+            },
+            {
+              "id": "f68bebcb-04a8-5999-8c78-8e53557c3742",
+              "tag": "Rect",
+              "x": 342,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "5f689216-4286-5ed1-a900-9d426c9029aa",
+              "tag": "Text",
+              "x": 341,
               "y": 192,
-              "text": "02   /   04",
-              "fontSize": 15,
-              "fill": "#19334B"
-            },
-            {
-              "id": "60e216d1-4ffb-4650-9079-e5394531150c",
-              "tag": "Text",
-              "x": 348,
-              "y": 227,
               "text": "Évaluation",
-              "fontSize": 24,
-              "fill": "#19334B"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#8649BD"
             },
             {
-              "id": "5512759b-1680-4868-a9ec-b3103522bac4",
+              "id": "e6427f83-4bd9-566c-a1e3-7fdf2653955c",
               "tag": "Rect",
-              "x": 341,
-              "y": 281,
-              "width": 191,
-              "height": 69,
+              "x": 338,
+              "y": 244,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "336dfd57-06f1-48c2-b4a0-874b55f8787f",
+              "id": "59e9a574-b487-5a90-aa18-37f0b367b98c",
+              "tag": "Rect",
+              "x": 349,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "e4a7266b-6f2a-5d82-acc0-caeff63f507d",
               "tag": "Text",
-              "x": 353,
+              "x": 363,
+              "y": 253,
+              "text": "Point de contact",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "072c0d41-3087-5e61-b99f-8834bd31e3a4",
+              "tag": "Rect",
+              "x": 351,
               "y": 299,
-              "text": "[Point de contact]",
-              "fontSize": 15,
-              "fill": "#19334B"
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             },
             {
-              "id": "0e8cfe8e-421a-4c84-bf37-c9fb5bd70fef",
+              "id": "88df94ee-1b61-58ef-8aac-f37d29e54ab4",
               "tag": "Rect",
-              "x": 341,
-              "y": 361,
-              "width": 191,
-              "height": 69,
+              "x": 338,
+              "y": 330,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "b179913a-5a31-476f-abf5-e36457d4cc7c",
-              "tag": "Text",
-              "x": 353,
-              "y": 379,
-              "text": "[Ressenti]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "4543abff-c616-409b-b54c-5d950780ffb3",
+              "id": "f48d24f2-67f7-5325-babf-c4ef38f8c87b",
               "tag": "Rect",
-              "x": 341,
-              "y": 441,
-              "width": 191,
-              "height": 69,
+              "x": 349,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "e531b150-0162-526a-8d1e-86f7fc81ba90",
+              "tag": "Text",
+              "x": 363,
+              "y": 339,
+              "text": "Ressenti",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "53c5049c-7bd2-5221-baf9-d0e16708c1d9",
+              "tag": "Rect",
+              "x": 351,
+              "y": 385,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "91f9f05e-352a-529a-8c92-a71de922521c",
+              "tag": "Rect",
+              "x": 338,
+              "y": 416,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "8456b493-7045-4fda-b1df-edf2c6884d50",
-              "tag": "Text",
-              "x": 353,
-              "y": 459,
-              "text": "[Difficulté]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "16e964d9-f266-40a0-8fc5-b2e8989f932b",
+              "id": "a2dbde21-10ce-5010-9a66-09c3b6f902e5",
               "tag": "Rect",
-              "x": 341,
-              "y": 521,
-              "width": 191,
-              "height": 69,
+              "x": 349,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "200c6732-12c3-593c-9ac2-c4c17b464b7c",
+              "tag": "Text",
+              "x": 363,
+              "y": 425,
+              "text": "Difficulté",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "9a9976bc-19f3-5b01-887d-6137d223e2fa",
+              "tag": "Rect",
+              "x": 351,
+              "y": 471,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "1db3f44d-6756-5571-8d02-6a912c8f1e13",
+              "tag": "Rect",
+              "x": 338,
+              "y": 502,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "8919efa7-cd96-475b-998e-483087d6cda8",
-              "tag": "Text",
-              "x": 353,
-              "y": 539,
-              "text": "[À améliorer]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "9d9da4f8-e1c5-4aaa-8bb8-cd8ec54542b5",
+              "id": "5f8fc031-1ee4-5c0a-825a-ded3db3a12c7",
               "tag": "Rect",
-              "x": 560,
-              "y": 173,
-              "width": 215,
-              "height": 453,
-              "fill": "#E4ECFF",
-              "cornerRadius": 15
+              "x": 349,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
             },
             {
-              "id": "36f72442-d95b-4854-b00b-88c4f0b08a2a",
+              "id": "13d43915-5834-52dc-b6a2-4330c6f09b70",
               "tag": "Text",
-              "x": 579,
+              "x": 363,
+              "y": 511,
+              "text": "À améliorer",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "0fc9721d-485b-51e3-ac10-2eb090f4d42c",
+              "tag": "Rect",
+              "x": 351,
+              "y": 557,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "49626dc4-af19-59af-b763-7ba5b6fc515e",
+              "tag": "Rect",
+              "x": 558,
+              "y": 164,
+              "width": 217,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "08637b04-71f2-5200-953c-55a92acc64ba",
+              "tag": "Rect",
+              "x": 558,
+              "y": 164,
+              "width": 217,
+              "height": 67,
+              "fill": "#DFF4EA",
+              "cornerRadius": 12
+            },
+            {
+              "id": "a26a1aeb-8379-5f02-b1c5-4c2aef7b95a4",
+              "tag": "Rect",
+              "x": 573,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "329e1cf4-96b4-5a82-98bd-88db5f36cb6e",
+              "tag": "Text",
+              "x": 572,
               "y": 192,
-              "text": "03   /   04",
-              "fontSize": 15,
-              "fill": "#19334B"
-            },
-            {
-              "id": "926107e9-ba6a-4576-8e2a-0ed78cdbf823",
-              "tag": "Text",
-              "x": 579,
-              "y": 227,
               "text": "Première utilisation",
-              "fontSize": 14,
-              "fill": "#19334B"
-            },
-            {
-              "id": "80835205-bec2-4a8a-ab8c-3c65d6aed865",
-              "tag": "Rect",
-              "x": 572,
-              "y": 281,
-              "width": 191,
-              "height": 69,
-              "fill": "#FFFFFF",
-              "cornerRadius": 15
-            },
-            {
-              "id": "2a549b16-6531-41b6-b901-83800574e388",
-              "tag": "Text",
-              "x": 584,
-              "y": 299,
-              "text": "[Point de contact]",
               "fontSize": 15,
-              "fill": "#19334B"
+              "fontWeight": 700,
+              "fill": "#0A725D"
             },
             {
-              "id": "7f29f516-252a-4a15-a8f8-ad6ea95804f1",
+              "id": "af8e26cb-c68c-558e-a1ab-b563973795d4",
               "tag": "Rect",
-              "x": 572,
-              "y": 361,
-              "width": 191,
-              "height": 69,
+              "x": 569,
+              "y": 244,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "0ba00b63-72d9-46d5-86ee-366f821f8a2e",
-              "tag": "Text",
-              "x": 584,
-              "y": 379,
-              "text": "[Ressenti]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "afcb15e1-6d6c-40ee-9d93-9a825c718e2f",
+              "id": "18598a48-564b-5862-af11-eb765baa9d65",
               "tag": "Rect",
-              "x": 572,
-              "y": 441,
-              "width": 191,
-              "height": 69,
+              "x": 580,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "88284dee-2a7c-582e-8b34-f59593484b63",
+              "tag": "Text",
+              "x": 594,
+              "y": 253,
+              "text": "Point de contact",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "20a45951-20fa-5172-904c-091f34177cdb",
+              "tag": "Rect",
+              "x": 582,
+              "y": 299,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "e66bb4c5-c232-5b7a-b148-dfb58515e297",
+              "tag": "Rect",
+              "x": 569,
+              "y": 330,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "c62c3fa9-dd69-467e-a923-df7558778e77",
-              "tag": "Text",
-              "x": 584,
-              "y": 459,
-              "text": "[Difficulté]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "b339fdaa-101a-45f0-b619-769ba4a3a380",
+              "id": "d7f0f45f-dc9b-50e4-be2d-49de049c76ef",
               "tag": "Rect",
-              "x": 572,
-              "y": 521,
-              "width": 191,
-              "height": 69,
+              "x": 580,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "6d866387-3241-54fa-9e35-78951ff07738",
+              "tag": "Text",
+              "x": 594,
+              "y": 339,
+              "text": "Ressenti",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "8c41a49b-a992-50d0-b713-233702642e95",
+              "tag": "Rect",
+              "x": 582,
+              "y": 385,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "2c2e2920-5c74-514a-85b2-3c00137263eb",
+              "tag": "Rect",
+              "x": 569,
+              "y": 416,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "7ca4cf8c-5819-4163-bd16-d39f72a8d09f",
-              "tag": "Text",
-              "x": 584,
-              "y": 539,
-              "text": "[À améliorer]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "f516f6ad-d8a9-48af-aa84-67d49d8f6dc9",
+              "id": "305bb9a7-36ec-5281-9b6b-e2897615214c",
               "tag": "Rect",
-              "x": 791,
-              "y": 173,
-              "width": 215,
-              "height": 453,
-              "fill": "#F9E6EA",
-              "cornerRadius": 15
+              "x": 580,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
             },
             {
-              "id": "02c467f9-2a18-4055-b912-1daae72f8cec",
+              "id": "489910a5-0826-5f90-b8db-3b91cec2f11d",
               "tag": "Text",
-              "x": 810,
+              "x": 594,
+              "y": 425,
+              "text": "Difficulté",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "0cc4f28d-cd57-59e1-bf2a-eb5d0d7ae3d0",
+              "tag": "Rect",
+              "x": 582,
+              "y": 471,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "a0a5dc40-6392-57ac-bf6e-b884cbd28f23",
+              "tag": "Rect",
+              "x": 569,
+              "y": 502,
+              "width": 195,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "d99b5bc3-734d-55a2-a25a-913f8bb30560",
+              "tag": "Rect",
+              "x": 580,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "3c8f494d-18b6-5db0-a30a-fe83d68201a8",
+              "tag": "Text",
+              "x": 594,
+              "y": 511,
+              "text": "À améliorer",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "0adb7538-c23f-5f1e-a852-ecc5dc4bdf03",
+              "tag": "Rect",
+              "x": 582,
+              "y": 557,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "e0d9870d-dcaa-5d22-832a-391b11da75d6",
+              "tag": "Rect",
+              "x": 789,
+              "y": 164,
+              "width": 217,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "aec6876a-a98e-5a12-b27f-55f83de21647",
+              "tag": "Rect",
+              "x": 789,
+              "y": 164,
+              "width": 217,
+              "height": 67,
+              "fill": "#FFF0D9",
+              "cornerRadius": 12
+            },
+            {
+              "id": "b6c95b3a-84f8-5210-9416-573342da87c0",
+              "tag": "Rect",
+              "x": 804,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#A95512",
+              "cornerRadius": 3
+            },
+            {
+              "id": "525587e7-aae0-564e-9a14-ad7df8f08280",
+              "tag": "Text",
+              "x": 803,
               "y": 192,
-              "text": "04   /   04",
-              "fontSize": 15,
-              "fill": "#19334B"
-            },
-            {
-              "id": "b8c060b9-6fb1-4087-ad33-2745601904ba",
-              "tag": "Text",
-              "x": 810,
-              "y": 227,
               "text": "Retour",
-              "fontSize": 24,
-              "fill": "#19334B"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#A95512"
             },
             {
-              "id": "d24d2ffa-a383-44ce-8c8b-839f0a370dd2",
+              "id": "e74b9a98-6b99-5c1f-a55a-62829cfe063f",
               "tag": "Rect",
-              "x": 803,
-              "y": 281,
-              "width": 191,
-              "height": 69,
+              "x": 800,
+              "y": 244,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "38a11b73-80c8-4c70-bcf9-fb26f42fe22f",
+              "id": "694fbd1b-bdbb-5681-867a-66c6fe59c8a4",
+              "tag": "Rect",
+              "x": 811,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#A95512",
+              "cornerRadius": 3
+            },
+            {
+              "id": "2e803f64-0c28-569c-895a-67553c6f9cc1",
               "tag": "Text",
-              "x": 815,
+              "x": 825,
+              "y": 253,
+              "text": "Point de contact",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "e41b9dfc-dde6-5834-bacf-d93bf11feb4e",
+              "tag": "Rect",
+              "x": 813,
               "y": 299,
-              "text": "[Point de contact]",
-              "fontSize": 15,
-              "fill": "#19334B"
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             },
             {
-              "id": "f04f6630-0f67-402e-9a23-78632d84ad79",
+              "id": "2b3a6922-f0c2-58e1-98f7-eb0ec2680d81",
               "tag": "Rect",
-              "x": 803,
-              "y": 361,
-              "width": 191,
-              "height": 69,
+              "x": 800,
+              "y": 330,
+              "width": 195,
+              "height": 77,
               "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "cornerRadius": 8
             },
             {
-              "id": "04ecd3e9-8bcb-4a0c-9b5a-41ceea98873d",
-              "tag": "Text",
-              "x": 815,
-              "y": 379,
-              "text": "[Ressenti]",
-              "fontSize": 18,
-              "fill": "#19334B"
-            },
-            {
-              "id": "68c67f25-bc47-4e1b-a9fa-992b5c7b22a6",
+              "id": "a6ac1db5-f6ea-5ce6-af1a-71e5a665a558",
               "tag": "Rect",
-              "x": 803,
-              "y": 441,
-              "width": 191,
-              "height": 69,
-              "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "x": 811,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#A95512",
+              "cornerRadius": 3
             },
             {
-              "id": "0de88a05-6d34-4829-b520-4828e4f63f76",
+              "id": "04e5921e-f366-5ce8-8f4b-5e2f2d32c74c",
               "tag": "Text",
-              "x": 815,
-              "y": 459,
-              "text": "[Difficulté]",
-              "fontSize": 18,
-              "fill": "#19334B"
+              "x": 825,
+              "y": 339,
+              "text": "Ressenti",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "5dd33ab7-1d67-4921-9537-ba6536d5879f",
+              "id": "cb67069b-fd42-52cd-93dd-582ac22ba340",
               "tag": "Rect",
-              "x": 803,
-              "y": 521,
-              "width": 191,
-              "height": 69,
-              "fill": "#FFFFFF",
-              "cornerRadius": 15
+              "x": 813,
+              "y": 385,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             },
             {
-              "id": "853c7012-2fc9-48dc-87dd-43e48017d3cb",
+              "id": "c96a6175-3e75-578c-8153-b08ba33e425f",
+              "tag": "Rect",
+              "x": 800,
+              "y": 416,
+              "width": 195,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "bd49b79c-ee15-5bac-a360-72eedeeea0da",
+              "tag": "Rect",
+              "x": 811,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#A95512",
+              "cornerRadius": 3
+            },
+            {
+              "id": "2af4e265-f887-50eb-9e32-e912fdd63ee2",
               "tag": "Text",
-              "x": 815,
-              "y": 539,
-              "text": "[À améliorer]",
-              "fontSize": 18,
-              "fill": "#19334B"
+              "x": 825,
+              "y": 425,
+              "text": "Difficulté",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "bda2fdc9-a83f-5f49-b95c-0393e024292d",
+              "tag": "Rect",
+              "x": 813,
+              "y": 471,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "eb8f25a9-691e-5fde-baf0-88d56bdce7f9",
+              "tag": "Rect",
+              "x": 800,
+              "y": 502,
+              "width": 195,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "29e45d00-c4ee-57f3-9ad0-4ee123df0ea9",
+              "tag": "Rect",
+              "x": 811,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#A95512",
+              "cornerRadius": 3
+            },
+            {
+              "id": "4848913c-b29f-5a2f-aefb-e328cf1c5a3a",
+              "tag": "Text",
+              "x": 825,
+              "y": 511,
+              "text": "À améliorer",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "e223aca1-b605-5a9f-b6d5-61484dedfda2",
+              "tag": "Rect",
+              "x": 813,
+              "y": 557,
+              "width": 167,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             }
           ]
         }

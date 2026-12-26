@@ -3,205 +3,300 @@
   "templates": [
     {
       "id": "4c968f11-914f-47cc-9846-e78ad81edef1",
-      "edition": 1,
+      "edition": 2,
       "format": "rich_text",
       "title": "Curriculum vitæ",
       "category": "Ressources humaines",
       "summary": "Reliez vos réalisations chiffrées au poste visé.",
       "content": [
         {
-          "id": "755cf8d6-0353-4bd5-8cd8-69bb1d454da5",
           "type": "paragraph",
-          "children": [
-            {
-              "text": "Curriculum vitæ",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "979bd2b5-6013-4ac2-b696-a034082e5989",
-          "type": "paragraph",
+          "id": "b486f07b-ac67-5143-a376-aa26798aac32",
           "children": [
             {
               "text": "[Nom]   /   [Poste]",
+              "color": "#362355",
               "bold": true
             }
-          ]
+          ],
+          "title": "h1"
         },
         {
-          "id": "8758b933-ebb8-4fb0-a4d9-43f9c6ee6eab",
           "type": "paragraph",
+          "id": "9ba3c4d7-bafe-51a1-8ae2-b33d69296862",
           "children": [
             {
-              "text": "[Courriel]    ·    [Téléphone]"
+              "text": "[Courriel]    ·    [Téléphone]",
+              "color": "#6944C2",
+              "fontSize": 15
             }
           ]
         },
         {
-          "id": "e8da10a2-82c8-4031-906b-8a2ea1577453",
           "type": "paragraph",
+          "id": "a8be5273-e276-50d9-98e0-30a5538f6582",
           "children": [
             {
-              "text": "01   Profil",
-              "bold": true
+              "text": " 01 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  Profil",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "340dfbc7-18d5-56bd-8435-a3fe2229afd6",
+          "children": [
+            {
+              "text": "Forces   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "34408468-a137-4952-ac2d-093fe36cb1f3",
           "type": "paragraph",
+          "id": "b9ac70a7-3e9a-515c-be33-b1c356ed87a7",
           "children": [
             {
-              "text": "•  [Forces]"
+              "text": "Expérience   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "43fa3ff8-8799-4279-b83d-214caf8c8e3d",
           "type": "paragraph",
+          "id": "bcff0a86-97e8-52c7-b4ff-3423044c0ee8",
           "children": [
             {
-              "text": "•  [Expérience]"
+              "text": " 02 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  Expérience",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "82c8de5f-859f-5179-a7e4-7eff2dcaaff8",
+          "children": [
+            {
+              "text": " Exemple ",
+              "bold": true,
+              "backgroundColor": "#EEE8FF",
+              "color": "#6944C2",
+              "fontSize": 14
+            },
+            {
+              "text": "   Temps de rapprochement hebdomadaire réduit de 3 h à 40 min.",
+              "color": "#40526D",
+              "fontSize": 15
             }
           ]
         },
         {
-          "id": "44b6afde-1b6a-4309-92ba-74bf45b4de1a",
           "type": "paragraph",
+          "id": "7a0ca77a-4a3f-5936-a6c8-6557766cb994",
           "children": [
             {
-              "text": "02   Expérience",
-              "bold": true
+              "text": "[Entreprise]     [Poste]     [Période]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "8213d6e7-ab1a-485e-b715-b1ed114f0b46",
           "type": "paragraph",
+          "id": "469053be-022f-5a52-8c6f-e8c1a1f8e44c",
           "children": [
             {
-              "text": "Exemple  ·  Temps de rapprochement hebdomadaire réduit de 3 h à 40 min."
+              "text": "Missions   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "b62d92b6-b074-4202-984b-272be2cdfb34",
           "type": "paragraph",
+          "id": "9ece9302-48a2-52ae-8c85-b793d9f46885",
           "children": [
             {
-              "text": "•  [Entreprise]     [Poste]     [Période]"
+              "text": "Résultat chiffré   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "ed40efed-05c6-4c06-9f9c-958b80edbe15",
           "type": "paragraph",
+          "id": "898cbb94-ffc2-5e7d-a5bb-49788a23f461",
           "children": [
             {
-              "text": "•  [Missions]"
+              "text": " 03 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  Nom du projet",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "7fd67352-2ff3-520f-9fd4-b78e240db20c",
+          "children": [
+            {
+              "text": "[Nom du projet]     [Poste]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "8a9d1f57-e3e1-4c11-a926-50c60067ce89",
           "type": "paragraph",
+          "id": "66df4c4f-e8e1-5fa9-a8ec-5a61ef4115aa",
           "children": [
             {
-              "text": "•  [Résultat chiffré]"
+              "text": "Problème   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "ed6fc81f-5e3c-46ca-bb32-b36ef75d1487",
           "type": "paragraph",
+          "id": "a47ab9ec-c423-5f58-b0dc-1c9ad77eb01a",
           "children": [
             {
-              "text": "03   Nom du projet",
-              "bold": true
+              "text": "Action   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "c40fac71-ab64-4515-9d33-3a8403999247",
           "type": "paragraph",
+          "id": "f855a3e9-2e22-58ea-86d7-d9a74a3f4b6d",
           "children": [
             {
-              "text": "•  [Nom du projet]     [Poste]"
+              "text": "[Résultat chiffré]     [Portfolio]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "e82c77af-7c03-4a22-aca5-305d848aafa2",
           "type": "paragraph",
+          "id": "3485d112-1e47-5b4a-b8ce-417111aea681",
           "children": [
             {
-              "text": "•  [Problème]"
+              "text": " 04 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  Formation",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "183f96ba-9b3c-51f9-9be7-4e49a7b9ba1f",
+          "children": [
+            {
+              "text": "[Établissement]     [Spécialité]     [Diplôme]     [Période]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "e4194fa5-5552-4857-960c-590e3b70c226",
           "type": "paragraph",
+          "id": "f6473951-d128-5abe-89a0-6d6e3c9e02de",
           "children": [
             {
-              "text": "•  [Action]"
+              "text": " 05 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  Compétences",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "116efe61-6603-5f64-8027-ee3b92a12205",
+          "children": [
+            {
+              "text": "[Compétences]     [Niveau]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "15d4011d-47e3-4148-bbed-b89e76b917bc",
           "type": "paragraph",
+          "id": "da3f4999-ed88-5995-8c51-b0d38984368e",
           "children": [
             {
-              "text": "•  [Résultat chiffré]     [Portfolio]"
-            }
-          ]
-        },
-        {
-          "id": "1b1d99d6-f983-41c2-95bf-ff9d23ba8e27",
-          "type": "paragraph",
-          "children": [
+              "text": "Exemple   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
             {
-              "text": "04   Formation",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "1fba8676-6e7a-4b9d-99dd-078c5ddfb8fb",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [Établissement]     [Spécialité]     [Diplôme]     [Période]"
-            }
-          ]
-        },
-        {
-          "id": "49968381-6090-43b7-8bbe-24a75f75c65d",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "05   Compétences",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "a611a4dc-2872-4b3a-a910-18341d88e5c0",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [Compétences]     [Niveau]"
-            }
-          ]
-        },
-        {
-          "id": "d6a054e1-b359-4d69-ac03-1b462160b077",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [Exemple]"
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         }

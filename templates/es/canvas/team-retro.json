@@ -3,7 +3,7 @@
   "templates": [
     {
       "id": "9f942cf4-6e60-4cb4-9374-1321df8ecec8",
-      "edition": 1,
+      "edition": 2,
       "format": "canvas",
       "title": "Tablero de retrospectiva",
       "category": "Trabajo en equipo",
@@ -14,196 +14,634 @@
         "scene": {
           "children": [
             {
-              "id": "7a1319a2-a09e-44e3-9df9-f3a1112560fa",
+              "id": "0626bf6e-8edc-54c1-814e-9ad6b29594c4",
               "tag": "Rect",
-              "x": 0,
-              "y": 0,
-              "width": 340,
-              "height": 420,
-              "fill": "#DDF3E9",
-              "cornerRadius": 22
+              "x": 96,
+              "y": 79,
+              "width": 7,
+              "height": 58,
+              "fill": "#0D393C",
+              "cornerRadius": 3
             },
             {
-              "id": "d58786c7-b3de-452b-8cd1-d5d0ba23fea5",
+              "id": "3a3c2793-a3fb-55d1-920f-43890994f38b",
               "tag": "Text",
-              "x": 26,
-              "y": 28,
-              "text": "KEEP",
+              "x": 120,
+              "y": 72,
+              "text": "Tablero de retrospectiva",
+              "fontSize": 30,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "7934e55c-82db-5f5f-8146-bccb5b492c21",
+              "tag": "Text",
+              "x": 120,
+              "y": 114,
+              "text": "Anota hechos y efectos en tres columnas y acuerda los próximos pasos.",
               "fontSize": 16,
-              "fill": "#203347"
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "060fbecd-6bf6-4e95-8732-8466d001cd58",
+              "id": "6b5fc7dd-f74b-577e-9117-3eb605acc1c0",
+              "tag": "Rect",
+              "x": 96,
+              "y": 164,
+              "width": 294,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "bef0b57f-fd92-5c9e-9e04-c83f851fbc9d",
+              "tag": "Rect",
+              "x": 96,
+              "y": 164,
+              "width": 294,
+              "height": 67,
+              "fill": "#E5EDFE",
+              "cornerRadius": 12
+            },
+            {
+              "id": "91ccd89c-37a7-506c-90a5-8cf56cfc85ad",
+              "tag": "Rect",
+              "x": 111,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "0900e982-7127-5b8a-9a89-4534c919f208",
               "tag": "Text",
-              "x": 26,
-              "y": 65,
+              "x": 110,
+              "y": 192,
               "text": "Mantener",
-              "fontSize": 30,
-              "fill": "#203347"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#315DC4"
             },
             {
-              "id": "52aeef66-a776-43ce-b8d7-863824a5433f",
+              "id": "d150209e-195d-5720-8860-3a7a47962ab6",
+              "tag": "Rect",
+              "x": 107,
+              "y": 244,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "cc80a2d7-9596-5bfc-821d-dec6ab825826",
+              "tag": "Rect",
+              "x": 118,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "fea946dd-fefd-5374-a99f-4fab60819fa4",
               "tag": "Text",
-              "x": 26,
-              "y": 135,
+              "x": 132,
+              "y": 253,
               "text": "¿Qué funcionó bien?",
-              "fontSize": 20,
-              "fill": "#203347"
-            },
-            {
-              "id": "98526895-ab09-416f-b06d-06ce44cbaf0e",
-              "tag": "Text",
-              "x": 26,
-              "y": 205,
-              "text": "Hecho [ejemplo concreto]",
-              "fontSize": 17,
-              "fill": "#203347"
-            },
-            {
-              "id": "0fa20df8-bc96-4894-bd3c-84b958a2ebee",
-              "tag": "Text",
-              "x": 26,
-              "y": 250,
-              "text": "Efecto [datos]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "dc368713-9a09-4861-baa8-62f63c27d02f",
-              "tag": "Text",
-              "x": 26,
-              "y": 330,
-              "text": "Acción [quién y cuándo]",
-              "fontSize": 17,
-              "fill": "#203347"
-            },
-            {
-              "id": "3d3f28a8-b390-47a8-83ea-20f4477f08e6",
-              "tag": "Rect",
-              "x": 370,
-              "y": 0,
-              "width": 340,
-              "height": 420,
-              "fill": "#FFE9D7",
-              "cornerRadius": 22
-            },
-            {
-              "id": "1b577f18-c356-4f7f-9961-a23da1eaff43",
-              "tag": "Text",
-              "x": 396,
-              "y": 28,
-              "text": "STOP",
               "fontSize": 16,
-              "fill": "#203347"
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "9954b3de-11be-4049-b733-c13dea7206f1",
+              "id": "b82185f9-29fb-56b4-b4fa-820323349065",
+              "tag": "Rect",
+              "x": 120,
+              "y": 299,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "a09e1b8b-45b7-5b2b-b130-12e4303be43a",
+              "tag": "Rect",
+              "x": 107,
+              "y": 330,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "65627c6f-43d0-58c3-abce-196ff5fbd777",
+              "tag": "Rect",
+              "x": 118,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "0e843b4e-8ba7-58a9-a07d-42dd83d478da",
               "tag": "Text",
-              "x": 396,
-              "y": 65,
+              "x": 132,
+              "y": 339,
+              "text": "Hecho [ejemplo concreto]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "071bfba5-14dc-56b8-9e64-a91d24df2ed9",
+              "tag": "Rect",
+              "x": 120,
+              "y": 385,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "8348a5bb-54d9-5af8-8fbf-dd8a177e56b4",
+              "tag": "Rect",
+              "x": 107,
+              "y": 416,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "45259853-0820-577d-8bca-0d08d61726cd",
+              "tag": "Rect",
+              "x": 118,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "f2cf2312-dff3-5147-8423-607cd89a5e76",
+              "tag": "Text",
+              "x": 132,
+              "y": 425,
+              "text": "Efecto [datos]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "cdbf5b00-1555-5ba6-aac9-ad3beeb4c000",
+              "tag": "Rect",
+              "x": 120,
+              "y": 471,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "e402fd92-c01e-5f5a-bdb3-5c2ef6e8e050",
+              "tag": "Rect",
+              "x": 107,
+              "y": 502,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "f7626310-414d-535d-a9ce-0f8b37d8fc1c",
+              "tag": "Rect",
+              "x": 118,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "ff624f97-d9fa-5c9b-90fd-384b9595f5db",
+              "tag": "Text",
+              "x": 132,
+              "y": 511,
+              "text": "Acción [quién y cuándo]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "d973e10b-c835-52b8-a3e7-ed06b1acddd3",
+              "tag": "Rect",
+              "x": 120,
+              "y": 557,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "2fd09d87-33c0-570e-9862-227dd5628988",
+              "tag": "Rect",
+              "x": 404,
+              "y": 164,
+              "width": 294,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "44d9ec99-0fbb-54b5-b2e2-0b05b69fb578",
+              "tag": "Rect",
+              "x": 404,
+              "y": 164,
+              "width": 294,
+              "height": 67,
+              "fill": "#F5E9FF",
+              "cornerRadius": 12
+            },
+            {
+              "id": "ca48221b-ec8f-5430-b15f-37cae77f5cca",
+              "tag": "Rect",
+              "x": 419,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "ecc91633-7f94-5b77-a7a5-3fb89ba9ef42",
+              "tag": "Text",
+              "x": 418,
+              "y": 192,
               "text": "Dejar de hacer",
-              "fontSize": 30,
-              "fill": "#203347"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#8649BD"
             },
             {
-              "id": "defd2f6f-32e9-47a2-a466-3aae130db800",
-              "tag": "Text",
-              "x": 396,
-              "y": 135,
-              "text": "¿Qué nos frenó?",
-              "fontSize": 20,
-              "fill": "#203347"
-            },
-            {
-              "id": "b00b3fe4-b665-416f-9511-22c4be44f194",
-              "tag": "Text",
-              "x": 396,
-              "y": 205,
-              "text": "Hecho [ejemplo concreto]",
-              "fontSize": 17,
-              "fill": "#203347"
-            },
-            {
-              "id": "78175beb-d847-4233-bd52-a2451afd15ba",
-              "tag": "Text",
-              "x": 396,
-              "y": 250,
-              "text": "Efecto [datos]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "5cc47285-ba46-441b-a318-cac1756c4f51",
-              "tag": "Text",
-              "x": 396,
-              "y": 330,
-              "text": "Acción [quién y cuándo]",
-              "fontSize": 17,
-              "fill": "#203347"
-            },
-            {
-              "id": "a93c564f-fb07-4555-8a6a-8b9410f016b6",
+              "id": "d54847a0-fa17-5ee4-9158-47b893f9c7fb",
               "tag": "Rect",
-              "x": 740,
-              "y": 0,
-              "width": 340,
-              "height": 420,
-              "fill": "#E6E8FF",
-              "cornerRadius": 22
+              "x": 415,
+              "y": 244,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
             },
             {
-              "id": "acac379c-0975-4d5c-aa2a-3122af902565",
+              "id": "9947a6b2-0cdd-5902-af51-245014dda111",
+              "tag": "Rect",
+              "x": 426,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "79b44480-ecec-5c71-a80d-6503a04a0b4a",
               "tag": "Text",
-              "x": 766,
-              "y": 28,
-              "text": "START",
+              "x": 440,
+              "y": 253,
+              "text": "¿Qué nos frenó?",
               "fontSize": 16,
-              "fill": "#203347"
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "af25674d-d85a-4012-8380-ba45c7272882",
-              "tag": "Text",
-              "x": 766,
-              "y": 65,
-              "text": "Probar",
-              "fontSize": 30,
-              "fill": "#203347"
+              "id": "9c451dc5-2b77-5684-9c55-f906b05843ff",
+              "tag": "Rect",
+              "x": 428,
+              "y": 299,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             },
             {
-              "id": "38cbf4c3-c819-4025-ae18-be1499e4c931",
-              "tag": "Text",
-              "x": 766,
-              "y": 135,
-              "text": "¿Qué cambio probamos?",
-              "fontSize": 20,
-              "fill": "#203347"
-            },
-            {
-              "id": "8f915d36-928e-4b1a-956d-4d2310b11ada",
-              "tag": "Text",
-              "x": 766,
-              "y": 205,
-              "text": "Hecho [ejemplo concreto]",
-              "fontSize": 17,
-              "fill": "#203347"
-            },
-            {
-              "id": "d28be654-6b94-4010-9a25-c0a269e2bd8c",
-              "tag": "Text",
-              "x": 766,
-              "y": 250,
-              "text": "Efecto [datos]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "0deda852-c9ac-45b4-bd6b-ec237a245da1",
-              "tag": "Text",
-              "x": 766,
+              "id": "12f62920-9c9f-5824-8f67-2e14963f2f51",
+              "tag": "Rect",
+              "x": 415,
               "y": 330,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "bec691fd-8ec3-5acf-924d-dfcf577fd56f",
+              "tag": "Rect",
+              "x": 426,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "a31d2bf1-cbd6-582f-b89e-0856aae5278f",
+              "tag": "Text",
+              "x": 440,
+              "y": 339,
+              "text": "Hecho [ejemplo concreto]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "e9dc65a3-ef9e-5462-9fe6-e418ab72a39e",
+              "tag": "Rect",
+              "x": 428,
+              "y": 385,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "b7de3982-fecd-53d5-943a-ef0021286fc8",
+              "tag": "Rect",
+              "x": 415,
+              "y": 416,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "0b531592-5105-5506-94e5-162ddfec8106",
+              "tag": "Rect",
+              "x": 426,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "30487eb2-46ef-5ca1-ba21-4189d1ad3c6d",
+              "tag": "Text",
+              "x": 440,
+              "y": 425,
+              "text": "Efecto [datos]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "5fbad0bc-8826-5951-ae34-0a7003732d4c",
+              "tag": "Rect",
+              "x": 428,
+              "y": 471,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "c41b9034-5380-5f3a-ac02-8f034521d61f",
+              "tag": "Rect",
+              "x": 415,
+              "y": 502,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "18722af1-602b-5514-b1a1-6fff04f7c723",
+              "tag": "Rect",
+              "x": 426,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "78a1a486-a7a1-566e-9703-c8bc31501cb1",
+              "tag": "Text",
+              "x": 440,
+              "y": 511,
               "text": "Acción [quién y cuándo]",
-              "fontSize": 17,
-              "fill": "#203347"
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "e1f6e277-cf6b-5580-8048-6a28ff9c6dc4",
+              "tag": "Rect",
+              "x": 428,
+              "y": 557,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "295de933-6c8d-500e-be55-ff6f8c97d42d",
+              "tag": "Rect",
+              "x": 712,
+              "y": 164,
+              "width": 294,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "08482464-b819-5e83-8fff-58e471850243",
+              "tag": "Rect",
+              "x": 712,
+              "y": 164,
+              "width": 294,
+              "height": 67,
+              "fill": "#DFF4EA",
+              "cornerRadius": 12
+            },
+            {
+              "id": "1b02c7c0-baf4-5769-be4d-03126bfc1ccb",
+              "tag": "Rect",
+              "x": 727,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "c3cca38a-1453-5474-a54e-726483094455",
+              "tag": "Text",
+              "x": 726,
+              "y": 192,
+              "text": "Probar",
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#0A725D"
+            },
+            {
+              "id": "0822a739-4b8c-5e4f-9b00-444b2b18d903",
+              "tag": "Rect",
+              "x": 723,
+              "y": 244,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "d2b505aa-63fc-594a-8fa2-2b015c731374",
+              "tag": "Rect",
+              "x": 734,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "287f7871-4137-5d96-9add-97bf3f2fd9d8",
+              "tag": "Text",
+              "x": 748,
+              "y": 253,
+              "text": "¿Qué cambio probamos?",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "663b9b56-254e-5605-8aca-3c3e24f9dd49",
+              "tag": "Rect",
+              "x": 736,
+              "y": 299,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "3530e21b-2253-5a55-8231-9216016ef421",
+              "tag": "Rect",
+              "x": 723,
+              "y": 330,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "a30644e1-045d-5912-a1dc-35a8d94f0de0",
+              "tag": "Rect",
+              "x": 734,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "b553deca-e7e1-5023-98cf-dd79318c0eb5",
+              "tag": "Text",
+              "x": 748,
+              "y": 339,
+              "text": "Hecho [ejemplo concreto]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "dc7667de-b08e-5c49-af98-7cfe98b339a4",
+              "tag": "Rect",
+              "x": 736,
+              "y": 385,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "1b8c2e8e-f47d-5e20-91c4-ca88c7960dd5",
+              "tag": "Rect",
+              "x": 723,
+              "y": 416,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "eaa59a99-1c04-5329-a4ca-77286b4143bb",
+              "tag": "Rect",
+              "x": 734,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "6663dfe9-a7a3-546d-b2c5-305213410957",
+              "tag": "Text",
+              "x": 748,
+              "y": 425,
+              "text": "Efecto [datos]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "5962e1b6-d61a-505a-b3c3-c907742b3376",
+              "tag": "Rect",
+              "x": 736,
+              "y": 471,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "0563c450-4cec-5e09-a247-d6ee5bf01f52",
+              "tag": "Rect",
+              "x": 723,
+              "y": 502,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "a7c275ea-4f1a-5bb2-9d39-6c93c71c7d04",
+              "tag": "Rect",
+              "x": 734,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "f8f05fd5-c16c-57d6-887a-d1e487eb70eb",
+              "tag": "Text",
+              "x": 748,
+              "y": 511,
+              "text": "Acción [quién y cuándo]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "68c08853-ece8-5459-9503-69b16a420012",
+              "tag": "Rect",
+              "x": 736,
+              "y": 557,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             }
           ]
         }

@@ -3,205 +3,300 @@
   "templates": [
     {
       "id": "c5738547-081a-4c22-bf9c-9be3b67a64fc",
-      "edition": 1,
+      "edition": 2,
       "format": "rich_text",
       "title": "個人履歷",
       "category": "人事與招聘",
       "summary": "圍繞目標職務，用行動與可量化成果呈現經歷。",
       "content": [
         {
-          "id": "38dfcf58-4a80-4396-a365-2c4140ed29ac",
           "type": "paragraph",
-          "children": [
-            {
-              "text": "個人履歷",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "717f571b-1862-4a23-a78b-21f80d527939",
-          "type": "paragraph",
+          "id": "bba06215-48cc-5a53-8322-d92ab4fb6e8b",
           "children": [
             {
               "text": "[姓名]   /   [職務]",
+              "color": "#362355",
               "bold": true
             }
-          ]
+          ],
+          "title": "h1"
         },
         {
-          "id": "0f20a3d1-b78a-428b-8539-3f0460400c98",
           "type": "paragraph",
+          "id": "6a6ed28a-3625-5c09-b5a5-4097e15274dc",
           "children": [
             {
-              "text": "[郵箱]    ·    [電話]"
+              "text": "[郵箱]    ·    [電話]",
+              "color": "#6944C2",
+              "fontSize": 15
             }
           ]
         },
         {
-          "id": "b4d48bdb-9051-4d1e-985a-900532a19506",
           "type": "paragraph",
+          "id": "20046304-5841-5b52-959a-200ed3ac3cd8",
           "children": [
             {
-              "text": "01   個人簡介",
-              "bold": true
+              "text": " 01 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  個人簡介",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "f7328e70-ee20-5fb9-b60a-f912cb823e08",
+          "children": [
+            {
+              "text": "優勢   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "f9aac913-e152-42a8-810c-aa9e150b1bbe",
           "type": "paragraph",
+          "id": "c37ca502-5bf7-5f12-b5c0-c886ab0fea40",
           "children": [
             {
-              "text": "•  [優勢]"
+              "text": "工作經歷   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "5550d019-c7c6-48f8-b57e-b112497553f5",
           "type": "paragraph",
+          "id": "bd11cab0-949e-592f-900a-3c65ea657299",
           "children": [
             {
-              "text": "•  [工作經歷]"
+              "text": " 02 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  工作經歷",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "86c1e71d-83e8-5539-b0bd-b5cd7907ff00",
+          "children": [
+            {
+              "text": " 具體事例 ",
+              "bold": true,
+              "backgroundColor": "#EEE8FF",
+              "color": "#6944C2",
+              "fontSize": 14
+            },
+            {
+              "text": "   將每週對賬時間從 3 小時縮短至 40 分鐘。",
+              "color": "#40526D",
+              "fontSize": 15
             }
           ]
         },
         {
-          "id": "06db984c-b53f-4517-872c-c8d63d3ce8e4",
           "type": "paragraph",
+          "id": "0332c262-a2fd-53aa-93ca-133bd08143b7",
           "children": [
             {
-              "text": "02   工作經歷",
-              "bold": true
+              "text": "[公司]     [職務]     [起止日期]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "c576ed10-286b-4e04-b373-e5491553ebcb",
           "type": "paragraph",
+          "id": "bc071b7b-d717-5be0-a183-b90c918abffe",
           "children": [
             {
-              "text": "具體事例  ·  將每週對賬時間從 3 小時縮短至 40 分鐘。"
+              "text": "主要職責   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "f3853f7e-d78c-4c19-abc2-41a9b7f9f650",
           "type": "paragraph",
+          "id": "602375f8-3b42-57bb-82ea-6701cee4703b",
           "children": [
             {
-              "text": "•  [公司]     [職務]     [起止日期]"
+              "text": "量化成果   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "5a691cf2-4097-4772-ab09-ab430c8ce9f5",
           "type": "paragraph",
+          "id": "20e7b68a-a020-5ad9-a763-dc90a1abf9b5",
           "children": [
             {
-              "text": "•  [主要職責]"
+              "text": " 03 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  專案名稱",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "cf5d9d49-7556-5ae9-a20c-eb8760e28ec3",
+          "children": [
+            {
+              "text": "[專案名稱]     [職務]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "ea00b0a3-be56-4de7-903f-97cb048de888",
           "type": "paragraph",
+          "id": "5d80c2f9-7e97-5662-9d88-411ecaab5d73",
           "children": [
             {
-              "text": "•  [量化成果]"
+              "text": "問題   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "e78c8733-16ea-4af6-87aa-af67a89b72b8",
           "type": "paragraph",
+          "id": "2cd6e560-d904-5f57-8c66-ce15bab75191",
           "children": [
             {
-              "text": "03   專案名稱",
-              "bold": true
+              "text": "具體行動   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "d37645bf-34d0-4bbf-b16d-60d2b1dbecc3",
           "type": "paragraph",
+          "id": "161601d8-99f0-5f78-afdb-ae83e028bebc",
           "children": [
             {
-              "text": "•  [專案名稱]     [職務]"
+              "text": "[量化成果]     [作品集]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "aa885ae7-3a8b-4355-b6e5-92ffa503272f",
           "type": "paragraph",
+          "id": "453118fd-733d-5435-bd47-935511241f7e",
           "children": [
             {
-              "text": "•  [問題]"
+              "text": " 04 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  教育背景",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "42a7cca4-a655-5844-b6b8-318cb2ddc123",
+          "children": [
+            {
+              "text": "[學校]     [專業]     [學位]     [起止日期]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "96f6ff18-9a75-415d-9141-e846f6042c4b",
           "type": "paragraph",
+          "id": "52b09e55-7902-5b28-bccf-387ecc8dbb9f",
           "children": [
             {
-              "text": "•  [具體行動]"
+              "text": " 05 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  技能",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "d2b6ce5a-0f1c-5374-8382-f2f4d95a69c7",
+          "children": [
+            {
+              "text": "[技能]     [熟練程度]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "0c33e09c-359e-4526-bcd1-91341acfa220",
           "type": "paragraph",
+          "id": "929fcefe-30df-5d5e-8b5a-68f617a7b69d",
           "children": [
             {
-              "text": "•  [量化成果]     [作品集]"
-            }
-          ]
-        },
-        {
-          "id": "ba1476b7-6b75-4137-adfb-a7da4cbabe35",
-          "type": "paragraph",
-          "children": [
+              "text": "具體事例   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
             {
-              "text": "04   教育背景",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "77893832-f638-47ad-86df-3587621872ff",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [學校]     [專業]     [學位]     [起止日期]"
-            }
-          ]
-        },
-        {
-          "id": "28445660-8796-432a-b4d4-7fdf185a7682",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "05   技能",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "8d26da25-b658-41ea-a6a6-8f45518f25ae",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [技能]     [熟練程度]"
-            }
-          ]
-        },
-        {
-          "id": "d828ccf5-f1e2-43de-87f6-6f2075127dcb",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [具體事例]"
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         }

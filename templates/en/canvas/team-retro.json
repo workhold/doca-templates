@@ -3,7 +3,7 @@
   "templates": [
     {
       "id": "5e8a7b0c-bba3-403b-a2be-030155479956",
-      "edition": 1,
+      "edition": 2,
       "format": "canvas",
       "title": "Team retrospective board",
       "category": "Teamwork",
@@ -14,196 +14,634 @@
         "scene": {
           "children": [
             {
-              "id": "7a1319a2-a09e-44e3-9df9-f3a1112560fa",
+              "id": "139e698b-2e55-54fb-a9fe-450f4a49478d",
               "tag": "Rect",
-              "x": 0,
-              "y": 0,
-              "width": 340,
-              "height": 420,
-              "fill": "#DDF3E9",
-              "cornerRadius": 22
+              "x": 96,
+              "y": 79,
+              "width": 7,
+              "height": 58,
+              "fill": "#0D393C",
+              "cornerRadius": 3
             },
             {
-              "id": "d58786c7-b3de-452b-8cd1-d5d0ba23fea5",
+              "id": "20de1405-95a5-50d6-b14c-de8db303fb3e",
               "tag": "Text",
-              "x": 26,
-              "y": 28,
-              "text": "KEEP",
+              "x": 120,
+              "y": 72,
+              "text": "Team retrospective board",
+              "fontSize": 30,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "9d48fbc0-bce8-5799-9496-5270463a25cf",
+              "tag": "Text",
+              "x": 120,
+              "y": 114,
+              "text": "Capture what happened, its impact and the next action in three columns.",
               "fontSize": 16,
-              "fill": "#203347"
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "060fbecd-6bf6-4e95-8732-8466d001cd58",
+              "id": "4ef042d7-c3ba-569f-ace5-42b2e7779428",
+              "tag": "Rect",
+              "x": 96,
+              "y": 164,
+              "width": 294,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "f0570690-4bba-54fc-baea-80e21d42bbb1",
+              "tag": "Rect",
+              "x": 96,
+              "y": 164,
+              "width": 294,
+              "height": 67,
+              "fill": "#E5EDFE",
+              "cornerRadius": 12
+            },
+            {
+              "id": "611a2b53-2466-543e-8ad2-b0b8657f7d5a",
+              "tag": "Rect",
+              "x": 111,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "3d53239e-4867-5067-ad67-0f512a29f95c",
               "tag": "Text",
-              "x": 26,
-              "y": 65,
+              "x": 110,
+              "y": 192,
               "text": "Keep doing",
-              "fontSize": 30,
-              "fill": "#203347"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#315DC4"
             },
             {
-              "id": "52aeef66-a776-43ce-b8d7-863824a5433f",
+              "id": "ba11a6e7-a99a-5e5f-ab9b-668d6a986ed1",
+              "tag": "Rect",
+              "x": 107,
+              "y": 244,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "0c531971-1e71-58bb-b8f6-c04db53cd19c",
+              "tag": "Rect",
+              "x": 118,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "b506d156-c759-589d-9043-38ed7d77de46",
               "tag": "Text",
-              "x": 26,
-              "y": 135,
+              "x": 132,
+              "y": 253,
               "text": "What worked well?",
-              "fontSize": 20,
-              "fill": "#203347"
-            },
-            {
-              "id": "98526895-ab09-416f-b06d-06ce44cbaf0e",
-              "tag": "Text",
-              "x": 26,
-              "y": 205,
-              "text": "Event [what happened]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "0fa20df8-bc96-4894-bd3c-84b958a2ebee",
-              "tag": "Text",
-              "x": 26,
-              "y": 250,
-              "text": "Impact [evidence]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "dc368713-9a09-4861-baa8-62f63c27d02f",
-              "tag": "Text",
-              "x": 26,
-              "y": 330,
-              "text": "Action [owner and date]",
-              "fontSize": 17,
-              "fill": "#203347"
-            },
-            {
-              "id": "3d3f28a8-b390-47a8-83ea-20f4477f08e6",
-              "tag": "Rect",
-              "x": 370,
-              "y": 0,
-              "width": 340,
-              "height": 420,
-              "fill": "#FFE9D7",
-              "cornerRadius": 22
-            },
-            {
-              "id": "1b577f18-c356-4f7f-9961-a23da1eaff43",
-              "tag": "Text",
-              "x": 396,
-              "y": 28,
-              "text": "STOP",
               "fontSize": 16,
-              "fill": "#203347"
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "9954b3de-11be-4049-b733-c13dea7206f1",
+              "id": "67d08315-6eb7-5613-944c-5d6b28bfedd2",
+              "tag": "Rect",
+              "x": 120,
+              "y": 299,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "c646290a-5dfc-51be-96c0-b0fb62c05ec7",
+              "tag": "Rect",
+              "x": 107,
+              "y": 330,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "d1befcd9-2d09-5326-b15f-3af28055f7ef",
+              "tag": "Rect",
+              "x": 118,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "aab1bb84-3534-59e1-a062-77a0ab78e900",
               "tag": "Text",
-              "x": 396,
-              "y": 65,
+              "x": 132,
+              "y": 339,
+              "text": "Event [what happened]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "af08924b-9467-5553-a3f4-643056e129fb",
+              "tag": "Rect",
+              "x": 120,
+              "y": 385,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "95931c01-e58a-59a8-a261-f6316c8cfe3f",
+              "tag": "Rect",
+              "x": 107,
+              "y": 416,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "0956b91c-296b-58c2-98bc-d612f18b44cc",
+              "tag": "Rect",
+              "x": 118,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "0ca9a5fb-8301-5193-a5ad-de81a3a654b0",
+              "tag": "Text",
+              "x": 132,
+              "y": 425,
+              "text": "Impact [evidence]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "01488143-1636-570c-8a3d-a1bbe8e52a8c",
+              "tag": "Rect",
+              "x": 120,
+              "y": 471,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "2185d34c-5594-5659-ac11-37c0146a791a",
+              "tag": "Rect",
+              "x": 107,
+              "y": 502,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "68f6e10c-6463-5887-9382-4262dd4b1eaa",
+              "tag": "Rect",
+              "x": 118,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "a5fecf2c-6ee4-5a65-b924-8d784cfffd21",
+              "tag": "Text",
+              "x": 132,
+              "y": 511,
+              "text": "Action [owner and date]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "d1666d0f-eb3e-5ba8-8a90-d6144ee55280",
+              "tag": "Rect",
+              "x": 120,
+              "y": 557,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "4adba754-7f61-5da2-9c73-db56e4a6c951",
+              "tag": "Rect",
+              "x": 404,
+              "y": 164,
+              "width": 294,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "53d000f3-73f4-5333-95b4-d4384acdeed5",
+              "tag": "Rect",
+              "x": 404,
+              "y": 164,
+              "width": 294,
+              "height": 67,
+              "fill": "#F5E9FF",
+              "cornerRadius": 12
+            },
+            {
+              "id": "e725cb84-3574-5ce3-9a60-1b64437eb723",
+              "tag": "Rect",
+              "x": 419,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "360a9e43-3e6b-501d-bdf0-396ddc833753",
+              "tag": "Text",
+              "x": 418,
+              "y": 192,
               "text": "Stop doing",
-              "fontSize": 30,
-              "fill": "#203347"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#8649BD"
             },
             {
-              "id": "defd2f6f-32e9-47a2-a466-3aae130db800",
-              "tag": "Text",
-              "x": 396,
-              "y": 135,
-              "text": "What got in the way?",
-              "fontSize": 20,
-              "fill": "#203347"
-            },
-            {
-              "id": "b00b3fe4-b665-416f-9511-22c4be44f194",
-              "tag": "Text",
-              "x": 396,
-              "y": 205,
-              "text": "Event [what happened]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "78175beb-d847-4233-bd52-a2451afd15ba",
-              "tag": "Text",
-              "x": 396,
-              "y": 250,
-              "text": "Impact [evidence]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "5cc47285-ba46-441b-a318-cac1756c4f51",
-              "tag": "Text",
-              "x": 396,
-              "y": 330,
-              "text": "Action [owner and date]",
-              "fontSize": 17,
-              "fill": "#203347"
-            },
-            {
-              "id": "a93c564f-fb07-4555-8a6a-8b9410f016b6",
+              "id": "a9a2141d-444a-5da6-8475-87c856e2287b",
               "tag": "Rect",
-              "x": 740,
-              "y": 0,
-              "width": 340,
-              "height": 420,
-              "fill": "#E6E8FF",
-              "cornerRadius": 22
+              "x": 415,
+              "y": 244,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
             },
             {
-              "id": "acac379c-0975-4d5c-aa2a-3122af902565",
+              "id": "d1641b4c-1104-59ff-9f4d-639a2e76e628",
+              "tag": "Rect",
+              "x": 426,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "f6006672-cd91-5431-bb4a-9133455dc8a4",
               "tag": "Text",
-              "x": 766,
-              "y": 28,
-              "text": "START",
+              "x": 440,
+              "y": 253,
+              "text": "What got in the way?",
               "fontSize": 16,
-              "fill": "#203347"
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "af25674d-d85a-4012-8380-ba45c7272882",
-              "tag": "Text",
-              "x": 766,
-              "y": 65,
-              "text": "Start trying",
-              "fontSize": 30,
-              "fill": "#203347"
+              "id": "2ae7910c-2af9-5f67-8dc2-572b193a094f",
+              "tag": "Rect",
+              "x": 428,
+              "y": 299,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             },
             {
-              "id": "38cbf4c3-c819-4025-ae18-be1499e4c931",
-              "tag": "Text",
-              "x": 766,
-              "y": 135,
-              "text": "What could we try next?",
-              "fontSize": 17,
-              "fill": "#203347"
-            },
-            {
-              "id": "8f915d36-928e-4b1a-956d-4d2310b11ada",
-              "tag": "Text",
-              "x": 766,
-              "y": 205,
-              "text": "Event [what happened]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "d28be654-6b94-4010-9a25-c0a269e2bd8c",
-              "tag": "Text",
-              "x": 766,
-              "y": 250,
-              "text": "Impact [evidence]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "0deda852-c9ac-45b4-bd6b-ec237a245da1",
-              "tag": "Text",
-              "x": 766,
+              "id": "9c012bce-3bba-502e-8a8e-ff491aea9067",
+              "tag": "Rect",
+              "x": 415,
               "y": 330,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "4916449f-f555-59b4-8f2d-9b8139a92e2f",
+              "tag": "Rect",
+              "x": 426,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "243fbae5-8187-5b61-881a-bb2b7a1b2ab7",
+              "tag": "Text",
+              "x": 440,
+              "y": 339,
+              "text": "Event [what happened]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "55a0e005-97ec-5d83-9ebd-086c4b94e288",
+              "tag": "Rect",
+              "x": 428,
+              "y": 385,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "53a398c3-8e58-50eb-a426-b7dd86efaa41",
+              "tag": "Rect",
+              "x": 415,
+              "y": 416,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "48e4e096-1c5e-5d06-aa17-a682a28f37e0",
+              "tag": "Rect",
+              "x": 426,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "12af1379-11a2-5e0a-b6db-ece34e5d0699",
+              "tag": "Text",
+              "x": 440,
+              "y": 425,
+              "text": "Impact [evidence]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "7c13e5d5-447b-5d6d-99bc-9bab94dc0a04",
+              "tag": "Rect",
+              "x": 428,
+              "y": 471,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "7cf04b89-87cc-5538-aa76-2cef6e0364f2",
+              "tag": "Rect",
+              "x": 415,
+              "y": 502,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "ccb80aaa-2dfd-5d5a-96b1-c6634fdbcdfa",
+              "tag": "Rect",
+              "x": 426,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "02ee032a-7c76-50fa-9f11-5ba2cbd95951",
+              "tag": "Text",
+              "x": 440,
+              "y": 511,
               "text": "Action [owner and date]",
-              "fontSize": 17,
-              "fill": "#203347"
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "cea15369-9127-5e64-9014-1164d70cf02c",
+              "tag": "Rect",
+              "x": 428,
+              "y": 557,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "c35d2385-b2d8-5ac5-b3fa-1195246e7d61",
+              "tag": "Rect",
+              "x": 712,
+              "y": 164,
+              "width": 294,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "8c6eb4e3-5412-5dac-9aca-2d5cb7804832",
+              "tag": "Rect",
+              "x": 712,
+              "y": 164,
+              "width": 294,
+              "height": 67,
+              "fill": "#DFF4EA",
+              "cornerRadius": 12
+            },
+            {
+              "id": "6ea9837c-54b9-53de-8c7a-832bc6454aeb",
+              "tag": "Rect",
+              "x": 727,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "ac2b330d-c4b7-5f02-a580-8f9185bb45fc",
+              "tag": "Text",
+              "x": 726,
+              "y": 192,
+              "text": "Start trying",
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#0A725D"
+            },
+            {
+              "id": "c62da7e3-f02b-567a-b243-c74a498cf3b8",
+              "tag": "Rect",
+              "x": 723,
+              "y": 244,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "a6500f50-a676-51b4-971b-c060c02cf757",
+              "tag": "Rect",
+              "x": 734,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "425e9d72-ed24-518d-af12-af1ddb58b2b6",
+              "tag": "Text",
+              "x": 748,
+              "y": 253,
+              "text": "What could we try next?",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "8e9b6a85-7497-5d15-9df9-a8cf47a901b2",
+              "tag": "Rect",
+              "x": 736,
+              "y": 299,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "00deaa41-b44a-5afb-a230-cf13edbfa286",
+              "tag": "Rect",
+              "x": 723,
+              "y": 330,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "8f7ae603-8019-50a7-87a8-c35d5e3f3d21",
+              "tag": "Rect",
+              "x": 734,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "e8d48c54-3c6a-5bc8-ba0d-c1749a8bb590",
+              "tag": "Text",
+              "x": 748,
+              "y": 339,
+              "text": "Event [what happened]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "0f011a81-849c-5cee-82b1-8324372e51c5",
+              "tag": "Rect",
+              "x": 736,
+              "y": 385,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "1f6a98ff-b87a-50f1-88c3-9385ec206315",
+              "tag": "Rect",
+              "x": 723,
+              "y": 416,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "9a10d216-5bd7-523f-a858-28aa11c35a15",
+              "tag": "Rect",
+              "x": 734,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "ed088bd3-c78a-5ba2-8ae0-5ac24d872bd6",
+              "tag": "Text",
+              "x": 748,
+              "y": 425,
+              "text": "Impact [evidence]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "8dc27ff8-3918-5b14-9f6c-180c7667b983",
+              "tag": "Rect",
+              "x": 736,
+              "y": 471,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "f5ac1d21-db19-5315-b42b-fa8a2b2826ac",
+              "tag": "Rect",
+              "x": 723,
+              "y": 502,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "4b79abc4-b8c9-57bc-bd3a-a64a238bc220",
+              "tag": "Rect",
+              "x": 734,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "c1afe1a1-1770-5492-b166-66bb2d059327",
+              "tag": "Text",
+              "x": 748,
+              "y": 511,
+              "text": "Action [owner and date]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "07cd3d41-01b0-59b7-889d-6bb8c6e260c2",
+              "tag": "Rect",
+              "x": 736,
+              "y": 557,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             }
           ]
         }

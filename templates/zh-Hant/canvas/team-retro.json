@@ -3,7 +3,7 @@
   "templates": [
     {
       "id": "92968649-9bfe-4517-8739-df0e44b1fd98",
-      "edition": 1,
+      "edition": 2,
       "format": "canvas",
       "title": "團隊回顧畫布",
       "category": "團隊協作",
@@ -14,196 +14,634 @@
         "scene": {
           "children": [
             {
-              "id": "7a1319a2-a09e-44e3-9df9-f3a1112560fa",
+              "id": "a160085d-8ee6-5dd1-b5b2-d110550ff1c6",
               "tag": "Rect",
-              "x": 0,
-              "y": 0,
-              "width": 340,
-              "height": 420,
-              "fill": "#DDF3E9",
-              "cornerRadius": 22
+              "x": 96,
+              "y": 79,
+              "width": 7,
+              "height": 58,
+              "fill": "#0D393C",
+              "cornerRadius": 3
             },
             {
-              "id": "d58786c7-b3de-452b-8cd1-d5d0ba23fea5",
+              "id": "6404c14e-4cb4-557d-b0f4-2bba85dafcab",
               "tag": "Text",
-              "x": 26,
-              "y": 28,
-              "text": "KEEP",
+              "x": 120,
+              "y": 72,
+              "text": "團隊回顧畫布",
+              "fontSize": 30,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "005bce51-54a2-50d6-bc85-dde93604c7ec",
+              "tag": "Text",
+              "x": 120,
+              "y": 114,
+              "text": "分三欄記下觀察與影響，明確列出後續行動。",
               "fontSize": 16,
-              "fill": "#203347"
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "060fbecd-6bf6-4e95-8732-8466d001cd58",
+              "id": "46d2c315-f0ae-578b-a553-8b1cee2f4579",
+              "tag": "Rect",
+              "x": 96,
+              "y": 164,
+              "width": 294,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "3a71b461-99fb-52e4-9a78-62a63a83c9ad",
+              "tag": "Rect",
+              "x": 96,
+              "y": 164,
+              "width": 294,
+              "height": 67,
+              "fill": "#E5EDFE",
+              "cornerRadius": 12
+            },
+            {
+              "id": "b6a4b09b-7fbd-5e2a-8367-719a76840468",
+              "tag": "Rect",
+              "x": 111,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "91e803ed-e40e-5533-8c9c-4bb668b6f06d",
               "tag": "Text",
-              "x": 26,
-              "y": 65,
+              "x": 110,
+              "y": 192,
               "text": "繼續保持",
-              "fontSize": 30,
-              "fill": "#203347"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#315DC4"
             },
             {
-              "id": "52aeef66-a776-43ce-b8d7-863824a5433f",
+              "id": "e9a88920-de21-5e77-98e1-d5f412b1ed35",
+              "tag": "Rect",
+              "x": 107,
+              "y": 244,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "b59dadce-98bf-5215-bc17-e13e704e5570",
+              "tag": "Rect",
+              "x": 118,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "54258470-79d9-5661-bdc8-601e6a7bb816",
               "tag": "Text",
-              "x": 26,
-              "y": 135,
+              "x": 132,
+              "y": 253,
               "text": "哪些做法值得延續？",
-              "fontSize": 20,
-              "fill": "#203347"
-            },
-            {
-              "id": "98526895-ab09-416f-b06d-06ce44cbaf0e",
-              "tag": "Text",
-              "x": 26,
-              "y": 205,
-              "text": "觀察　[記錄具體事件]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "0fa20df8-bc96-4894-bd3c-84b958a2ebee",
-              "tag": "Text",
-              "x": 26,
-              "y": 250,
-              "text": "影響　[補充事實]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "dc368713-9a09-4861-baa8-62f63c27d02f",
-              "tag": "Text",
-              "x": 26,
-              "y": 330,
-              "text": "行動　[負責人與日期]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "3d3f28a8-b390-47a8-83ea-20f4477f08e6",
-              "tag": "Rect",
-              "x": 370,
-              "y": 0,
-              "width": 340,
-              "height": 420,
-              "fill": "#FFE9D7",
-              "cornerRadius": 22
-            },
-            {
-              "id": "1b577f18-c356-4f7f-9961-a23da1eaff43",
-              "tag": "Text",
-              "x": 396,
-              "y": 28,
-              "text": "STOP",
               "fontSize": 16,
-              "fill": "#203347"
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "9954b3de-11be-4049-b733-c13dea7206f1",
+              "id": "33b94c1b-e440-53bf-9ed1-bcf4c8791389",
+              "tag": "Rect",
+              "x": 120,
+              "y": 299,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "09b42e1e-15e6-5bc8-94bc-b231556dc001",
+              "tag": "Rect",
+              "x": 107,
+              "y": 330,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "8563a352-aa16-5bb6-af93-7b2410793ce4",
+              "tag": "Rect",
+              "x": 118,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "4d28e112-60fb-588c-b9ab-2098b1880bca",
               "tag": "Text",
-              "x": 396,
-              "y": 65,
+              "x": 132,
+              "y": 339,
+              "text": "觀察　[記錄具體事件]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "9de858a8-e11d-5039-8420-f225db64f824",
+              "tag": "Rect",
+              "x": 120,
+              "y": 385,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "765cbca5-1401-56a9-8256-3f5074740618",
+              "tag": "Rect",
+              "x": 107,
+              "y": 416,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "0067da2f-b86e-50f9-80b0-ea24bff84aa3",
+              "tag": "Rect",
+              "x": 118,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "acc7741c-8048-50bd-af25-ad268a633c82",
+              "tag": "Text",
+              "x": 132,
+              "y": 425,
+              "text": "影響　[補充事實]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "f40d57ac-2041-5cc3-a5f0-e16211613ef6",
+              "tag": "Rect",
+              "x": 120,
+              "y": 471,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "3361e461-969e-5bf5-b236-1bb83ae42ef6",
+              "tag": "Rect",
+              "x": 107,
+              "y": 502,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "b4ca3199-abe8-58c4-be3d-623c233c3cb1",
+              "tag": "Rect",
+              "x": 118,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "4b498526-6cea-57f1-ba97-66476d5c577d",
+              "tag": "Text",
+              "x": 132,
+              "y": 511,
+              "text": "行動　[負責人與日期]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "afa7003f-1ad0-54c2-bb84-fcb9ec34931d",
+              "tag": "Rect",
+              "x": 120,
+              "y": 557,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "1f23df4e-6247-553c-94fc-9db184a86d4a",
+              "tag": "Rect",
+              "x": 404,
+              "y": 164,
+              "width": 294,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "4cfedc99-b210-5125-8f81-a0d5a5adfe9e",
+              "tag": "Rect",
+              "x": 404,
+              "y": 164,
+              "width": 294,
+              "height": 67,
+              "fill": "#F5E9FF",
+              "cornerRadius": 12
+            },
+            {
+              "id": "0c31f0a4-ef5d-5bea-bce9-fb09f98dff51",
+              "tag": "Rect",
+              "x": 419,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "d7216f16-cac0-598a-b1d3-f8d19196a940",
+              "tag": "Text",
+              "x": 418,
+              "y": 192,
               "text": "停止做",
-              "fontSize": 30,
-              "fill": "#203347"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#8649BD"
             },
             {
-              "id": "defd2f6f-32e9-47a2-a466-3aae130db800",
-              "tag": "Text",
-              "x": 396,
-              "y": 135,
-              "text": "什麼阻礙了協作？",
-              "fontSize": 20,
-              "fill": "#203347"
-            },
-            {
-              "id": "b00b3fe4-b665-416f-9511-22c4be44f194",
-              "tag": "Text",
-              "x": 396,
-              "y": 205,
-              "text": "觀察　[記錄具體事件]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "78175beb-d847-4233-bd52-a2451afd15ba",
-              "tag": "Text",
-              "x": 396,
-              "y": 250,
-              "text": "影響　[補充事實]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "5cc47285-ba46-441b-a318-cac1756c4f51",
-              "tag": "Text",
-              "x": 396,
-              "y": 330,
-              "text": "行動　[負責人與日期]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "a93c564f-fb07-4555-8a6a-8b9410f016b6",
+              "id": "d5ec7ab4-3936-5dd6-ada3-7e3146907667",
               "tag": "Rect",
-              "x": 740,
-              "y": 0,
-              "width": 340,
-              "height": 420,
-              "fill": "#E6E8FF",
-              "cornerRadius": 22
+              "x": 415,
+              "y": 244,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
             },
             {
-              "id": "acac379c-0975-4d5c-aa2a-3122af902565",
+              "id": "3f98bf1f-413f-553d-8077-03cc25e7f052",
+              "tag": "Rect",
+              "x": 426,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "72bb8b40-2c93-5fbc-b2f9-2c9c8be606b8",
               "tag": "Text",
-              "x": 766,
-              "y": 28,
-              "text": "START",
+              "x": 440,
+              "y": 253,
+              "text": "什麼阻礙了協作？",
               "fontSize": 16,
-              "fill": "#203347"
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "af25674d-d85a-4012-8380-ba45c7272882",
-              "tag": "Text",
-              "x": 766,
-              "y": 65,
-              "text": "開始嘗試",
-              "fontSize": 30,
-              "fill": "#203347"
+              "id": "b10d90b3-cb9a-531b-b10e-1cc1a5a28455",
+              "tag": "Rect",
+              "x": 428,
+              "y": 299,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             },
             {
-              "id": "38cbf4c3-c819-4025-ae18-be1499e4c931",
-              "tag": "Text",
-              "x": 766,
-              "y": 135,
-              "text": "下次想試試什麼改變？",
-              "fontSize": 20,
-              "fill": "#203347"
-            },
-            {
-              "id": "8f915d36-928e-4b1a-956d-4d2310b11ada",
-              "tag": "Text",
-              "x": 766,
-              "y": 205,
-              "text": "觀察　[記錄具體事件]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "d28be654-6b94-4010-9a25-c0a269e2bd8c",
-              "tag": "Text",
-              "x": 766,
-              "y": 250,
-              "text": "影響　[補充事實]",
-              "fontSize": 18,
-              "fill": "#203347"
-            },
-            {
-              "id": "0deda852-c9ac-45b4-bd6b-ec237a245da1",
-              "tag": "Text",
-              "x": 766,
+              "id": "259f33f7-1baa-5cc7-9e83-8730c9561ba9",
+              "tag": "Rect",
+              "x": 415,
               "y": 330,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "33e2a1d7-b4d2-567f-a13a-e5f093557ee4",
+              "tag": "Rect",
+              "x": 426,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "923c0bd5-76b9-59c1-9d75-e828784f6cd9",
+              "tag": "Text",
+              "x": 440,
+              "y": 339,
+              "text": "觀察　[記錄具體事件]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "a825560a-786e-5d1b-868a-50e5ad40f4ea",
+              "tag": "Rect",
+              "x": 428,
+              "y": 385,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "612dbc22-5e0e-5e75-bb06-9e076b49fe70",
+              "tag": "Rect",
+              "x": 415,
+              "y": 416,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "a4685a55-2242-5ccd-8bbe-7e398ffea694",
+              "tag": "Rect",
+              "x": 426,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "732593f0-aa0c-5722-b071-0aae48eeaacf",
+              "tag": "Text",
+              "x": 440,
+              "y": 425,
+              "text": "影響　[補充事實]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "687a6ca0-6c5c-580a-961e-c6fa9d75adfa",
+              "tag": "Rect",
+              "x": 428,
+              "y": 471,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "1691e96c-e82d-50de-9321-6e0df276d58d",
+              "tag": "Rect",
+              "x": 415,
+              "y": 502,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "24c3a4f9-a6ee-5e6e-a9f4-27be964e615d",
+              "tag": "Rect",
+              "x": 426,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "e5262739-d804-5db2-9fdf-e520df3ee279",
+              "tag": "Text",
+              "x": 440,
+              "y": 511,
               "text": "行動　[負責人與日期]",
-              "fontSize": 18,
-              "fill": "#203347"
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "918daf80-9e3e-5e33-915e-8be452cd4299",
+              "tag": "Rect",
+              "x": 428,
+              "y": 557,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "23380d0b-c5c2-57b3-b7c1-da5c105d11b1",
+              "tag": "Rect",
+              "x": 712,
+              "y": 164,
+              "width": 294,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
+            },
+            {
+              "id": "54726c85-d7ed-577e-8199-10d5e9172ac4",
+              "tag": "Rect",
+              "x": 712,
+              "y": 164,
+              "width": 294,
+              "height": 67,
+              "fill": "#DFF4EA",
+              "cornerRadius": 12
+            },
+            {
+              "id": "a0dfc8ca-c95b-54b2-9568-088b0ec04d32",
+              "tag": "Rect",
+              "x": 727,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "6e876b42-ac9f-559c-9690-a3e2decbaa41",
+              "tag": "Text",
+              "x": 726,
+              "y": 192,
+              "text": "開始嘗試",
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#0A725D"
+            },
+            {
+              "id": "49bca1fd-544b-5214-8fb0-df4c3a24c96f",
+              "tag": "Rect",
+              "x": 723,
+              "y": 244,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "6e259021-3f43-53cd-9d62-41c725b2501a",
+              "tag": "Rect",
+              "x": 734,
+              "y": 259,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "7b7ad186-e4ce-5243-9f3f-7c0fa577070d",
+              "tag": "Text",
+              "x": 748,
+              "y": 253,
+              "text": "下次想試試什麼改變？",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "7bf00ec0-645b-5eb0-b70f-c4b3fb6d80c0",
+              "tag": "Rect",
+              "x": 736,
+              "y": 299,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "051af76a-5f6d-587c-9eb6-be4026de99f0",
+              "tag": "Rect",
+              "x": 723,
+              "y": 330,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "08be0c49-b8a5-5ed8-a9bb-dc4aa0b33a01",
+              "tag": "Rect",
+              "x": 734,
+              "y": 345,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "e20721d1-1441-556c-9a54-3c8d2ce4dbe3",
+              "tag": "Text",
+              "x": 748,
+              "y": 339,
+              "text": "觀察　[記錄具體事件]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "12529f70-7c3e-580b-a621-925769022fac",
+              "tag": "Rect",
+              "x": 736,
+              "y": 385,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "8c143729-297d-5b54-a9b6-4fbe2e4da9ba",
+              "tag": "Rect",
+              "x": 723,
+              "y": 416,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "aa0423f6-4e32-56c0-a01e-eef4f19320ac",
+              "tag": "Rect",
+              "x": 734,
+              "y": 431,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "e1c96578-8d0f-5c94-806b-98d876fd5f8e",
+              "tag": "Text",
+              "x": 748,
+              "y": 425,
+              "text": "影響　[補充事實]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "b52b7b2b-4b95-5890-9a44-4bfdc53873e8",
+              "tag": "Rect",
+              "x": 736,
+              "y": 471,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
+            },
+            {
+              "id": "0154805d-a972-58c9-9fdb-a4169d5f7c74",
+              "tag": "Rect",
+              "x": 723,
+              "y": 502,
+              "width": 272,
+              "height": 77,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8
+            },
+            {
+              "id": "e1c9e1c5-6672-5dda-bf1c-0c5fed4be944",
+              "tag": "Rect",
+              "x": 734,
+              "y": 517,
+              "width": 6,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "0692a835-add6-5f94-bda1-b8353e8b1a48",
+              "tag": "Text",
+              "x": 748,
+              "y": 511,
+              "text": "行動　[負責人與日期]",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0D393C"
+            },
+            {
+              "id": "f28b47e1-1024-5917-8d34-ab7315c05729",
+              "tag": "Rect",
+              "x": 736,
+              "y": 557,
+              "width": 244,
+              "height": 1,
+              "fill": "#DDE4F1",
+              "cornerRadius": 0
             }
           ]
         }

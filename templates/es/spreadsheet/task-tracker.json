@@ -3,7 +3,7 @@
   "templates": [
     {
       "id": "c79722e2-9dd0-49f2-9d82-ca6b22da27e6",
-      "edition": 1,
+      "edition": 2,
       "format": "spreadsheet",
       "title": "Control de tareas",
       "category": "Gestión de proyectos",
@@ -14,35 +14,185 @@
         "appVersion": "0.25.1",
         "locale": "esES",
         "styles": {
-          "header": {
-            "bl": 1,
+          "hero": {
             "bg": {
-              "rgb": "#17435C"
+              "rgb": "#16345C"
             },
             "cl": {
               "rgb": "#FFFFFF"
+            },
+            "fs": 19,
+            "bl": 1,
+            "vt": 2,
+            "ht": 1,
+            "pd": {
+              "l": 10,
+              "r": 10,
+              "t": 4,
+              "b": 4
             }
           },
-          "result": {
+          "caption": {
             "bg": {
-              "rgb": "#E2F4EF"
+              "rgb": "#DFEBFF"
             },
             "cl": {
-              "rgb": "#175C4A"
+              "rgb": "#16345C"
+            },
+            "fs": 11,
+            "bl": 0,
+            "vt": 2,
+            "ht": 1,
+            "pd": {
+              "l": 10,
+              "r": 10,
+              "t": 4,
+              "b": 4
+            },
+            "tb": 3
+          },
+          "header": {
+            "bg": {
+              "rgb": "#265CDE"
+            },
+            "cl": {
+              "rgb": "#FFFFFF"
+            },
+            "fs": 12,
+            "bl": 1,
+            "vt": 2,
+            "ht": 1,
+            "pd": {
+              "l": 10,
+              "r": 10,
+              "t": 4,
+              "b": 4
+            }
+          },
+          "row": {
+            "bg": {
+              "rgb": "#FFFFFF"
+            },
+            "cl": {
+              "rgb": "#16345C"
+            },
+            "fs": 12,
+            "bl": 0,
+            "vt": 2,
+            "ht": 1,
+            "pd": {
+              "l": 10,
+              "r": 10,
+              "t": 4,
+              "b": 4
+            }
+          },
+          "odd": {
+            "bg": {
+              "rgb": "#F5F8FC"
+            },
+            "cl": {
+              "rgb": "#16345C"
+            },
+            "fs": 12,
+            "bl": 0,
+            "vt": 2,
+            "ht": 1,
+            "pd": {
+              "l": 10,
+              "r": 10,
+              "t": 4,
+              "b": 4
+            }
+          },
+          "calc": {
+            "bg": {
+              "rgb": "#DFEBFF"
+            },
+            "cl": {
+              "rgb": "#265CDE"
+            },
+            "fs": 12,
+            "bl": 1,
+            "vt": 2,
+            "ht": 3,
+            "pd": {
+              "l": 10,
+              "r": 10,
+              "t": 4,
+              "b": 4
             }
           },
           "total": {
-            "bl": 1,
             "bg": {
-              "rgb": "#DCEAF6"
+              "rgb": "#16345C"
             },
             "cl": {
-              "rgb": "#183D56"
+              "rgb": "#FFFFFF"
+            },
+            "fs": 13,
+            "bl": 1,
+            "vt": 2,
+            "ht": 3,
+            "pd": {
+              "l": 10,
+              "r": 10,
+              "t": 4,
+              "b": 4
+            }
+          },
+          "label": {
+            "bg": {
+              "rgb": "#16345C"
+            },
+            "cl": {
+              "rgb": "#FFFFFF"
+            },
+            "fs": 13,
+            "bl": 1,
+            "vt": 2,
+            "ht": 1,
+            "pd": {
+              "l": 10,
+              "r": 10,
+              "t": 4,
+              "b": 4
+            }
+          },
+          "num": {
+            "bg": {
+              "rgb": "#FFFFFF"
+            },
+            "cl": {
+              "rgb": "#16345C"
+            },
+            "fs": 12,
+            "bl": 0,
+            "vt": 2,
+            "ht": 3,
+            "pd": {
+              "l": 10,
+              "r": 10,
+              "t": 4,
+              "b": 4
             }
           },
           "alt": {
             "bg": {
-              "rgb": "#F3F6FA"
+              "rgb": "#F5F8FC"
+            },
+            "cl": {
+              "rgb": "#16345C"
+            },
+            "fs": 12,
+            "bl": 0,
+            "vt": 2,
+            "ht": 3,
+            "pd": {
+              "l": 10,
+              "r": 10,
+              "t": 4,
+              "b": 4
             }
           }
         },
@@ -56,9 +206,23 @@
             "rowCount": 1000,
             "columnCount": 100,
             "defaultColumnWidth": 130,
-            "defaultRowHeight": 32,
+            "defaultRowHeight": 39,
             "cellData": {
               "0": {
+                "0": {
+                  "t": 1,
+                  "v": "  Control de tareas",
+                  "s": "hero"
+                }
+              },
+              "1": {
+                "0": {
+                  "t": 1,
+                  "v": "   Controla responsables, plazos y horas restantes.",
+                  "s": "caption"
+                }
+              },
+              "3": {
                 "0": {
                   "v": "Tarea",
                   "t": 1,
@@ -95,58 +259,64 @@
                   "s": "header"
                 }
               },
-              "1": {
+              "4": {
                 "0": {
                   "v": "Diseño",
-                  "t": 1
+                  "t": 1,
+                  "s": "row"
                 },
                 "1": {
                   "v": "A",
-                  "t": 1
+                  "t": 1,
+                  "s": "row"
                 },
                 "2": {
                   "v": "2026-04-01",
-                  "t": 1
+                  "t": 1,
+                  "s": "row"
                 },
                 "3": {
                   "v": "Finalizado",
-                  "t": 1
+                  "t": 1,
+                  "s": "row"
                 },
                 "4": {
                   "v": 8,
-                  "t": 2
+                  "t": 2,
+                  "s": "num"
                 },
                 "5": {
                   "v": 9,
-                  "t": 2
+                  "t": 2,
+                  "s": "num"
                 },
                 "6": {
                   "t": 2,
                   "v": 0,
-                  "f": "=MAX(0,E2-F2)",
-                  "s": "result"
+                  "f": "=MAX(0,E5-F5)",
+                  "s": "calc"
                 }
               },
-              "2": {
+              "5": {
                 "0": {
                   "v": "Desarrollo",
                   "t": 1,
-                  "s": "alt"
+                  "s": "odd"
                 },
                 "1": {
                   "v": "B",
                   "t": 1,
-                  "s": "alt"
+                  "s": "odd"
                 },
                 "2": {
                   "v": "2026-04-02",
                   "t": 1,
-                  "s": "alt"
+                  "s": "odd"
                 },
                 "3": {
                   "v": "En curso",
                   "t": 1,
-                  "s": "alt"
+                  "s": "odd"
                 },
                 "4": {
                   "v": 24,
@@ -161,62 +331,68 @@
                 "6": {
                   "t": 2,
                   "v": 8,
-                  "f": "=MAX(0,E3-F3)",
-                  "s": "result"
+                  "f": "=MAX(0,E6-F6)",
+                  "s": "calc"
                 }
               },
-              "3": {
+              "6": {
                 "0": {
                   "v": "Pruebas",
-                  "t": 1
+                  "t": 1,
+                  "s": "row"
                 },
                 "1": {
                   "v": "B",
-                  "t": 1
+                  "t": 1,
+                  "s": "row"
                 },
                 "2": {
                   "v": "2026-04-03",
-                  "t": 1
+                  "t": 1,
+                  "s": "row"
                 },
                 "3": {
                   "v": "En curso",
-                  "t": 1
+                  "t": 1,
+                  "s": "row"
                 },
                 "4": {
                   "v": 8,
-                  "t": 2
+                  "t": 2,
+                  "s": "num"
                 },
                 "5": {
                   "v": 2,
-                  "t": 2
+                  "t": 2,
+                  "s": "num"
                 },
                 "6": {
                   "t": 2,
                   "v": 6,
-                  "f": "=MAX(0,E4-F4)",
-                  "s": "result"
+                  "f": "=MAX(0,E7-F7)",
+                  "s": "calc"
                 }
               },
-              "4": {
+              "7": {
                 "0": {
                   "v": "Lanzamiento",
                   "t": 1,
-                  "s": "alt"
+                  "s": "odd"
                 },
                 "1": {
                   "v": "A",
                   "t": 1,
-                  "s": "alt"
+                  "s": "odd"
                 },
                 "2": {
                   "v": "2026-04-04",
                   "t": 1,
-                  "s": "alt"
+                  "s": "odd"
                 },
                 "3": {
                   "v": "Por hacer",
                   "t": 1,
-                  "s": "alt"
+                  "s": "odd"
                 },
                 "4": {
                   "v": 4,
@@ -231,59 +407,103 @@
                 "6": {
                   "t": 2,
                   "v": 4,
-                  "f": "=MAX(0,E5-F5)",
-                  "s": "result"
+                  "f": "=MAX(0,E8-F8)",
+                  "s": "calc"
                 }
               },
-              "5": {
+              "8": {
                 "0": {
                   "v": "Total",
                   "t": 1,
-                  "s": "total"
+                  "s": "label"
                 },
                 "4": {
                   "t": 2,
                   "v": 44,
                   "s": "total",
-                  "f": "=SUM(E2:E5)"
+                  "f": "=SUM(E5:E8)"
                 },
                 "5": {
                   "t": 2,
                   "v": 27,
                   "s": "total",
-                  "f": "=SUM(F2:F5)"
+                  "f": "=SUM(F5:F8)"
                 },
                 "6": {
                   "t": 2,
                   "v": 18,
                   "s": "total",
-                  "f": "=SUM(G2:G5)"
+                  "f": "=SUM(G5:G8)"
+                },
+                "1": {
+                  "t": 1,
+                  "v": "",
+                  "s": "total"
+                },
+                "2": {
+                  "t": 1,
+                  "v": "",
+                  "s": "total"
+                },
+                "3": {
+                  "t": 1,
+                  "v": "",
+                  "s": "total"
                 }
               }
             },
             "columnData": {
               "0": {
-                "w": 126
+                "w": 140
               },
               "1": {
-                "w": 126
+                "w": 140
               },
               "2": {
-                "w": 135
+                "w": 149
               },
               "3": {
-                "w": 117
+                "w": 130
               },
               "4": {
-                "w": 162
+                "w": 178
               },
               "5": {
-                "w": 135
+                "w": 149
               },
               "6": {
-                "w": 162
+                "w": 178
               }
-            }
+            },
+            "showGridlines": 0,
+            "rowData": {
+              "0": {
+                "h": 60
+              },
+              "1": {
+                "h": 46
+              },
+              "2": {
+                "h": 12
+              },
+              "3": {
+                "h": 40
+              }
+            },
+            "mergeData": [
+              {
+                "startRow": 0,
+                "endRow": 0,
+                "startColumn": 0,
+                "endColumn": 6
+              },
+              {
+                "startRow": 1,
+                "endRow": 1,
+                "startColumn": 0,
+                "endColumn": 6
+              }
+            ]
           }
         }
       }

@@ -3,185 +3,475 @@
   "templates": [
     {
       "id": "926e56d9-28ff-412b-9367-5ad793cbc4f0",
-      "edition": 1,
+      "edition": 2,
       "format": "rich_text",
       "title": "工作日报",
       "category": "工作汇报",
       "summary": "今天交付了什么，明天最先解决什么？",
       "content": [
         {
-          "id": "0a2d154f-abeb-4275-b1bc-ca75107ef122",
           "type": "paragraph",
+          "id": "45095295-02fa-554f-af15-d419b63ba965",
+          "children": [
+            {
+              "text": "  工作汇报  ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 13
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "44e04a91-c21b-53bc-81b8-87c5f1f8397b",
           "children": [
             {
               "text": "工作日报",
+              "color": "#362355",
               "bold": true
             }
-          ]
+          ],
+          "title": "h1"
         },
         {
-          "id": "0beaecbf-0aee-4ce4-ad50-9d0b530dd25c",
-          "type": "paragraph",
+          "type": "table",
+          "id": "c80d8a73-9bd5-57dc-8505-ef7fc6b69eb1",
           "children": [
             {
-              "text": "[日期]    ·    [姓名]    ·    [部门]"
+              "id": "b49a23e7-8ffa-57b8-b24e-3a009adb8c52",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "64a3d92b-e0e5-5b15-87f8-283a77cb74d5",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "bb848ada-9462-5b16-8928-3b598ad63d82",
+                      "children": [
+                        {
+                          "text": "日期",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "fb5607ae-7ac6-500d-a858-f4236b5c5cb5",
+                  "rowId": "b49a23e7-8ffa-57b8-b24e-3a009adb8c52",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "061e06f1-78b4-5c03-8f3b-e74aee9b4c18",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "51b35cc7-0d46-5713-9dcb-f511cfc2db33",
+                      "children": [
+                        {
+                          "text": "姓名",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "cec6fbd5-f4c3-5387-89ea-5c091236a873",
+                  "rowId": "b49a23e7-8ffa-57b8-b24e-3a009adb8c52",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "ca4024dc-3c03-5714-b3f4-fd98bd0d4ddc",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "46240dbe-7691-5f5d-aa38-e557461b41d0",
+                      "children": [
+                        {
+                          "text": "部门",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "b9661958-c096-5f48-a9ac-92f7b138c5d8",
+                  "rowId": "b49a23e7-8ffa-57b8-b24e-3a009adb8c52",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "77b96b17-a296-5ffe-bc42-e48d9233f90c",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "c38b3f37-f185-5f8c-8fef-e71bd55fde36",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "b36fa71e-1d01-59b3-9e42-e84ea592b758",
+                      "children": [
+                        {
+                          "text": "04 / 15",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "fb5607ae-7ac6-500d-a858-f4236b5c5cb5",
+                  "rowId": "77b96b17-a296-5ffe-bc42-e48d9233f90c",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "618eb4c0-a325-590d-897e-13d15633d5d0",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "182c4c95-e235-5a46-991c-e60173fc0d2f",
+                      "children": [
+                        {
+                          "text": "[A]",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "cec6fbd5-f4c3-5387-89ea-5c091236a873",
+                  "rowId": "77b96b17-a296-5ffe-bc42-e48d9233f90c",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "da5390db-6d26-5fc3-8d70-5015c373e239",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "6e7b6645-666c-5ea3-8bbf-38087368d586",
+                      "children": [
+                        {
+                          "text": "设计",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "b9661958-c096-5f48-a9ac-92f7b138c5d8",
+                  "rowId": "77b96b17-a296-5ffe-bc42-e48d9233f90c",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "fb5607ae-7ac6-500d-a858-f4236b5c5cb5",
+              "width": 200
+            },
+            {
+              "id": "cec6fbd5-f4c3-5387-89ea-5c091236a873",
+              "width": 200
+            },
+            {
+              "id": "b9661958-c096-5f48-a9ac-92f7b138c5d8",
+              "width": 200
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "c96e80a4-75c0-5d17-b5ac-94aae3b82cdd",
+          "children": [
+            {
+              "text": " 01 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  今日重点",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "041e8596-19a8-5a39-ac1c-c23f70779040",
+          "children": [
+            {
+              "text": " 具体事例 ",
+              "bold": true,
+              "backgroundColor": "#EEE8FF",
+              "color": "#6944C2",
+              "fontSize": 14
+            },
+            {
+              "text": "   完成 12 个页面的校对，修正 3 处失效链接。",
+              "color": "#40526D",
+              "fontSize": 15
             }
           ]
         },
         {
-          "id": "cd43c031-6393-4fbb-8dc0-e91fae1bcdb9",
           "type": "paragraph",
+          "id": "75b8f364-6d26-5876-a35e-a18747da6903",
           "children": [
             {
-              "text": "01   今日重点",
-              "bold": true
+              "text": "任务   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "ad4c44f7-2053-46ac-8d0b-7f3176702d3b",
           "type": "paragraph",
+          "id": "4b58bb63-d1a4-5ae1-b0bc-65162fba06c0",
           "children": [
             {
-              "text": "具体事例  ·  完成 12 个页面的校对，修正 3 处失效链接。"
+              "text": "实际成果   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "977d7b39-d5bd-4df3-a90d-c2b4de5e7574",
           "type": "paragraph",
+          "id": "d38e3f52-3b52-5f7a-810d-80ccf42d68ef",
           "children": [
             {
-              "text": "•  [任务]"
+              "text": "数据或实例   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "2bed652d-1d4f-47e3-bef8-3ed4e1749359",
           "type": "paragraph",
+          "id": "0f880695-795d-555b-acb6-68c1768c41b1",
           "children": [
             {
-              "text": "•  [实际成果]"
+              "text": " 02 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  进行中",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "a8baa355-dd9d-5145-85ac-123ac80aa60f",
+          "children": [
+            {
+              "text": "任务   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "ccb57d8e-fea3-43d7-a5ba-9646ce200e9e",
           "type": "paragraph",
+          "id": "072d99d5-9742-56fe-a542-ab40013b5554",
           "children": [
             {
-              "text": "•  [数据或实例]"
+              "text": "进度   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "843d748a-be19-4ff2-af12-ffa69eb26210",
           "type": "paragraph",
+          "id": "b2d43f93-50ff-5357-bc81-7e557e3aaedc",
           "children": [
             {
-              "text": "02   进行中",
-              "bold": true
+              "text": "下一步   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "1fbcb327-e3ea-4e24-a908-cf63ee291370",
           "type": "paragraph",
+          "id": "48b512c6-a469-5291-9d37-8da6a4cde440",
           "children": [
             {
-              "text": "•  [任务]"
+              "text": " 03 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  阻碍",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "effd8259-1efb-5cc0-8013-8849fee15737",
+          "children": [
+            {
+              "text": "问题   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "548f43fe-de66-4055-a56c-45152330304f",
           "type": "paragraph",
+          "id": "be5e1366-c6e0-59e0-83dd-4f1ac3392c2c",
           "children": [
             {
-              "text": "•  [进度]"
+              "text": "影响范围   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "9e044215-6376-4f4f-9ae9-22ba3286fda3",
           "type": "paragraph",
+          "id": "b812d4a0-a28c-53b8-a1b5-ca7da8cd9eb8",
           "children": [
             {
-              "text": "•  [下一步]"
+              "text": "所需支持   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "da2d2ade-151f-4f7f-983c-dd29bd908ff2",
           "type": "paragraph",
+          "id": "01bd3fed-6bbe-52b7-9da9-3ab1863a7847",
           "children": [
             {
-              "text": "03   阻碍",
-              "bold": true
+              "text": " 04 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  明日计划",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "f2856c19-c946-56a2-9351-38167f670eea",
+          "children": [
+            {
+              "text": "优先级   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "4c042ef7-0c2a-4b14-b346-948ccba6b064",
           "type": "paragraph",
+          "id": "394c7bc1-d86b-5648-a5dd-590eea45ca2b",
           "children": [
             {
-              "text": "•  [问题]"
+              "text": "具体行动   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "18102529-0dbd-4692-928a-56ea9384fc22",
           "type": "paragraph",
+          "id": "2aaf8166-258c-5cd2-96b7-00935c7ab599",
           "children": [
             {
-              "text": "•  [影响范围]"
-            }
-          ]
-        },
-        {
-          "id": "88268a2d-2000-466d-9236-fae48e5482f8",
-          "type": "paragraph",
-          "children": [
+              "text": "截止日期   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
             {
-              "text": "•  [所需支持]"
-            }
-          ]
-        },
-        {
-          "id": "081c96f6-1258-4add-b394-0c847839da47",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "04   明日计划",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "64be6853-42d1-453b-bc7e-b0aac9606acd",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [优先级]"
-            }
-          ]
-        },
-        {
-          "id": "2759c9ad-762b-4d2e-bc18-139c812116c6",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [具体行动]"
-            }
-          ]
-        },
-        {
-          "id": "9e542509-1b20-4066-a54b-51608d6f2e5e",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [截止日期]"
+              "text": "04 / 30",
+              "color": "#43546D"
             }
           ]
         }

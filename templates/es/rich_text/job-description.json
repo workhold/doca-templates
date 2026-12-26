@@ -3,195 +3,824 @@
   "templates": [
     {
       "id": "e383d226-52ad-487f-a88f-9792b4dea6c5",
-      "edition": 1,
+      "edition": 2,
       "format": "rich_text",
       "title": "Descripción de puesto",
       "category": "Personal y selección",
       "summary": "¿Qué debe entregar primero la persona contratada?",
       "content": [
         {
-          "id": "a0aa7a6d-b42c-4393-bb33-b3ac927c48db",
           "type": "paragraph",
+          "id": "0634aadd-9c46-59ad-abf8-b82ea3e5a5b2",
+          "children": [
+            {
+              "text": "  Personal y selección  ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 13
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "90b0dbf1-308f-5a7b-8c27-e34f508a7e6f",
           "children": [
             {
               "text": "Descripción de puesto",
+              "color": "#362355",
               "bold": true
             }
-          ]
+          ],
+          "title": "h1"
         },
         {
-          "id": "d55d8b1c-7451-46f3-b8cc-86376a743241",
-          "type": "paragraph",
+          "type": "table",
+          "id": "9789fa4c-a8a7-5bac-bcf6-ee540ed40328",
           "children": [
             {
-              "text": "[Puesto]    ·    [Departamento]    ·    [Lugar de trabajo]"
+              "id": "8fd40f06-e6dd-593b-95e1-adc83d643455",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "8f27520a-a198-54e2-a200-ffea4197169a",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "0015ac38-04be-5f35-9bf5-bf49da0a8cda",
+                      "children": [
+                        {
+                          "text": "Puesto",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "3c6479ac-feae-5209-9565-fbf41a8de194",
+                  "rowId": "8fd40f06-e6dd-593b-95e1-adc83d643455",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "4aafa9d2-6c91-52a3-aba1-53164b2fb9bf",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "6622aa40-6970-5683-a0f2-8c1de730dc3a",
+                      "children": [
+                        {
+                          "text": "Departamento",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "349a6163-c44d-53bd-9455-dd63c92bfe35",
+                  "rowId": "8fd40f06-e6dd-593b-95e1-adc83d643455",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "a14826fc-d1d0-5608-b666-6a2b1d383192",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "e0a6ef97-7306-5b98-809d-0459dfb68718",
+                      "children": [
+                        {
+                          "text": "Lugar de trabajo",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "8b2e0b71-0ca6-5743-892f-27edb9e9dba2",
+                  "rowId": "8fd40f06-e6dd-593b-95e1-adc83d643455",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "fd8d4862-b89a-5003-a4e2-d5550ecfc385",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "027df073-3e29-5dba-9c12-a9437f304cad",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "b8d8d049-d1ff-5372-86ad-2511aa82a78d",
+                      "children": [
+                        {
+                          "text": "Diseño",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "3c6479ac-feae-5209-9565-fbf41a8de194",
+                  "rowId": "fd8d4862-b89a-5003-a4e2-d5550ecfc385",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "2c048a0e-f97f-5c96-8e78-d76529278356",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "ecdf17c2-a132-581f-ac05-09b1e9a17341",
+                      "children": [
+                        {
+                          "text": "Diseño",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "349a6163-c44d-53bd-9455-dd63c92bfe35",
+                  "rowId": "fd8d4862-b89a-5003-a4e2-d5550ecfc385",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "3c686b18-4a4f-5ea5-86cc-e105e6c8762f",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "550d8c9d-773b-5c81-ae21-9c65ae8af8ee",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "8b2e0b71-0ca6-5743-892f-27edb9e9dba2",
+                  "rowId": "fd8d4862-b89a-5003-a4e2-d5550ecfc385",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "3c6479ac-feae-5209-9565-fbf41a8de194",
+              "width": 200
+            },
+            {
+              "id": "349a6163-c44d-53bd-9455-dd63c92bfe35",
+              "width": 200
+            },
+            {
+              "id": "8b2e0b71-0ca6-5743-892f-27edb9e9dba2",
+              "width": 200
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "10a75a40-112f-5d57-8e73-bdf10605cf26",
+          "children": [
+            {
+              "text": " 01 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  Objetivo",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "d12d5e21-3ddc-5a4e-b716-0e5974d2c168",
+          "children": [
+            {
+              "text": " Ejemplo ",
+              "bold": true,
+              "backgroundColor": "#EEE8FF",
+              "color": "#6944C2",
+              "fontSize": 14
+            },
+            {
+              "text": "   Realizar una entrevista y entregar una lista de problemas el primer mes.",
+              "color": "#40526D",
+              "fontSize": 15
             }
           ]
         },
         {
-          "id": "ecb4ba63-d866-4e53-8867-6160b1d2724d",
           "type": "paragraph",
+          "id": "67fcce7e-92b4-5105-8a86-4c358874a64e",
           "children": [
             {
-              "text": "01   Objetivo",
-              "bold": true
+              "text": "Usuarios objetivo   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "468df0e1-fe91-4931-b575-567ffc96b4d1",
           "type": "paragraph",
+          "id": "cd779f8f-88b2-5836-8151-09a5d92a3fde",
           "children": [
             {
-              "text": "Ejemplo  ·  Realizar una entrevista y entregar una lista de problemas el primer mes."
+              "text": "Problema   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "a846234f-a826-4ca9-abe7-bdea935b9689",
           "type": "paragraph",
+          "id": "6a087c69-f404-595f-a149-1a7a27111526",
           "children": [
             {
-              "text": "•  [Usuarios objetivo]"
+              "text": " 02 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  Responsabilidades",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "table",
+          "id": "d9f1cce7-735f-5f06-b4a0-d077bfc1fac5",
+          "children": [
+            {
+              "id": "85230863-e3dd-50a0-9a80-8a3a11d5b868",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "ccc052cc-87ae-5a1b-b159-88eda7e3159e",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "ce40ccfd-b66d-56af-b67a-b48d968c191f",
+                      "children": [
+                        {
+                          "text": "Tarea",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "798ca854-8fb5-5176-871f-a75b605b939e",
+                  "rowId": "85230863-e3dd-50a0-9a80-8a3a11d5b868",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "3ffbe696-670a-5d57-86b4-1c24aaae684b",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "28976759-f0d7-568b-8190-498ff67e48f0",
+                      "children": [
+                        {
+                          "text": "Entregable",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "e466559e-f0e6-5871-9205-f410fb88164f",
+                  "rowId": "85230863-e3dd-50a0-9a80-8a3a11d5b868",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "8594862c-4c84-50f7-9d32-96acc1b190ab",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "3150e1c8-3fcf-5fdb-8ac5-2e08b539cb34",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "e904edfa-d657-5c10-8d1b-3e1478db5bf0",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "798ca854-8fb5-5176-871f-a75b605b939e",
+                  "rowId": "8594862c-4c84-50f7-9d32-96acc1b190ab",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "7bd8c77c-5699-5cd2-b3c0-c613d5812573",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "a14b4106-08e1-5799-8c0e-074a32255d5a",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "e466559e-f0e6-5871-9205-f410fb88164f",
+                  "rowId": "8594862c-4c84-50f7-9d32-96acc1b190ab",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "798ca854-8fb5-5176-871f-a75b605b939e",
+              "width": 300
+            },
+            {
+              "id": "e466559e-f0e6-5871-9205-f410fb88164f",
+              "width": 300
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "b462b417-955b-5fd7-a6fa-935528e6355f",
+          "children": [
+            {
+              "text": "Persona de contacto   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "[B]",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "d60348a0-f8b7-45cc-94c6-081ebb383cb3",
           "type": "paragraph",
+          "id": "ab6ecd65-6ee1-54bb-bb67-774b233dac0e",
           "children": [
             {
-              "text": "•  [Problema]"
+              "text": "Criterios de aceptación   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "5c2c95d0-94ed-4c58-bb07-3137b0dd7255",
           "type": "paragraph",
+          "id": "28f07681-7c43-5701-974b-6408576ececa",
           "children": [
             {
-              "text": "02   Responsabilidades",
-              "bold": true
+              "text": " 03 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  Requisitos",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "table",
+          "id": "99c7ff04-dfb1-5e09-a5a8-6ca754850e2c",
+          "children": [
+            {
+              "id": "5dbf0aa5-ad13-5cb2-9679-a34502ae73f7",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "37e4b80d-d3fb-513e-a88d-38d11cf3cdcc",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "e9b66c51-94ab-5bd9-9987-24d8cbce7598",
+                      "children": [
+                        {
+                          "text": "Habilidades",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "5cd9509a-f33c-54c7-9a4b-e5a3c1f93bde",
+                  "rowId": "5dbf0aa5-ad13-5cb2-9679-a34502ae73f7",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "14e41c00-44c7-5b98-ba1c-33ed3ec2e714",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "99ea1f61-8db1-51b7-b01c-e068cd1868f1",
+                      "children": [
+                        {
+                          "text": "Nivel",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "e1a3175b-2362-5bc4-b3be-b37306539912",
+                  "rowId": "5dbf0aa5-ad13-5cb2-9679-a34502ae73f7",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "7da8223f-c38e-5199-8941-25a5551c965e",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "e49e53f2-6af2-53e2-b4ba-8aafa7afc02d",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "ef96b5a6-4589-585a-b5ed-f0128fe91ccd",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "5cd9509a-f33c-54c7-9a4b-e5a3c1f93bde",
+                  "rowId": "7da8223f-c38e-5199-8941-25a5551c965e",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "bc439f0b-7eac-5246-bab9-01ed47e77086",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "a713eccb-e8ef-5b5f-ae74-c2360aaebe3a",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "e1a3175b-2362-5bc4-b3be-b37306539912",
+                  "rowId": "7da8223f-c38e-5199-8941-25a5551c965e",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "5cd9509a-f33c-54c7-9a4b-e5a3c1f93bde",
+              "width": 300
+            },
+            {
+              "id": "e1a3175b-2362-5bc4-b3be-b37306539912",
+              "width": 300
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "dad29ba3-ed7c-5848-bfab-a7efff69d55e",
+          "children": [
+            {
+              "text": ""
             }
           ]
         },
         {
-          "id": "661f50ad-9e11-4ce2-973e-81778e70f05a",
-          "type": "paragraph",
+          "type": "table",
+          "id": "12d690b6-fabb-5798-b093-0376c9fc3838",
           "children": [
             {
-              "text": "•  [Tarea]     [Entregable]"
+              "id": "c20c7de6-8da6-5bec-8404-9ea8ee7593fa",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "dcf9cedd-2beb-51a0-80e6-a2ae823a143b",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "21ca99b3-0008-5537-ae28-d45299d6f2f9",
+                      "children": [
+                        {
+                          "text": "Experiencia laboral",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "e568f254-9b15-54fd-ac87-c34aa00a11f7",
+                  "rowId": "c20c7de6-8da6-5bec-8404-9ea8ee7593fa",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "00e42632-2e86-5d09-84b8-3febe0e32168",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "140e0890-ef7b-5ded-a621-3ae01994f65c",
+                      "children": [
+                        {
+                          "text": "Ejemplo",
+                          "color": "#362355",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "96b59a8e-eb78-57c5-9b1e-062b4d0c233c",
+                  "rowId": "c20c7de6-8da6-5bec-8404-9ea8ee7593fa",
+                  "backgroundColor": "#EEE8FF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "7895e86a-0716-580c-afe3-f59834f3be97",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "e675f116-f144-5b98-b31b-207b15024114",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "63d85f83-8ecc-55eb-b66b-0c05b1f324c4",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "e568f254-9b15-54fd-ac87-c34aa00a11f7",
+                  "rowId": "7895e86a-0716-580c-afe3-f59834f3be97",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "26f7cb36-95a5-5d63-b3ec-ccc35c35fde6",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "df010e8f-ecab-5e23-99b8-2a48dbf0c6b5",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "96b59a8e-eb78-57c5-9b1e-062b4d0c233c",
+                  "rowId": "7895e86a-0716-580c-afe3-f59834f3be97",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "e568f254-9b15-54fd-ac87-c34aa00a11f7",
+              "width": 300
+            },
+            {
+              "id": "96b59a8e-eb78-57c5-9b1e-062b4d0c233c",
+              "width": 300
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "5d442456-36ad-5df2-ab33-79c044bfbef2",
+          "children": [
+            {
+              "text": ""
             }
           ]
         },
         {
-          "id": "78e588e8-6a1a-4a6d-8caf-21348f61939b",
           "type": "paragraph",
+          "id": "3d46c148-4e87-588e-880a-34a956f2a947",
           "children": [
             {
-              "text": "•  [Persona de contacto]"
+              "text": " 04 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  Méritos",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "0a5597ca-5f62-5acf-a322-f293d54d419b",
+          "children": [
+            {
+              "text": "Habilidades   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "eb4437a5-43ed-4f79-83ea-f23c3d086f68",
           "type": "paragraph",
+          "id": "cf85c5ba-d385-5d37-87b6-abe72209cc76",
           "children": [
             {
-              "text": "•  [Criterios de aceptación]"
+              "text": "Portafolio   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "b5d71367-c1b1-42c0-829e-95a97f9f806f",
           "type": "paragraph",
+          "id": "1ab880c9-2a04-52a6-91a8-2ca4fe39e750",
           "children": [
             {
-              "text": "03   Requisitos",
-              "bold": true
+              "text": " 05 ",
+              "color": "#6944C2",
+              "backgroundColor": "#EEE8FF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  Cómo postularse",
+              "bold": true,
+              "color": "#362355"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "79a5149b-ecd9-5aa9-a41b-c8b71cada412",
+          "children": [
+            {
+              "text": "Materiales   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "c2846640-27e1-4435-9d16-d1058f1266c4",
           "type": "paragraph",
+          "id": "af80463d-aaa3-5ed0-82a4-cc6e7d4ee0fb",
           "children": [
             {
-              "text": "•  [Habilidades]     [Nivel]"
+              "text": "Correo   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "74d61a92-21b5-4da6-a4ba-c60a7a917e36",
           "type": "paragraph",
+          "id": "ebbcb43e-5cf0-5707-b8f3-b69e3baa25a5",
           "children": [
             {
-              "text": "•  [Experiencia laboral]     [Ejemplo]"
-            }
-          ]
-        },
-        {
-          "id": "9bdcaf22-93bd-42c2-abf9-54eda713eca8",
-          "type": "paragraph",
-          "children": [
+              "text": "Fecha límite   ",
+              "bold": true,
+              "color": "#6944C2"
+            },
             {
-              "text": "04   Méritos",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "12583127-1197-436d-80c7-41f2ba8c9bea",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [Habilidades]"
-            }
-          ]
-        },
-        {
-          "id": "6d337677-c3ed-4817-a5c4-433c4bd34b0f",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [Portafolio]"
-            }
-          ]
-        },
-        {
-          "id": "1942a987-6753-4074-8860-88d117153719",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "05   Cómo postularse",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "bd3d494d-3334-4c03-86cd-d2a080802cf3",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [Materiales]"
-            }
-          ]
-        },
-        {
-          "id": "ec572762-99d3-4c53-aa74-bf7f3783c39e",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [Correo]"
-            }
-          ]
-        },
-        {
-          "id": "0dfbadc8-9934-4a19-bdd2-b4a7fe5a2820",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [Fecha límite]"
+              "text": "04 / 30",
+              "color": "#43546D"
             }
           ]
         }

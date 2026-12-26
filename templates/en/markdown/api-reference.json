@@ -3,12 +3,12 @@
   "templates": [
     {
       "id": "ae4b1e0d-d953-439d-b2f7-5dc3f17c0125",
-      "edition": 1,
+      "edition": 2,
       "format": "markdown",
       "title": "API reference",
       "category": "Product & engineering",
       "summary": "Describe fields and errors with request and response examples.",
-      "content": "# API reference\n\n[Endpoint]  ·  [Version]  ·  [Owner]\n\n## Scope\n\n- [Use case]\n- [Preconditions]\n\n## Input\n\n| Field | Type | Required? | Example |\n| --- | --- | --- | --- |\n|   |   |   |   |\n|   |   |   |   |\n|   |   |   |   |\n\n## Output\n\n| Field | Type | Example |\n| --- | --- | --- |\n|   |   |   |\n|   |   |   |\n|   |   |   |\n\n## Example\n\n```http\nGET /v1/items/42 HTTP/1.1\n```\n\n```json\n{\"id\": 42, \"status\": \"ready\"}\n```\n\n## Error handling\n\n| Status code | Cause | Action |\n| --- | --- | --- |\n|   |   |   |\n|   |   |   |\n|   |   |   |\n"
+      "content": "# API reference\n\n> **Product & engineering**  ·  Describe fields and errors with request and response examples.\n\n[Endpoint]  ·  [Version]  ·  [Owner]\n\n## 01　Scope\n\n- **Use case**　…\n- **Preconditions**　…\n\n## 02　Input\n\n| Field | Type | Required? | Example |\n| --- | --- | --- | --- |\n| id | integer | ✓ | 42 |\n|   |   |   |   |\n|   |   |   |   |\n\n## 03　Output\n\n| Field | Type | Example |\n| --- | --- | --- |\n| status | string | ready |\n|   |   |   |\n|   |   |   |\n\n## 04　Example\n\n```http\nGET /v1/items/42 HTTP/1.1\n```\n\n```json\n{\"id\": 42, \"status\": \"ready\"}\n```\n\n## 05　Error handling\n\n| Status code | Cause | Action |\n| --- | --- | --- |\n| 404 | [id] | Verification method |\n|   |   |   |\n|   |   |   |\n"
     }
   ]
 }

@@ -3,12 +3,12 @@
   "templates": [
     {
       "id": "6b57bc2a-346d-4f8f-9ed6-8eaa4cd10298",
-      "edition": 1,
+      "edition": 2,
       "format": "markdown",
       "title": "Documentación de API",
       "category": "Producto y desarrollo",
       "summary": "Explica los campos y errores con ejemplos de solicitud y respuesta.",
-      "content": "# Documentación de API\n\n[Ruta]  ·  [Versión]  ·  [Responsable]\n\n## Alcance\n\n- [Caso de uso]\n- [Condiciones previas]\n\n## Entrada\n\n| Campo | Tipo | ¿Obligatorio? | Ejemplo |\n| --- | --- | --- | --- |\n|   |   |   |   |\n|   |   |   |   |\n|   |   |   |   |\n\n## Salida\n\n| Campo | Tipo | Ejemplo |\n| --- | --- | --- |\n|   |   |   |\n|   |   |   |\n|   |   |   |\n\n## Ejemplo\n\n```http\nGET /v1/items/42 HTTP/1.1\n```\n\n```json\n{\"id\": 42, \"status\": \"ready\"}\n```\n\n## Gestión de errores\n\n| Código de estado | Causa | Acción |\n| --- | --- | --- |\n|   |   |   |\n|   |   |   |\n|   |   |   |\n"
+      "content": "# Documentación de API\n\n> **Producto y desarrollo**  ·  Explica los campos y errores con ejemplos de solicitud y respuesta.\n\n[Ruta]  ·  [Versión]  ·  [Responsable]\n\n## 01　Alcance\n\n- **Caso de uso**　…\n- **Condiciones previas**　…\n\n## 02　Entrada\n\n| Campo | Tipo | ¿Obligatorio? | Ejemplo |\n| --- | --- | --- | --- |\n| id | integer | ✓ | 42 |\n|   |   |   |   |\n|   |   |   |   |\n\n## 03　Salida\n\n| Campo | Tipo | Ejemplo |\n| --- | --- | --- |\n| status | string | ready |\n|   |   |   |\n|   |   |   |\n\n## 04　Ejemplo\n\n```http\nGET /v1/items/42 HTTP/1.1\n```\n\n```json\n{\"id\": 42, \"status\": \"ready\"}\n```\n\n## 05　Gestión de errores\n\n| Código de estado | Causa | Acción |\n| --- | --- | --- |\n| 404 | [id] | Método de verificación |\n|   |   |   |\n|   |   |   |\n"
     }
   ]
 }

@@ -3,113 +3,502 @@
   "templates": [
     {
       "id": "f0e3c22d-07bf-464c-ab97-78cfae72d50d",
-      "edition": 1,
+      "edition": 2,
       "format": "rich_text",
       "title": "项目周报",
       "category": "项目管理",
       "summary": "同步进度、验收证据、风险和下周交付。",
       "content": [
         {
-          "id": "2ebc6fe1-afbe-479a-9087-d59a2d01f6c0",
           "type": "paragraph",
+          "id": "41c88be0-1c27-5070-b699-b57b7cdbbcc7",
+          "children": [
+            {
+              "text": "  项目管理  ",
+              "color": "#265CDE",
+              "backgroundColor": "#DFEBFF",
+              "bold": true,
+              "fontSize": 13
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "68b1d652-a582-542f-a7cf-9da5bf4130d6",
           "children": [
             {
               "text": "项目周报",
+              "color": "#16345C",
               "bold": true
             }
-          ]
+          ],
+          "title": "h1"
         },
         {
-          "id": "2e9b56f6-c1b6-49ad-ad3c-da83f59f9ad1",
           "type": "paragraph",
+          "id": "98736726-be87-5dee-8060-86aa500cf799",
           "children": [
             {
-              "text": "项目名称　[填写]　　报告周期　[起止日期]　　负责人　[姓名]"
+              "text": "项目名称　[填写]　　报告周期　[起止日期]　　负责人　[姓名]",
+              "color": "#265CDE",
+              "bold": true,
+              "fontSize": 14
             }
           ]
         },
         {
-          "id": "a41811fa-5b5a-4d7e-89a7-3de7a466dfb9",
           "type": "paragraph",
+          "id": "e494891c-3966-5a23-a710-14a0bb500148",
           "children": [
             {
-              "text": "本周结论",
-              "bold": true
+              "text": "同步进度、验收证据、风险和下周交付。",
+              "italic": true,
+              "color": "#546481",
+              "fontSize": 15
+            }
+          ],
+          "quote": true
+        },
+        {
+          "type": "paragraph",
+          "id": "ca0ee335-bbee-5fb5-9e48-66096549e912",
+          "children": [
+            {
+              "text": " 01 ",
+              "color": "#265CDE",
+              "backgroundColor": "#DFEBFF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  本周结论",
+              "bold": true,
+              "color": "#16345C"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "adf743cd-53bc-5835-af27-cc5f18be9334",
+          "children": [
+            {
+              "text": " 80% ",
+              "bold": true,
+              "color": "#265CDE",
+              "backgroundColor": "#DFEBFF",
+              "fontSize": 18
+            },
+            {
+              "text": "  试用进展顺利，10 人中已有 8 人完成。",
+              "color": "#16345C"
             }
           ]
         },
         {
-          "id": "88abedf0-0145-4820-ac99-b43ed843c01b",
           "type": "paragraph",
+          "id": "08891dc8-2f41-5f3f-aea8-f04e4213cc99",
           "children": [
             {
-              "text": "用一句话说明项目是否如期推进，以及最需要关注的变化。"
+              "text": "用一句话说明项目是否如期推进，以及最需要关注的变化。",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "11c5ef32-2d65-4dc9-a788-465fdd4408a4",
           "type": "paragraph",
+          "id": "c64df4e6-e04e-5329-a1f0-420f3bea5a3e",
           "children": [
             {
-              "text": "交付与证据",
-              "bold": true
+              "text": " 02 ",
+              "color": "#265CDE",
+              "backgroundColor": "#DFEBFF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  交付与证据",
+              "bold": true,
+              "color": "#16345C"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "table",
+          "id": "8f9259d3-2e56-5536-b728-9fc41034211e",
+          "children": [
+            {
+              "id": "f64861e5-f6e9-580d-a9b7-f0e5c7500dd0",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "282352f6-a3ef-5c8e-a592-107dbf3e7baf",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "e3819b77-9acb-59b1-8402-f1163b7e94d3",
+                      "children": [
+                        {
+                          "text": "交付物",
+                          "color": "#16345C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "5576812e-f212-50b3-b634-c79e08e4831a",
+                  "rowId": "f64861e5-f6e9-580d-a9b7-f0e5c7500dd0",
+                  "backgroundColor": "#DFEBFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "4671a670-c75d-5273-bd27-d8ae6b3120b1",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "c4dbceb0-b291-573c-a536-a8a081a45422",
+                      "children": [
+                        {
+                          "text": "负责人",
+                          "color": "#16345C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "4d5c2ad1-7c8a-58c7-b9a1-1b30e405d2a2",
+                  "rowId": "f64861e5-f6e9-580d-a9b7-f0e5c7500dd0",
+                  "backgroundColor": "#DFEBFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "8a902b93-7a66-5d58-8951-787245d6f18f",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "2f8442cb-43a7-51c3-bea1-5ab07b87f4dc",
+                      "children": [
+                        {
+                          "text": "目标值",
+                          "color": "#16345C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "1a6a1051-180e-5c5d-af10-faae7e8926e7",
+                  "rowId": "f64861e5-f6e9-580d-a9b7-f0e5c7500dd0",
+                  "backgroundColor": "#DFEBFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "15840c39-6cb8-5687-b23d-45c195f3df37",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "9de8d923-4f81-5161-b0a8-55f5bdf9f15d",
+                      "children": [
+                        {
+                          "text": "实际值",
+                          "color": "#16345C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "4fb11449-110b-5bfc-bc5f-f9496f7f6d14",
+                  "rowId": "f64861e5-f6e9-580d-a9b7-f0e5c7500dd0",
+                  "backgroundColor": "#DFEBFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "c7329d0c-2e02-5863-b557-13d75828ac42",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "df2bd25e-3bd7-5774-87b9-6584a68b7898",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "6759750b-9d8b-521e-9aee-9ca026e31ef4",
+                      "children": [
+                        {
+                          "text": "新用户入门指南",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "5576812e-f212-50b3-b634-c79e08e4831a",
+                  "rowId": "c7329d0c-2e02-5863-b557-13d75828ac42",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "4b846f20-dd92-5e1c-af66-b775897ba3cb",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "8449145b-0a1f-588a-bd77-a6d1043b286d",
+                      "children": [
+                        {
+                          "text": "[A]",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "4d5c2ad1-7c8a-58c7-b9a1-1b30e405d2a2",
+                  "rowId": "c7329d0c-2e02-5863-b557-13d75828ac42",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "99db2c04-eeff-52aa-bdfd-037a140e4c9a",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "4b5b9ebe-ffdc-5246-a463-597b2d23674e",
+                      "children": [
+                        {
+                          "text": "10",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "1a6a1051-180e-5c5d-af10-faae7e8926e7",
+                  "rowId": "c7329d0c-2e02-5863-b557-13d75828ac42",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "8bc159b7-8255-55f9-8aae-a38c6f687aec",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "d4176cb4-7c45-5a33-8607-c62feb0ccccf",
+                      "children": [
+                        {
+                          "text": "8",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "4fb11449-110b-5bfc-bc5f-f9496f7f6d14",
+                  "rowId": "c7329d0c-2e02-5863-b557-13d75828ac42",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "3815e4fa-8144-50a0-a662-98aad6cfd337",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "27c85fc1-41d3-506f-b830-65e696aa2af3",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "4d08d043-607c-5ec5-ba36-39f8913d1828",
+                      "children": [
+                        {
+                          "text": "产品演示",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "5576812e-f212-50b3-b634-c79e08e4831a",
+                  "rowId": "3815e4fa-8144-50a0-a662-98aad6cfd337",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "9f6cbb84-7cce-56f0-8886-1de92fa157dc",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "5df8035b-4d24-5405-bbd8-4c630bf20077",
+                      "children": [
+                        {
+                          "text": "[B]",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "4d5c2ad1-7c8a-58c7-b9a1-1b30e405d2a2",
+                  "rowId": "3815e4fa-8144-50a0-a662-98aad6cfd337",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "5a992708-4b60-5a5d-b149-97e8aba875b6",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "f1c717d7-0110-5849-ae63-e5276b58aff9",
+                      "children": [
+                        {
+                          "text": "2",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "1a6a1051-180e-5c5d-af10-faae7e8926e7",
+                  "rowId": "3815e4fa-8144-50a0-a662-98aad6cfd337",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "6920e67d-31b2-589e-8ee1-a9b93f51c94f",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "8dedaff8-6254-5396-8a2a-cea1142b1f6e",
+                      "children": [
+                        {
+                          "text": "2",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "4fb11449-110b-5bfc-bc5f-f9496f7f6d14",
+                  "rowId": "3815e4fa-8144-50a0-a662-98aad6cfd337",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "5576812e-f212-50b3-b634-c79e08e4831a",
+              "width": 240
+            },
+            {
+              "id": "4d5c2ad1-7c8a-58c7-b9a1-1b30e405d2a2",
+              "width": 120
+            },
+            {
+              "id": "1a6a1051-180e-5c5d-af10-faae7e8926e7",
+              "width": 120
+            },
+            {
+              "id": "4fb11449-110b-5bfc-bc5f-f9496f7f6d14",
+              "width": 120
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "b24d2128-ff19-551d-a57a-47db2d313d00",
+          "children": [
+            {
+              "text": "验收人　[姓名]　　反馈与改进　[记录]",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "4e41501d-0f43-48fd-85a6-9fc0d3c5b5b0",
           "type": "paragraph",
+          "id": "4cf0bbf8-f4f7-57e3-a9db-24a2909dd456",
           "children": [
             {
-              "text": "交付项　[成果]　　目标　[数值]　　实际　[数值]"
+              "text": " 03 ",
+              "color": "#265CDE",
+              "backgroundColor": "#DFEBFF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  风险与求助",
+              "bold": true,
+              "color": "#16345C"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "222b6362-4917-582a-8776-84c00d926c23",
+          "children": [
+            {
+              "text": "[风险] 可能影响 [里程碑]。请 [决策人] 在 [日期] 前确认 [方案]。",
+              "color": "#354661"
             }
           ]
         },
         {
-          "id": "f696c874-9029-4e9e-a538-562916800dae",
           "type": "paragraph",
+          "id": "749d0aa3-2551-5ca4-a469-2743d41df363",
           "children": [
             {
-              "text": "验收人　[姓名]　　反馈与改进　[记录]"
+              "text": " 04 ",
+              "color": "#265CDE",
+              "backgroundColor": "#DFEBFF",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  下周计划",
+              "bold": true,
+              "color": "#16345C"
             }
-          ]
+          ],
+          "title": "h2"
         },
         {
-          "id": "78d1d8b0-2839-43f6-9713-613b889e4a55",
           "type": "paragraph",
+          "id": "f5ed81b6-0208-5eb3-b8be-2e10f8fb1594",
           "children": [
             {
-              "text": "风险与求助",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "bd7b645f-dad7-4799-a594-7235fd0dae7c",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "[风险] 可能影响 [里程碑]。请 [决策人] 在 [日期] 前确认 [方案]。"
-            }
-          ]
-        },
-        {
-          "id": "3f55141f-1174-4e72-836c-0e4b33402657",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "下周计划",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "09c75eb2-6f9b-4801-8af7-180e0979a0b0",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "[负责人] 将于 [日期] 前交付 [成果]，由 [验收人] 按 [标准] 验收。"
+              "text": "[负责人] 将于 [日期] 前交付 [成果]，由 [验收人] 按 [标准] 验收。",
+              "color": "#354661"
             }
           ]
         }

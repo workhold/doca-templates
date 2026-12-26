@@ -3,158 +3,1919 @@
   "templates": [
     {
       "id": "5b63b375-5666-4222-a2c2-e4a1783823ed",
-      "edition": 1,
+      "edition": 2,
       "format": "rich_text",
       "title": "工作交接清單",
       "category": "人事與招聘",
       "summary": "接手人如何找到資料、接續任務並確認交接？",
       "content": [
         {
-          "id": "9d8d76fe-3808-4b88-b3b5-46a6a80aa699",
           "type": "paragraph",
+          "id": "9ad20c30-f9cc-5f63-a216-e6ce76ede60a",
+          "children": [
+            {
+              "text": "  人事與招聘  ",
+              "color": "#B14230",
+              "backgroundColor": "#FFE9E1",
+              "bold": true,
+              "fontSize": 13
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "b3d0583e-b3d2-5bfa-ac41-964fa936fdf5",
           "children": [
             {
               "text": "工作交接清單",
+              "color": "#522330",
               "bold": true
             }
-          ]
+          ],
+          "title": "h1"
         },
         {
-          "id": "1d528b28-dec7-4dd2-8b0c-01862b395b78",
-          "type": "paragraph",
+          "type": "table",
+          "id": "bbb4df46-a429-5364-8ce0-61a809705d20",
           "children": [
             {
-              "text": "[姓名]    ·    [接手人]    ·    [日期]"
+              "id": "44b801bf-77c4-5547-929e-fff120dd997e",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "f4f610e1-cd36-50d8-a9b8-3d4502509e67",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "209594a7-0db1-513f-bd8f-91f726656432",
+                      "children": [
+                        {
+                          "text": "姓名",
+                          "color": "#522330",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "e062eee0-faf8-5d66-bc28-8c8850b0c3bf",
+                  "rowId": "44b801bf-77c4-5547-929e-fff120dd997e",
+                  "backgroundColor": "#FFE9E1",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "25ee30e7-d113-58cc-a577-f367127903a1",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "4d20078b-5cda-5bea-9dc2-753903a17c99",
+                      "children": [
+                        {
+                          "text": "接手人",
+                          "color": "#522330",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "2b69b24b-cb43-5bd0-ab72-2614deb581ea",
+                  "rowId": "44b801bf-77c4-5547-929e-fff120dd997e",
+                  "backgroundColor": "#FFE9E1",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "f2f643f1-34c1-5e7f-a2c6-b152a8b5e166",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "e623e0cd-74a2-53a2-b7aa-81b7995dfed0",
+                      "children": [
+                        {
+                          "text": "日期",
+                          "color": "#522330",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "9652b436-608a-5298-bae1-81ca72f88822",
+                  "rowId": "44b801bf-77c4-5547-929e-fff120dd997e",
+                  "backgroundColor": "#FFE9E1",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "3bb0499f-1bba-5899-812d-97bc52c7783c",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "8a63f2e1-eb08-5c61-80a2-e1aa95fe083f",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "36d8d1f5-886a-58bd-865d-3a7791a9e7d5",
+                      "children": [
+                        {
+                          "text": "[A]",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "e062eee0-faf8-5d66-bc28-8c8850b0c3bf",
+                  "rowId": "3bb0499f-1bba-5899-812d-97bc52c7783c",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "835114a4-e074-53b6-83aa-3c53db121f7e",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "75522735-2a85-5ea2-9379-7e6ad0561b62",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "2b69b24b-cb43-5bd0-ab72-2614deb581ea",
+                  "rowId": "3bb0499f-1bba-5899-812d-97bc52c7783c",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "b25a7ebc-6f3b-505e-b669-375f4424e4a2",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "867422a3-d423-5a60-b49f-4bb13a7a1706",
+                      "children": [
+                        {
+                          "text": "04 / 15",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "9652b436-608a-5298-bae1-81ca72f88822",
+                  "rowId": "3bb0499f-1bba-5899-812d-97bc52c7783c",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "e062eee0-faf8-5d66-bc28-8c8850b0c3bf",
+              "width": 200
+            },
+            {
+              "id": "2b69b24b-cb43-5bd0-ab72-2614deb581ea",
+              "width": 200
+            },
+            {
+              "id": "9652b436-608a-5298-bae1-81ca72f88822",
+              "width": 200
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "0d68d924-2744-5f4b-9db8-edda14edba2f",
+          "children": [
+            {
+              "text": "接手人如何找到資料、接續任務並確認交接？",
+              "italic": true,
+              "color": "#546481",
+              "fontSize": 15
+            }
+          ],
+          "quote": true
+        },
+        {
+          "type": "paragraph",
+          "id": "816952d3-523c-5f66-8c82-2c8b53853fc3",
+          "children": [
+            {
+              "text": " 01 ",
+              "color": "#B14230",
+              "backgroundColor": "#FFE9E1",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  主要職責",
+              "bold": true,
+              "color": "#522330"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "table",
+          "id": "1c756fa3-706d-5a75-950b-e3dc9e57fd9b",
+          "children": [
+            {
+              "id": "a2a3557b-00b4-504c-9210-d1c32b26a7cd",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "8002c311-9baa-5275-b881-9b555c574271",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "176face4-2dd3-5287-8fc5-17f7357f0a61",
+                      "children": [
+                        {
+                          "text": "任務",
+                          "color": "#522330",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "8265e7fa-93f1-561c-b2db-676fd414005e",
+                  "rowId": "a2a3557b-00b4-504c-9210-d1c32b26a7cd",
+                  "backgroundColor": "#FFE9E1",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "40735041-9f51-566f-8353-741bee3bc88f",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "400abe65-dbe1-571b-882b-ebfea2049382",
+                      "children": [
+                        {
+                          "text": "時間",
+                          "color": "#522330",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "b5f59e4c-3b52-57eb-b25b-bd2bc62d9d36",
+                  "rowId": "a2a3557b-00b4-504c-9210-d1c32b26a7cd",
+                  "backgroundColor": "#FFE9E1",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "94bb2485-9525-5f8f-bd58-b7dfb0ac02b3",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "6cd43d8d-6554-5888-ba2d-3da33b1e9787",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "73574f62-b67c-5bbc-b360-88b3535258c8",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "8265e7fa-93f1-561c-b2db-676fd414005e",
+                  "rowId": "94bb2485-9525-5f8f-bd58-b7dfb0ac02b3",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "c2e343ab-0d57-54dd-a284-d4baf2be3e2f",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "59413721-8484-55d5-9816-1e826a8e2d11",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "b5f59e4c-3b52-57eb-b25b-bd2bc62d9d36",
+                  "rowId": "94bb2485-9525-5f8f-bd58-b7dfb0ac02b3",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "42a8f080-dcb5-58ac-922b-20f66317f0f3",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "7920684d-34ee-5c33-a1d6-a4b8d3719a46",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "e0e15402-cfbb-5dd9-b4ca-c8f4db941442",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "8265e7fa-93f1-561c-b2db-676fd414005e",
+                  "rowId": "42a8f080-dcb5-58ac-922b-20f66317f0f3",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "d562b464-7338-5757-b219-c0cf91304804",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "1a607a70-cee9-500a-8e42-7e629a429bd6",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "b5f59e4c-3b52-57eb-b25b-bd2bc62d9d36",
+                  "rowId": "42a8f080-dcb5-58ac-922b-20f66317f0f3",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "8265e7fa-93f1-561c-b2db-676fd414005e",
+              "width": 300
+            },
+            {
+              "id": "b5f59e4c-3b52-57eb-b25b-bd2bc62d9d36",
+              "width": 300
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "52f3cbe6-b6c0-5cf9-ad0c-38ffa2e9398b",
+          "children": [
+            {
+              "text": ""
             }
           ]
         },
         {
-          "id": "07490a12-7275-4000-9517-e7a9d7a4c5c2",
-          "type": "paragraph",
+          "type": "table",
+          "id": "9c74ded1-e85c-5444-9d56-da70a4ce2436",
           "children": [
             {
-              "text": "01   主要職責",
-              "bold": true
+              "id": "a8817ed1-b8aa-53dd-935a-24fc7cb9e2b7",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "da290637-5121-56ef-b8a1-554f8c2a34c6",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "c323f1a4-75a3-53e8-a1df-36ad9233cecb",
+                      "children": [
+                        {
+                          "text": "對接人",
+                          "color": "#522330",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "e82e6052-50ff-54db-bf7e-086f1740a448",
+                  "rowId": "a8817ed1-b8aa-53dd-935a-24fc7cb9e2b7",
+                  "backgroundColor": "#FFE9E1",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "9c6456e9-9e89-571b-a28c-09e8445cad2c",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "b29a5297-2a08-55b8-bf08-592e872ac6b0",
+                      "children": [
+                        {
+                          "text": "聯絡方式",
+                          "color": "#522330",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "2e7bdbae-0b84-53df-9fa7-822d33f3032d",
+                  "rowId": "a8817ed1-b8aa-53dd-935a-24fc7cb9e2b7",
+                  "backgroundColor": "#FFE9E1",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "22c6e5f8-36c7-51d5-b66b-e7fc02251c6d",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "d26b2580-b62b-56f6-a1dd-4ff49f828f98",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "41a64491-1003-5ee1-ab59-0662fd51fd1d",
+                      "children": [
+                        {
+                          "text": "[B]",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "e82e6052-50ff-54db-bf7e-086f1740a448",
+                  "rowId": "22c6e5f8-36c7-51d5-b66b-e7fc02251c6d",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "5fb459fe-5fcb-5daf-be50-ecaa730dd938",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "5a190081-5288-58c1-8811-6f6c8ea3e155",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "2e7bdbae-0b84-53df-9fa7-822d33f3032d",
+                  "rowId": "22c6e5f8-36c7-51d5-b66b-e7fc02251c6d",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "132a65a2-00af-5d7b-98ff-783919e7cc6b",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "4e58f6ab-598d-5f6e-96ad-50fecc071221",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "3b8a651c-0d85-5d84-8f93-8185803ff94c",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "e82e6052-50ff-54db-bf7e-086f1740a448",
+                  "rowId": "132a65a2-00af-5d7b-98ff-783919e7cc6b",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "834427ae-38dc-5aa4-b9d3-3591d115f560",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "bd19bc1c-7f52-5d65-b222-d58d354f4d0d",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "2e7bdbae-0b84-53df-9fa7-822d33f3032d",
+                  "rowId": "132a65a2-00af-5d7b-98ff-783919e7cc6b",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "e82e6052-50ff-54db-bf7e-086f1740a448",
+              "width": 300
+            },
+            {
+              "id": "2e7bdbae-0b84-53df-9fa7-822d33f3032d",
+              "width": 300
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "4553f5f3-6cdd-5ed0-820d-1bbb3dd54d8b",
+          "children": [
+            {
+              "text": ""
             }
           ]
         },
         {
-          "id": "fc02903a-e7e3-43f8-8073-65ef27fd1200",
           "type": "paragraph",
+          "id": "70723250-b0c7-5a16-8e93-dd897fba4fce",
           "children": [
             {
-              "text": "•  [任務]     [時間]"
+              "text": " 02 ",
+              "color": "#B14230",
+              "backgroundColor": "#FFE9E1",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  未結事項",
+              "bold": true,
+              "color": "#522330"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "table",
+          "id": "2ed62c05-87ab-55dc-b3f6-4a7697ec0eff",
+          "children": [
+            {
+              "id": "c1019617-0dad-598c-8e08-4c8fe2dc6208",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "b3441e9f-9d24-5efa-862f-332b5905827d",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "e77d6164-f2b2-51b7-a8af-92d50b18a7a4",
+                      "children": [
+                        {
+                          "text": "專案名稱",
+                          "color": "#522330",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "9046c8df-d680-54e3-997a-9ae592607318",
+                  "rowId": "c1019617-0dad-598c-8e08-4c8fe2dc6208",
+                  "backgroundColor": "#FFE9E1",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "ffeb1e35-3b0d-5887-956e-9a70999c3836",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "0022e3e3-3c1b-5389-9259-e077cc651534",
+                      "children": [
+                        {
+                          "text": "狀態",
+                          "color": "#522330",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "048051df-a36f-562d-9a56-0ad35c36432b",
+                  "rowId": "c1019617-0dad-598c-8e08-4c8fe2dc6208",
+                  "backgroundColor": "#FFE9E1",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "822838c1-47c3-5b77-ab99-5319ad625dfd",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "b0a3564c-16f5-5ed3-8c73-d0ffeb60b8b6",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "3abcbddf-2cdd-5e1d-a6cc-2b3a0e74a044",
+                      "children": [
+                        {
+                          "text": "新使用者入門指南",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "9046c8df-d680-54e3-997a-9ae592607318",
+                  "rowId": "822838c1-47c3-5b77-ab99-5319ad625dfd",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "4dae6c59-d5ba-533d-bd18-198a046f7552",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "9393b441-cf14-5e9e-aac2-759faba62d54",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "048051df-a36f-562d-9a56-0ad35c36432b",
+                  "rowId": "822838c1-47c3-5b77-ab99-5319ad625dfd",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "ea47a8ae-27a3-55d4-acf5-c7edc82d6d29",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "238de995-00a9-50f2-98a7-d14b6cc562fe",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "515205d8-3667-5978-bf81-c085b5b05e34",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "9046c8df-d680-54e3-997a-9ae592607318",
+                  "rowId": "ea47a8ae-27a3-55d4-acf5-c7edc82d6d29",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "2733b6bb-eed7-5f89-92aa-37a0b684b013",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "e8784ff9-8957-5f2e-a551-4555481c5d3a",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "048051df-a36f-562d-9a56-0ad35c36432b",
+                  "rowId": "ea47a8ae-27a3-55d4-acf5-c7edc82d6d29",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "9046c8df-d680-54e3-997a-9ae592607318",
+              "width": 300
+            },
+            {
+              "id": "048051df-a36f-562d-9a56-0ad35c36432b",
+              "width": 300
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "9aeb80c8-ce96-56bc-a172-752814106d32",
+          "children": [
+            {
+              "text": ""
             }
           ]
         },
         {
-          "id": "102fe2f1-c8d5-448a-ada9-79c623beff2d",
-          "type": "paragraph",
+          "type": "table",
+          "id": "b2cbc0bc-1275-5990-bcbb-846ef45e8851",
           "children": [
             {
-              "text": "•  [對接人]     [聯絡方式]"
+              "id": "7add63e1-6177-519f-af69-72ef968be9a8",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "f031daed-351b-5d04-bcd8-28afa3a1eba1",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "a8f29149-066f-5076-9c77-8162810971fe",
+                      "children": [
+                        {
+                          "text": "下一步",
+                          "color": "#522330",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "4f5b4501-03ba-5666-a732-1675ef1b7568",
+                  "rowId": "7add63e1-6177-519f-af69-72ef968be9a8",
+                  "backgroundColor": "#FFE9E1",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "0d6982d1-8cc0-579f-8b12-c4125ade83f4",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "e034b289-c577-5450-bec0-222c1388070f",
+                      "children": [
+                        {
+                          "text": "截止日期",
+                          "color": "#522330",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "f1baf84d-84de-5860-9276-56b60ca91808",
+                  "rowId": "7add63e1-6177-519f-af69-72ef968be9a8",
+                  "backgroundColor": "#FFE9E1",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "6a9c7a55-c3f8-5aaf-b347-4e3dfc70bdb7",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "69838535-b735-5efb-ac08-eb7734b6c437",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "7c4a21e4-5876-5448-a066-ee43638debbf",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "4f5b4501-03ba-5666-a732-1675ef1b7568",
+                  "rowId": "6a9c7a55-c3f8-5aaf-b347-4e3dfc70bdb7",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "f2c7a5d9-0792-5bb5-a828-0cf978bf4dc3",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "78544e08-4537-526a-8e6d-64aa909ea16d",
+                      "children": [
+                        {
+                          "text": "04 / 30",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "f1baf84d-84de-5860-9276-56b60ca91808",
+                  "rowId": "6a9c7a55-c3f8-5aaf-b347-4e3dfc70bdb7",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "f94aeb4f-3ecb-52ec-82a6-f810f500707f",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "3f03f138-f3fa-560c-b37c-c22b76797fc3",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "edc91ea6-4275-5639-bc2f-17a3ef28f296",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "4f5b4501-03ba-5666-a732-1675ef1b7568",
+                  "rowId": "f94aeb4f-3ecb-52ec-82a6-f810f500707f",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "75fcb7bb-8300-5de1-8eb0-2f8e878a539b",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "c2138bd0-7b4a-50df-96e0-511d320e7223",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "f1baf84d-84de-5860-9276-56b60ca91808",
+                  "rowId": "f94aeb4f-3ecb-52ec-82a6-f810f500707f",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "4f5b4501-03ba-5666-a732-1675ef1b7568",
+              "width": 300
+            },
+            {
+              "id": "f1baf84d-84de-5860-9276-56b60ca91808",
+              "width": 300
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "2800c588-b340-5de9-82ea-b35c1915a510",
+          "children": [
+            {
+              "text": ""
             }
           ]
         },
         {
-          "id": "bfb55a9c-615d-4bc5-9753-11e6e1aacea0",
-          "type": "paragraph",
+          "type": "table",
+          "id": "848f2921-3694-5f2e-9f67-bc408230c965",
           "children": [
             {
-              "text": "02   未結事項",
-              "bold": true
+              "id": "9a699f37-aec4-57de-aa88-34e9749e2ff6",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "c2f62832-698e-5ae9-99d6-841790c19f7f",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "def58bc8-65a7-5d50-841c-5bcc8c391b25",
+                      "children": [
+                        {
+                          "text": "風險",
+                          "color": "#522330",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "1315e3fc-b14b-5ec9-8587-385c2220db0f",
+                  "rowId": "9a699f37-aec4-57de-aa88-34e9749e2ff6",
+                  "backgroundColor": "#FFE9E1",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "d08b7908-dbd2-5bd6-9ff1-192904ce4a01",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "25a72140-0199-55b1-b789-1febc3c91802",
+                      "children": [
+                        {
+                          "text": "備選方案",
+                          "color": "#522330",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "02950413-c5e9-5611-8d2d-6c7dd8fc6818",
+                  "rowId": "9a699f37-aec4-57de-aa88-34e9749e2ff6",
+                  "backgroundColor": "#FFE9E1",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "b27a0b47-eba1-5326-a27f-b6e0478d1568",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "49013525-33e2-5b01-9020-546a32ede9d1",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "f2ad7c92-f941-5d03-b4db-c099678d2b0e",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "1315e3fc-b14b-5ec9-8587-385c2220db0f",
+                  "rowId": "b27a0b47-eba1-5326-a27f-b6e0478d1568",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "4e77d542-2f74-58bc-aed6-a8e004ad3137",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "6e08d61d-030d-5c06-abde-12907563ab0d",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "02950413-c5e9-5611-8d2d-6c7dd8fc6818",
+                  "rowId": "b27a0b47-eba1-5326-a27f-b6e0478d1568",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "e4e593aa-ed40-570c-8e76-1727dcdb97d9",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "a2b9f6c0-b114-511d-b259-1e78786dde30",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "42881268-52f8-5de4-8c39-a14cb669c55e",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "1315e3fc-b14b-5ec9-8587-385c2220db0f",
+                  "rowId": "e4e593aa-ed40-570c-8e76-1727dcdb97d9",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "c215cb09-dcde-5ef9-8170-bfe7531dc23b",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "854a411b-6569-5a82-95f0-98dc56fbdd03",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "02950413-c5e9-5611-8d2d-6c7dd8fc6818",
+                  "rowId": "e4e593aa-ed40-570c-8e76-1727dcdb97d9",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "1315e3fc-b14b-5ec9-8587-385c2220db0f",
+              "width": 300
+            },
+            {
+              "id": "02950413-c5e9-5611-8d2d-6c7dd8fc6818",
+              "width": 300
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "280f2cc8-44da-545f-945b-807ae9585b80",
+          "children": [
+            {
+              "text": ""
             }
           ]
         },
         {
-          "id": "275e0e35-cf14-47ed-a3da-90d9eb828088",
           "type": "paragraph",
+          "id": "16c77373-7dbb-5d58-8924-2dc93c5a2d77",
           "children": [
             {
-              "text": "•  [專案名稱]     [狀態]"
+              "text": " 03 ",
+              "color": "#B14230",
+              "backgroundColor": "#FFE9E1",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  資料清單",
+              "bold": true,
+              "color": "#522330"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "table",
+          "id": "e375408a-0c1f-5555-9c8d-1ab9b388b82a",
+          "children": [
+            {
+              "id": "8a898020-222c-554a-b831-f50b787516ee",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "39845ac7-6df8-5c3f-b5cf-ab1ccf54abad",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "899e423b-aea1-5f71-90c8-101b54f40415",
+                      "children": [
+                        {
+                          "text": "標題",
+                          "color": "#522330",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "973d80f5-c562-5b32-89c2-72684d4c1b1b",
+                  "rowId": "8a898020-222c-554a-b831-f50b787516ee",
+                  "backgroundColor": "#FFE9E1",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "eaa28bba-5239-5c57-bc12-89413db68fcf",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "8ba6a77a-54a7-51f2-8763-2b89695bd7c3",
+                      "children": [
+                        {
+                          "text": "存放位置",
+                          "color": "#522330",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "082a2fa5-4a49-5945-ad64-10e610d14cd0",
+                  "rowId": "8a898020-222c-554a-b831-f50b787516ee",
+                  "backgroundColor": "#FFE9E1",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "c0e4ecad-86b6-5f0e-88b2-6fa6355eb351",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "bbb77c13-3144-551d-a25c-b6218b734100",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "55138f9f-bb29-5e4c-afbb-a9eeb7eedbd0",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "973d80f5-c562-5b32-89c2-72684d4c1b1b",
+                  "rowId": "c0e4ecad-86b6-5f0e-88b2-6fa6355eb351",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "cf4a7194-3626-5bc7-9ba7-aab5c499a3ee",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "3d9bf7b8-6ab4-5660-9957-ec6b1afb5376",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "082a2fa5-4a49-5945-ad64-10e610d14cd0",
+                  "rowId": "c0e4ecad-86b6-5f0e-88b2-6fa6355eb351",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "cf3a0eed-e0f3-5546-9689-9c727f29d701",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "6c3915a5-7303-5567-b9f6-882e84ef7310",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "dafe1d1a-007d-5d1e-aa95-05165f91a4ba",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "973d80f5-c562-5b32-89c2-72684d4c1b1b",
+                  "rowId": "cf3a0eed-e0f3-5546-9689-9c727f29d701",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "9416f190-22ee-5186-ace5-9c42d97d4c69",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "fe09c2e9-c2b4-50c3-9812-250a90e2afc5",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "082a2fa5-4a49-5945-ad64-10e610d14cd0",
+                  "rowId": "cf3a0eed-e0f3-5546-9689-9c727f29d701",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "973d80f5-c562-5b32-89c2-72684d4c1b1b",
+              "width": 300
+            },
+            {
+              "id": "082a2fa5-4a49-5945-ad64-10e610d14cd0",
+              "width": 300
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "2852f57a-883a-50a3-9ade-51bfec963ac1",
+          "children": [
+            {
+              "text": ""
             }
           ]
         },
         {
-          "id": "342ea2ae-9928-40cd-b9aa-100b76e83c91",
-          "type": "paragraph",
+          "type": "table",
+          "id": "925d1b42-64f4-5242-979c-522a30d54cc7",
           "children": [
             {
-              "text": "•  [下一步]     [截止日期]"
+              "id": "462f4139-d422-5ab0-9a14-ee6355c11453",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "aa2f1339-886c-544b-aa7f-bdcfd15ec88f",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "1939d183-6a1d-5b7d-8fdf-dac37817eb90",
+                      "children": [
+                        {
+                          "text": "工具",
+                          "color": "#522330",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "02a6cd11-86c7-50b0-9193-bf277e3b2967",
+                  "rowId": "462f4139-d422-5ab0-9a14-ee6355c11453",
+                  "backgroundColor": "#FFE9E1",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "1ceac5cd-a16d-565a-8439-23587bcf7aa3",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "7b6f1aeb-6f8e-5ef6-930d-986456de3893",
+                      "children": [
+                        {
+                          "text": "權限申請渠道",
+                          "color": "#522330",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "f7eec66b-b697-5115-ab85-ac43e4e69cc0",
+                  "rowId": "462f4139-d422-5ab0-9a14-ee6355c11453",
+                  "backgroundColor": "#FFE9E1",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "da4c0171-d65a-5b5b-8eab-620ba02532de",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "4f60186c-28f1-54c3-9b96-03b3e11a32fd",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "ce18eea8-ba17-54b3-b9a7-c1651285e3c2",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "02a6cd11-86c7-50b0-9193-bf277e3b2967",
+                  "rowId": "da4c0171-d65a-5b5b-8eab-620ba02532de",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "109af3d5-8b8b-55b6-9762-bfe93b1e97f1",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "09d972c9-1dfe-5e61-86af-2c5ef7955b2a",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "f7eec66b-b697-5115-ab85-ac43e4e69cc0",
+                  "rowId": "da4c0171-d65a-5b5b-8eab-620ba02532de",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "f54dcb8a-019e-51af-ae14-129c1cf1f6a5",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "b3f90276-3116-5028-b374-0327e3ea0933",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "471080fc-9e41-5850-85b2-bb19b067a01a",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "02a6cd11-86c7-50b0-9193-bf277e3b2967",
+                  "rowId": "f54dcb8a-019e-51af-ae14-129c1cf1f6a5",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "0600142a-7ea6-5d62-ab4e-6a8d5279f713",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "070d235c-8272-5bb4-89ab-d720d9d2c32e",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "f7eec66b-b697-5115-ab85-ac43e4e69cc0",
+                  "rowId": "f54dcb8a-019e-51af-ae14-129c1cf1f6a5",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "02a6cd11-86c7-50b0-9193-bf277e3b2967",
+              "width": 300
+            },
+            {
+              "id": "f7eec66b-b697-5115-ab85-ac43e4e69cc0",
+              "width": 300
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "c1b88a4b-bc9e-5b6d-af2a-a742a5680006",
+          "children": [
+            {
+              "text": ""
             }
           ]
         },
         {
-          "id": "b33259da-45ef-47b8-8a38-dc2503f83631",
           "type": "paragraph",
+          "id": "a5bd83f9-e239-58d2-aec2-f2d952e74901",
           "children": [
             {
-              "text": "•  [風險]     [備選方案]"
+              "text": " 04 ",
+              "color": "#B14230",
+              "backgroundColor": "#FFE9E1",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  確認紀錄",
+              "bold": true,
+              "color": "#522330"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "d90d1e1f-281f-5fe0-940f-ab322896355e",
+          "children": [
+            {
+              "text": " 具體事例 ",
+              "bold": true,
+              "backgroundColor": "#FFE9E1",
+              "color": "#B14230",
+              "fontSize": 14
+            },
+            {
+              "text": "   接手人獨立生成一次月報並核對合計。",
+              "color": "#40526D",
+              "fontSize": 15
             }
           ]
         },
         {
-          "id": "cc32f537-3044-4c37-869d-8960dd7acd0c",
-          "type": "paragraph",
+          "type": "table",
+          "id": "95fe37c6-bf61-5fc7-8ed4-ce47503f124c",
           "children": [
             {
-              "text": "03   資料清單",
-              "bold": true
+              "id": "8f35831d-93a0-59c8-8c60-848cfa25df5a",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "5c3ac4dd-d73f-5cb3-88a6-a9b05b7f9de6",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "9de0d571-dc8a-5292-a58b-30d7b3f5e9cc",
+                      "children": [
+                        {
+                          "text": "檢查方法",
+                          "color": "#522330",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "d996608f-ac35-52fd-a2fb-ebeedee7a2d7",
+                  "rowId": "8f35831d-93a0-59c8-8c60-848cfa25df5a",
+                  "backgroundColor": "#FFE9E1",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "334277a3-12f7-53f6-861c-4d59478dfa31",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "1074973a-25e5-5baa-b306-8f63a0d01f00",
+                      "children": [
+                        {
+                          "text": "實際成果",
+                          "color": "#522330",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "534b2c11-35d4-579b-8c51-739699ed89a3",
+                  "rowId": "8f35831d-93a0-59c8-8c60-848cfa25df5a",
+                  "backgroundColor": "#FFE9E1",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "2627d620-f29f-5b66-b58f-0fadb266b311",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "f50c794a-ed4e-5f99-bbec-412940b1de29",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "e25a7a2f-7097-5461-b4ee-db5557b9e4a6",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "d996608f-ac35-52fd-a2fb-ebeedee7a2d7",
+                  "rowId": "2627d620-f29f-5b66-b58f-0fadb266b311",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "61ae7525-8d4d-5a41-9c32-76bb1d1fb3f6",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "3ecc5e34-6a6f-5fc1-98fb-5b1dc2b158cd",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "534b2c11-35d4-579b-8c51-739699ed89a3",
+                  "rowId": "2627d620-f29f-5b66-b58f-0fadb266b311",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "791a4ca3-78f8-5747-b8b9-621704c06b7b",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "805b8f4f-c087-5183-b3e0-2edf0ebe92f2",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "05537137-39b0-596d-9cd4-0b1853c79d5a",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "d996608f-ac35-52fd-a2fb-ebeedee7a2d7",
+                  "rowId": "791a4ca3-78f8-5747-b8b9-621704c06b7b",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "541042d3-8fa4-5f1b-9789-cb542385aa27",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "a7377749-06a6-5452-a3f3-f2beb6fad519",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "534b2c11-35d4-579b-8c51-739699ed89a3",
+                  "rowId": "791a4ca3-78f8-5747-b8b9-621704c06b7b",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "d996608f-ac35-52fd-a2fb-ebeedee7a2d7",
+              "width": 300
+            },
+            {
+              "id": "534b2c11-35d4-579b-8c51-739699ed89a3",
+              "width": 300
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "74782170-e188-5e5e-9e52-ab43f821078f",
+          "children": [
+            {
+              "text": ""
             }
           ]
         },
         {
-          "id": "ab3875d7-0a08-4a8a-97cd-06eae8ad2325",
-          "type": "paragraph",
+          "type": "table",
+          "id": "92639c44-23b3-5c5e-b5ed-0d5a7e1ec629",
           "children": [
             {
-              "text": "•  [標題]     [存放位置]"
+              "id": "7bd6a00a-0b26-5876-a035-efa9733917f0",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "d122dcbe-19ed-50b2-b56b-1a9b5f15a443",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "bfecbd01-3ce4-5165-888a-0fecda3710c3",
+                      "children": [
+                        {
+                          "text": "接手人",
+                          "color": "#522330",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "5d018e8f-6dbf-5b9a-aa6e-074b22f72918",
+                  "rowId": "7bd6a00a-0b26-5876-a035-efa9733917f0",
+                  "backgroundColor": "#FFE9E1",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "77dbf46b-d9be-5373-b6a4-2a20fd250ba0",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "9abd438c-07d7-5786-8995-2eab1af89db9",
+                      "children": [
+                        {
+                          "text": "日期",
+                          "color": "#522330",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "47253386-9a9c-5e43-8e15-97dc67dada1d",
+                  "rowId": "7bd6a00a-0b26-5876-a035-efa9733917f0",
+                  "backgroundColor": "#FFE9E1",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "70c144c0-7bdd-53f0-9046-b1a479d36684",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "7da38697-f407-5766-9281-fa83a60eb1b8",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "d3e82dc9-3cef-589d-9a89-243bf6239716",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "5d018e8f-6dbf-5b9a-aa6e-074b22f72918",
+                  "rowId": "70c144c0-7bdd-53f0-9046-b1a479d36684",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "5ccb8f5e-e17b-54e6-92c3-57a97a2c9b26",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "442a7f9a-17e1-5a8c-a2a5-72c828a2f880",
+                      "children": [
+                        {
+                          "text": "04 / 15",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "47253386-9a9c-5e43-8e15-97dc67dada1d",
+                  "rowId": "70c144c0-7bdd-53f0-9046-b1a479d36684",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "5a9bdb49-c228-5bd8-9990-4d940de43df8",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "d3e00e51-5d7e-5019-80ed-f11a9806e858",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "8831e1ee-d958-5dd7-9cab-4969bdbe082d",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "5d018e8f-6dbf-5b9a-aa6e-074b22f72918",
+                  "rowId": "5a9bdb49-c228-5bd8-9990-4d940de43df8",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "93226052-af8e-52fa-9e75-d651ae47d394",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "216152f5-8a9b-5643-997f-285518a0cef4",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "47253386-9a9c-5e43-8e15-97dc67dada1d",
+                  "rowId": "5a9bdb49-c228-5bd8-9990-4d940de43df8",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
             }
-          ]
+          ],
+          "columns": [
+            {
+              "id": "5d018e8f-6dbf-5b9a-aa6e-074b22f72918",
+              "width": 300
+            },
+            {
+              "id": "47253386-9a9c-5e43-8e15-97dc67dada1d",
+              "width": 300
+            }
+          ],
+          "merges": []
         },
         {
-          "id": "ccdd4a21-3dba-4d5f-baf9-72d69e614fc0",
           "type": "paragraph",
+          "id": "c25fabb9-9b9a-539b-97ef-3efded3beead",
           "children": [
             {
-              "text": "•  [工具]     [權限申請渠道]"
-            }
-          ]
-        },
-        {
-          "id": "ced92f0b-9faf-4bc4-b2c1-5d5594a06210",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "04   確認紀錄",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "8666f0be-39a3-429c-a382-18a971563a04",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "具體事例  ·  接手人獨立生成一次月報並核對合計。"
-            }
-          ]
-        },
-        {
-          "id": "34540847-c6e7-4854-8155-9db64362a341",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [檢查方法]     [實際成果]"
-            }
-          ]
-        },
-        {
-          "id": "fc04a906-9081-4c67-9cb9-e4b92320fba8",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [接手人]     [日期]"
+              "text": ""
             }
           ]
         }

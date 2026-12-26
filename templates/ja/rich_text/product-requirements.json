@@ -3,214 +3,1443 @@
   "templates": [
     {
       "id": "4d5fcca0-1288-4b7e-8de8-787057899c46",
-      "edition": 1,
+      "edition": 2,
       "format": "rich_text",
       "title": "製品要件定義書 PRD",
       "category": "製品開発",
       "summary": "誰がどこで困り、どう解決を確認しますか？",
       "content": [
         {
-          "id": "5f8b2838-ef8e-4518-b18d-2726895e9a65",
           "type": "paragraph",
+          "id": "5223ed49-8e80-5767-ad43-171886b06354",
+          "children": [
+            {
+              "text": "  製品開発  ",
+              "color": "#067969",
+              "backgroundColor": "#DAF3EB",
+              "bold": true,
+              "fontSize": 13
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "id": "abf31aa1-d67a-5375-9b9b-806f57227099",
           "children": [
             {
               "text": "製品要件定義書 PRD",
+              "color": "#0D393C",
               "bold": true
             }
-          ]
+          ],
+          "title": "h1"
         },
         {
-          "id": "152f7192-658a-484b-b9c6-69c921d82ea6",
-          "type": "paragraph",
+          "type": "table",
+          "id": "e825bfa6-bdd9-5b66-9a74-7128530acf5e",
           "children": [
             {
-              "text": "[プロジェクト名]    ·    [担当者]    ·    [日付]"
+              "id": "70a0bf33-86b3-5176-a825-7414a8363108",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "e2c38b43-7f01-5354-8829-ffca5ac342c9",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "88481f90-2a23-5824-914c-30e874ce79dc",
+                      "children": [
+                        {
+                          "text": "プロジェクト名",
+                          "color": "#0D393C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "a4f1d093-8bcc-568f-a24a-8b68278c4fac",
+                  "rowId": "70a0bf33-86b3-5176-a825-7414a8363108",
+                  "backgroundColor": "#DAF3EB",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "d24985e1-e701-54b5-8d11-70d1b1848a50",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "d12ef325-9960-5dba-b5fb-46213beffe78",
+                      "children": [
+                        {
+                          "text": "担当者",
+                          "color": "#0D393C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "e458bb3b-f19a-569c-8d74-996450f6ef9a",
+                  "rowId": "70a0bf33-86b3-5176-a825-7414a8363108",
+                  "backgroundColor": "#DAF3EB",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "40c26d5f-a587-5f2b-8aa4-7d42798c9ff7",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "792c2548-b236-5601-a819-7923680c2d78",
+                      "children": [
+                        {
+                          "text": "日付",
+                          "color": "#0D393C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "14e43d4b-c825-543a-b8e3-0086cde8fb4b",
+                  "rowId": "70a0bf33-86b3-5176-a825-7414a8363108",
+                  "backgroundColor": "#DAF3EB",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "4d500f3f-9cba-5408-89af-e2897c577c65",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "56e0f8b1-b5a7-580a-81b9-c3a10aa7e47b",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "ae2acdb0-910e-5b08-82c6-e9c9b1916e07",
+                      "children": [
+                        {
+                          "text": "新規ユーザーガイド",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "a4f1d093-8bcc-568f-a24a-8b68278c4fac",
+                  "rowId": "4d500f3f-9cba-5408-89af-e2897c577c65",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "d807d650-8f4d-574e-8292-8f31bf1e8ce2",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "f4278456-8169-5f89-bbc0-ff19dc734a51",
+                      "children": [
+                        {
+                          "text": "[A]",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "e458bb3b-f19a-569c-8d74-996450f6ef9a",
+                  "rowId": "4d500f3f-9cba-5408-89af-e2897c577c65",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "b3698716-3f75-58e0-8fb8-2c5724df8b52",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "9bfa1553-100a-563b-b84e-d15cbd9d72d3",
+                      "children": [
+                        {
+                          "text": "04 / 15",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "14e43d4b-c825-543a-b8e3-0086cde8fb4b",
+                  "rowId": "4d500f3f-9cba-5408-89af-e2897c577c65",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "a4f1d093-8bcc-568f-a24a-8b68278c4fac",
+              "width": 200
+            },
+            {
+              "id": "e458bb3b-f19a-569c-8d74-996450f6ef9a",
+              "width": 200
+            },
+            {
+              "id": "14e43d4b-c825-543a-b8e3-0086cde8fb4b",
+              "width": 200
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "86e2d4f6-378e-56f9-a50f-4f32a1de14bc",
+          "children": [
+            {
+              "text": "誰がどこで困り、どう解決を確認しますか？",
+              "italic": true,
+              "color": "#546481",
+              "fontSize": 15
+            }
+          ],
+          "quote": true
+        },
+        {
+          "type": "paragraph",
+          "id": "ddaa1f63-e79e-5848-80d1-8ca71bb000ce",
+          "children": [
+            {
+              "text": " 01 ",
+              "color": "#067969",
+              "backgroundColor": "#DAF3EB",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  対象ユーザー",
+              "bold": true,
+              "color": "#0D393C"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "8d3bfa27-1082-5490-8d80-b17ee3378783",
+          "children": [
+            {
+              "text": "利用場面   ",
+              "bold": true,
+              "color": "#067969"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "264e54c3-1c28-42a2-bab9-b14a3126c9ae",
           "type": "paragraph",
+          "id": "13307200-6389-5fe5-8c01-a0fdf40ed64c",
           "children": [
             {
-              "text": "01   対象ユーザー",
-              "bold": true
+              "text": "現行の方法   ",
+              "bold": true,
+              "color": "#067969"
+            },
+            {
+              "text": "初回取り込みには3画面の操作が必要です。",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "91da9f0e-52f2-4326-99a7-7fb0b57ba805",
-          "type": "paragraph",
+          "type": "table",
+          "id": "40674a36-46cf-50bc-a2f6-5eb3fed1120e",
           "children": [
             {
-              "text": "•  [利用場面]"
+              "id": "85e5efaa-4ff7-5e4a-99f0-e6c610cb1d43",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "b15d5575-4f5a-5d34-b360-1494f88b679c",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "b3f3fa2a-b947-57a1-8786-7b5682c5339d",
+                      "children": [
+                        {
+                          "text": "困りごと",
+                          "color": "#0D393C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "e1cb17f2-238b-5739-9eea-6380540d2d56",
+                  "rowId": "85e5efaa-4ff7-5e4a-99f0-e6c610cb1d43",
+                  "backgroundColor": "#DAF3EB",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "da3f22b3-8de7-57e5-b12b-c5d7fbb61856",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "c11f9b8e-3765-52f2-abaf-f1eec921ba38",
+                      "children": [
+                        {
+                          "text": "データ・具体例",
+                          "color": "#0D393C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "a08fdd90-7732-5d4e-8444-9faaebf45525",
+                  "rowId": "85e5efaa-4ff7-5e4a-99f0-e6c610cb1d43",
+                  "backgroundColor": "#DAF3EB",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "b6b1e8e9-63ac-5759-ac11-636a46b6b8db",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "e08a8e5e-8e07-53c9-afd6-f7bd0f70f19b",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "2a22111f-9f37-54d0-970a-ac6f7fea7889",
+                      "children": [
+                        {
+                          "text": "初回取り込みには3画面の操作が必要です。",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "e1cb17f2-238b-5739-9eea-6380540d2d56",
+                  "rowId": "b6b1e8e9-63ac-5759-ac11-636a46b6b8db",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "365f1752-f50a-5aad-9f10-694bddfb5b23",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "b98030e9-1ca1-5361-84ac-d739ddb6646a",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "a08fdd90-7732-5d4e-8444-9faaebf45525",
+                  "rowId": "b6b1e8e9-63ac-5759-ac11-636a46b6b8db",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "e1cb17f2-238b-5739-9eea-6380540d2d56",
+              "width": 300
+            },
+            {
+              "id": "a08fdd90-7732-5d4e-8444-9faaebf45525",
+              "width": 300
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "249c0b64-af08-526b-a6e6-101a33532c7f",
+          "children": [
+            {
+              "text": ""
             }
           ]
         },
         {
-          "id": "773cbfaa-1563-4ff7-a011-75da7d742afc",
           "type": "paragraph",
+          "id": "cc26bc23-f36d-546c-a98e-02c98749b927",
           "children": [
             {
-              "text": "•  [現行の方法]"
+              "text": " 02 ",
+              "color": "#067969",
+              "backgroundColor": "#DAF3EB",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  目標",
+              "bold": true,
+              "color": "#0D393C"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "table",
+          "id": "13298f56-c3ee-5565-8bff-0fee555b4aee",
+          "children": [
+            {
+              "id": "9af161d2-f35d-5757-8a63-525985659809",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "00126443-f12f-5400-ad2d-a57c2463fd3f",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "5f300a8a-f2f3-5234-82a4-83eab807b7d7",
+                      "children": [
+                        {
+                          "text": "指標",
+                          "color": "#0D393C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "cdb0b4bd-1fc4-55c3-9cd0-2ffeff29e483",
+                  "rowId": "9af161d2-f35d-5757-8a63-525985659809",
+                  "backgroundColor": "#DAF3EB",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "434d3f01-39f7-5d2e-8f1c-e982b1a21aa4",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "e05ab1c0-f42f-550a-ba11-5f61b5cd59b3",
+                      "children": [
+                        {
+                          "text": "基準値",
+                          "color": "#0D393C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "743dad8d-cfce-54c9-97a0-ae123d4c432f",
+                  "rowId": "9af161d2-f35d-5757-8a63-525985659809",
+                  "backgroundColor": "#DAF3EB",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "7eb6dc92-28d7-5fdb-a893-3c5192e3b8b0",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "c176208f-d2a4-5e42-915d-b67c9b31fae8",
+                      "children": [
+                        {
+                          "text": "目標値",
+                          "color": "#0D393C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "5afe393f-d00a-59b2-87f6-1c253b02a367",
+                  "rowId": "9af161d2-f35d-5757-8a63-525985659809",
+                  "backgroundColor": "#DAF3EB",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "6bb9fbc2-3215-5f69-a6c2-3afe2a0f5671",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "5fb9f226-4720-5e23-b185-26f82722264d",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "2fde0c54-30d6-54c6-bb3c-b425cddb304e",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "cdb0b4bd-1fc4-55c3-9cd0-2ffeff29e483",
+                  "rowId": "6bb9fbc2-3215-5f69-a6c2-3afe2a0f5671",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "1a6daadc-d463-5263-ad0e-ea964d5bba7f",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "c142af7e-e578-5261-9dc3-ce8cf0c04dc7",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "743dad8d-cfce-54c9-97a0-ae123d4c432f",
+                  "rowId": "6bb9fbc2-3215-5f69-a6c2-3afe2a0f5671",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "5c5831b9-54c9-5d1e-b624-5aa1e923b71c",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "3b18053d-ad6a-5f16-aa78-3f53ece5ee36",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "5afe393f-d00a-59b2-87f6-1c253b02a367",
+                  "rowId": "6bb9fbc2-3215-5f69-a6c2-3afe2a0f5671",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "43c9cd9e-2860-5373-9055-e949ce4246e2",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "ee67ef3a-c088-59e5-9af0-c37b7109f4c3",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "53ce540b-c31e-57bd-9618-3076b8dcf7a1",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "cdb0b4bd-1fc4-55c3-9cd0-2ffeff29e483",
+                  "rowId": "43c9cd9e-2860-5373-9055-e949ce4246e2",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "683fcbef-b968-587d-bf37-43e4b9a1f8a6",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "925b671d-78c3-5fb5-9754-1a4fe2832eac",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "743dad8d-cfce-54c9-97a0-ae123d4c432f",
+                  "rowId": "43c9cd9e-2860-5373-9055-e949ce4246e2",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "ada4bd54-9fb2-5158-a2f3-03789866ba57",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "2c2baf53-0e03-550e-9f2d-a2a40f22233a",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "5afe393f-d00a-59b2-87f6-1c253b02a367",
+                  "rowId": "43c9cd9e-2860-5373-9055-e949ce4246e2",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "cdb0b4bd-1fc4-55c3-9cd0-2ffeff29e483",
+              "width": 200
+            },
+            {
+              "id": "743dad8d-cfce-54c9-97a0-ae123d4c432f",
+              "width": 200
+            },
+            {
+              "id": "5afe393f-d00a-59b2-87f6-1c253b02a367",
+              "width": 200
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "f28fa75e-eb75-5081-b4fb-605a4dcfb37d",
+          "children": [
+            {
+              "text": ""
             }
           ]
         },
         {
-          "id": "e1e25b0d-9e5c-4b11-8701-c7eac36f5d85",
           "type": "paragraph",
+          "id": "aa4b0408-2680-5b9f-9e3a-d34b6fb939a1",
           "children": [
             {
-              "text": "•  [困りごと]     [データ・具体例]"
+              "text": " 03 ",
+              "color": "#067969",
+              "backgroundColor": "#DAF3EB",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  範囲",
+              "bold": true,
+              "color": "#0D393C"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "table",
+          "id": "7f87438b-d1ea-5e46-a517-dfc2cf305931",
+          "children": [
+            {
+              "id": "ef2de775-7458-5492-b3c8-0b4d1afa914a",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "28aad73c-f313-501c-af15-161ad707b71c",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "e2c54108-db40-5eb2-a71d-e56ddca86e88",
+                      "children": [
+                        {
+                          "text": "機能",
+                          "color": "#0D393C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "dd48b507-29d5-5cdd-b386-0910122ba007",
+                  "rowId": "ef2de775-7458-5492-b3c8-0b4d1afa914a",
+                  "backgroundColor": "#DAF3EB",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "f8dc8176-b74c-5f62-a1d5-29cbfcb75394",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "cbc9b05e-fad4-5a9e-904b-099bb03ee4e1",
+                      "children": [
+                        {
+                          "text": "優先度",
+                          "color": "#0D393C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "cf18453e-50f4-5e00-b07f-ca0a92b4209c",
+                  "rowId": "ef2de775-7458-5492-b3c8-0b4d1afa914a",
+                  "backgroundColor": "#DAF3EB",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "7856958b-7590-58c0-87e3-593e85ceb4ed",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "abd3ca1d-5bb9-56d1-b6ce-cf93e28e1dfc",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "73160595-d54a-598d-9849-d3714ee602a0",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "dd48b507-29d5-5cdd-b386-0910122ba007",
+                  "rowId": "7856958b-7590-58c0-87e3-593e85ceb4ed",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "af8a2977-b2f3-57c1-8119-baa95510d3f4",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "9c1b2962-5cba-5665-9e86-81c5e45e8e39",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "cf18453e-50f4-5e00-b07f-ca0a92b4209c",
+                  "rowId": "7856958b-7590-58c0-87e3-593e85ceb4ed",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "dd48b507-29d5-5cdd-b386-0910122ba007",
+              "width": 300
+            },
+            {
+              "id": "cf18453e-50f4-5e00-b07f-ca0a92b4209c",
+              "width": 300
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "c06bd081-a96c-56f5-91c1-92f7fbc16d6d",
+          "children": [
+            {
+              "text": "対象外   ",
+              "bold": true,
+              "color": "#067969"
+            },
+            {
+              "text": "既存データの一括移行",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "15c69c46-7647-4530-a3c1-a66e4c0ee79d",
           "type": "paragraph",
+          "id": "37adb1e6-85d0-52a6-8051-7d7f788e0256",
           "children": [
             {
-              "text": "02   目標",
-              "bold": true
+              "text": " 04 ",
+              "color": "#067969",
+              "backgroundColor": "#DAF3EB",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  手順",
+              "bold": true,
+              "color": "#0D393C"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "affe57da-0836-5e9e-a012-08c43ed086ca",
+          "children": [
+            {
+              "text": "前提条件   ",
+              "bold": true,
+              "color": "#067969"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "027ee1c8-6a18-44a5-aca7-92f672c6f4cd",
-          "type": "paragraph",
+          "type": "table",
+          "id": "17b65ef4-f72d-5a13-a85c-e6199698c9f2",
           "children": [
             {
-              "text": "•  [指標]     [基準値]     [目標値]"
+              "id": "fcfcef3e-2cbe-587d-89e6-23155d50030f",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "8c502fb0-9d84-5f67-89fb-0628d140939a",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "f9ac1ba8-9f58-5ae0-a46d-026b63a2adba",
+                      "children": [
+                        {
+                          "text": "入力",
+                          "color": "#0D393C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "95632b03-8d10-58bf-8f8c-f4f34af6d3e9",
+                  "rowId": "fcfcef3e-2cbe-587d-89e6-23155d50030f",
+                  "backgroundColor": "#DAF3EB",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "c4ea27ff-986d-580c-8d3c-ba192ce978fa",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "105a263c-5d7c-5d3d-b169-0ad2e8baae38",
+                      "children": [
+                        {
+                          "text": "実施内容",
+                          "color": "#0D393C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "32f365f7-3f28-5749-ae70-37650e09e093",
+                  "rowId": "fcfcef3e-2cbe-587d-89e6-23155d50030f",
+                  "backgroundColor": "#DAF3EB",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "9976faaf-0650-558f-938b-5f0de80dd9dd",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "8340f032-c023-580a-91bd-cb0824163687",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "dd7a10d9-790d-5dcb-9500-2c92bbc49445",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "95632b03-8d10-58bf-8f8c-f4f34af6d3e9",
+                  "rowId": "9976faaf-0650-558f-938b-5f0de80dd9dd",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "61889f52-a01c-5de1-8ab3-fcfe60c59ac5",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "02e053e4-28f8-5dbc-a2cb-f8176c0b1a54",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "32f365f7-3f28-5749-ae70-37650e09e093",
+                  "rowId": "9976faaf-0650-558f-938b-5f0de80dd9dd",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "95632b03-8d10-58bf-8f8c-f4f34af6d3e9",
+              "width": 300
+            },
+            {
+              "id": "32f365f7-3f28-5749-ae70-37650e09e093",
+              "width": 300
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "41b35dab-7337-594d-b32b-da1537e60cd5",
+          "children": [
+            {
+              "text": "出力   ",
+              "bold": true,
+              "color": "#067969"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "77d9a34d-90fe-4343-95f1-099d47e04866",
           "type": "paragraph",
+          "id": "51c5daed-2e72-54e6-8983-7e9f89348a47",
           "children": [
             {
-              "text": "03   範囲",
-              "bold": true
+              "text": " 05 ",
+              "color": "#067969",
+              "backgroundColor": "#DAF3EB",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  例外",
+              "bold": true,
+              "color": "#0D393C"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "paragraph",
+          "id": "571ef5e6-1b99-54b3-8f50-a8a040f74654",
+          "children": [
+            {
+              "text": " 具体例 ",
+              "bold": true,
+              "backgroundColor": "#DAF3EB",
+              "color": "#067969",
+              "fontSize": 14
+            },
+            {
+              "text": "   検索語を消すと一覧が元の位置に戻る。",
+              "color": "#40526D",
+              "fontSize": 15
             }
           ]
         },
         {
-          "id": "6bb216ef-7cb4-470a-91d7-70ad49bd4557",
           "type": "paragraph",
+          "id": "b2337bec-4bde-599d-af2e-0e1f6fef198d",
           "children": [
             {
-              "text": "•  [機能]     [優先度]"
+              "text": "発生条件   ",
+              "bold": true,
+              "color": "#067969"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "977125a3-cbcc-498a-a827-f0f6d4bdfc88",
           "type": "paragraph",
+          "id": "64bdcd00-5c44-5404-82c2-b6f924f87bae",
           "children": [
             {
-              "text": "•  [対象外]"
+              "text": "期待する結果   ",
+              "bold": true,
+              "color": "#067969"
+            },
+            {
+              "text": "…",
+              "color": "#43546D"
             }
           ]
         },
         {
-          "id": "ac6fac13-58aa-4377-bf70-219743f6402a",
           "type": "paragraph",
+          "id": "312a446d-2e40-5406-8b14-a53b9bc70569",
           "children": [
             {
-              "text": "04   手順",
-              "bold": true
+              "text": " 06 ",
+              "color": "#067969",
+              "backgroundColor": "#DAF3EB",
+              "bold": true,
+              "fontSize": 16
+            },
+            {
+              "text": "  受け入れ条件",
+              "bold": true,
+              "color": "#0D393C"
+            }
+          ],
+          "title": "h2"
+        },
+        {
+          "type": "table",
+          "id": "aa869fef-1302-5438-9b71-cc50907cede9",
+          "children": [
+            {
+              "id": "89c21fe7-0165-5bd0-b4ff-4706b24f6e99",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "a0fb7499-d687-5868-b4dd-0c248649b74f",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "58f0e1d7-c519-5bf9-819d-1067b1ffc80b",
+                      "children": [
+                        {
+                          "text": "利用場面",
+                          "color": "#0D393C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "5e2245a3-98e3-5feb-88b8-dd7fdfc6add5",
+                  "rowId": "89c21fe7-0165-5bd0-b4ff-4706b24f6e99",
+                  "backgroundColor": "#DAF3EB",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "47ce7dea-7c6e-5d24-bc42-441b24fa4cfc",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "68c5ea03-a50a-55d0-af20-c0f0d1d989d5",
+                      "children": [
+                        {
+                          "text": "実施内容",
+                          "color": "#0D393C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "a0c311a4-cf2f-5799-bbcb-dedd0ea4424a",
+                  "rowId": "89c21fe7-0165-5bd0-b4ff-4706b24f6e99",
+                  "backgroundColor": "#DAF3EB",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "8fe1808e-a34b-5f54-88ef-5503f48a2fed",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "15f6cead-28a5-5155-b800-12dcb60815a1",
+                      "children": [
+                        {
+                          "text": "期待する結果",
+                          "color": "#0D393C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "1b323adf-0bb5-5c07-b53f-294e8dd1951d",
+                  "rowId": "89c21fe7-0165-5bd0-b4ff-4706b24f6e99",
+                  "backgroundColor": "#DAF3EB",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "81f23da6-bef4-5f3e-be4e-0432f3ccdfd4",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "d602f415-1823-56cc-a44f-d75d021ba0bf",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "d7eb4ccc-8211-562e-a116-c2850d3d2a2b",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "5e2245a3-98e3-5feb-88b8-dd7fdfc6add5",
+                  "rowId": "81f23da6-bef4-5f3e-be4e-0432f3ccdfd4",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "7d5f1ec7-d7f5-5d19-b401-53d0185432ed",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "a9119a35-ac4e-5ae1-808e-0524612f2f03",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "a0c311a4-cf2f-5799-bbcb-dedd0ea4424a",
+                  "rowId": "81f23da6-bef4-5f3e-be4e-0432f3ccdfd4",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "d79e9b1c-0834-572c-bdb5-be8984aec8ec",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "eb8fdbec-8ea2-54b5-9005-51e32a68dbd3",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "1b323adf-0bb5-5c07-b53f-294e8dd1951d",
+                  "rowId": "81f23da6-bef4-5f3e-be4e-0432f3ccdfd4",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "030bc93a-c42e-56c9-a77c-b6909691aeb7",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "7773e897-f10e-5914-b0a6-01f6e300c031",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "aa921537-9a46-5984-b30e-97c46f575c48",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "5e2245a3-98e3-5feb-88b8-dd7fdfc6add5",
+                  "rowId": "030bc93a-c42e-56c9-a77c-b6909691aeb7",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "0d1f001b-6aeb-57f5-9a40-7f9f0e69e29a",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "d3964f38-6bae-5f07-b952-9d0508f2ec0f",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "a0c311a4-cf2f-5799-bbcb-dedd0ea4424a",
+                  "rowId": "030bc93a-c42e-56c9-a77c-b6909691aeb7",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "ab8a743d-5598-5f38-87a0-7a8ad18ed09b",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "55178f99-8975-5841-8a13-d52551dfa26f",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "1b323adf-0bb5-5c07-b53f-294e8dd1951d",
+                  "rowId": "030bc93a-c42e-56c9-a77c-b6909691aeb7",
+                  "backgroundColor": "#F7F9FC",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            }
+          ],
+          "columns": [
+            {
+              "id": "5e2245a3-98e3-5feb-88b8-dd7fdfc6add5",
+              "width": 200
+            },
+            {
+              "id": "a0c311a4-cf2f-5799-bbcb-dedd0ea4424a",
+              "width": 200
+            },
+            {
+              "id": "1b323adf-0bb5-5c07-b53f-294e8dd1951d",
+              "width": 200
+            }
+          ],
+          "merges": []
+        },
+        {
+          "type": "paragraph",
+          "id": "0fb07cc5-6e5c-52d3-a609-ced71340ea79",
+          "children": [
+            {
+              "text": ""
             }
           ]
         },
         {
-          "id": "824d89b4-b89c-4df8-91ff-34cb15c30f94",
-          "type": "paragraph",
+          "type": "table",
+          "id": "1097daba-866f-5d51-bf75-2f62785aea08",
           "children": [
             {
-              "text": "1.  [前提条件]"
+              "id": "609eb283-3225-5442-ae2e-267fc95ac597",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "5e07f044-965e-5f90-be19-b671e6414ccd",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "9433d63a-b262-516c-87e7-af29ce007512",
+                      "children": [
+                        {
+                          "text": "確認方法",
+                          "color": "#0D393C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "9cd774bb-111e-576e-a5b9-bb724cd212b4",
+                  "rowId": "609eb283-3225-5442-ae2e-267fc95ac597",
+                  "backgroundColor": "#DAF3EB",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "b1b8834a-0b23-517d-8831-59e24e6e59a9",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "043df4dc-e05f-57e4-8309-d1ceb0bf6d66",
+                      "children": [
+                        {
+                          "text": "確認者",
+                          "color": "#0D393C",
+                          "bold": true,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "23cd1163-321b-5f0d-b76f-514cbae4dc3c",
+                  "rowId": "609eb283-3225-5442-ae2e-267fc95ac597",
+                  "backgroundColor": "#DAF3EB",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
+            },
+            {
+              "id": "b2f0e574-031d-544c-8b86-b6ca09be8c72",
+              "type": "table-row",
+              "children": [
+                {
+                  "type": "table-cell",
+                  "id": "4a58e139-1384-55fd-b169-dcc31592dc1b",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "32de852b-9d22-5282-b9ac-0ef625c89d4a",
+                      "children": [
+                        {
+                          "text": "",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "9cd774bb-111e-576e-a5b9-bb724cd212b4",
+                  "rowId": "b2f0e574-031d-544c-8b86-b6ca09be8c72",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                },
+                {
+                  "type": "table-cell",
+                  "id": "874a45e6-d8c0-5f8e-ad42-1ff56785696a",
+                  "children": [
+                    {
+                      "type": "paragraph",
+                      "id": "20c437ef-1d05-521c-8d21-649a25406818",
+                      "children": [
+                        {
+                          "text": "[B]",
+                          "color": "#374860",
+                          "bold": false,
+                          "fontSize": 14
+                        }
+                      ]
+                    }
+                  ],
+                  "columnId": "23cd1163-321b-5f0d-b76f-514cbae4dc3c",
+                  "rowId": "b2f0e574-031d-544c-8b86-b6ca09be8c72",
+                  "backgroundColor": "#FFFFFF",
+                  "verticalAlign": "middle"
+                }
+              ],
+              "height": 40
             }
-          ]
+          ],
+          "columns": [
+            {
+              "id": "9cd774bb-111e-576e-a5b9-bb724cd212b4",
+              "width": 300
+            },
+            {
+              "id": "23cd1163-321b-5f0d-b76f-514cbae4dc3c",
+              "width": 300
+            }
+          ],
+          "merges": []
         },
         {
-          "id": "1cc46a57-e89d-4623-b060-d7dcf951e50a",
           "type": "paragraph",
+          "id": "9c15f719-88f9-56ff-9fc0-7e0bf84ba481",
           "children": [
             {
-              "text": "2.  [入力]     [実施内容]"
-            }
-          ]
-        },
-        {
-          "id": "b8daf5ef-22ea-4729-a14a-ebaa7abd98b4",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "3.  [出力]"
-            }
-          ]
-        },
-        {
-          "id": "636d9af4-1b07-4414-b860-078db41101d7",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "05   例外",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "1799050c-694d-4936-8c45-458c16a0b410",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "具体例  ·  検索語を消すと一覧が元の位置に戻る。"
-            }
-          ]
-        },
-        {
-          "id": "05ec1039-caaa-435e-905a-3ee38915af23",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [発生条件]"
-            }
-          ]
-        },
-        {
-          "id": "02f0048c-edf8-4695-a579-84e99c3cef63",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [期待する結果]"
-            }
-          ]
-        },
-        {
-          "id": "c1ad4397-c6d1-4655-8e71-f09356b4c904",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "06   受け入れ条件",
-              "bold": true
-            }
-          ]
-        },
-        {
-          "id": "c07837a3-efc8-4ca6-b408-67bac63d6df1",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [利用場面]     [実施内容]     [期待する結果]"
-            }
-          ]
-        },
-        {
-          "id": "a4b0b790-c0f5-4e4e-b9a1-89b4c6558c78",
-          "type": "paragraph",
-          "children": [
-            {
-              "text": "•  [確認方法]     [確認者]"
+              "text": ""
             }
           ]
         }

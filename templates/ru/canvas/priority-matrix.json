@@ -3,7 +3,7 @@
   "templates": [
     {
       "id": "c3ef7e2c-9d90-469b-9c34-1049e001e9a8",
-      "edition": 1,
+      "edition": 2,
       "format": "canvas",
       "title": "Матрица приоритетов",
       "category": "Личные дела",
@@ -14,206 +14,394 @@
         "scene": {
           "children": [
             {
-              "id": "ef459ce6-8011-4adb-9bb2-2303b227bb7a",
+              "id": "17a011b3-8c4b-5fb7-add6-e9422a4425c6",
+              "tag": "Rect",
+              "x": 96,
+              "y": 79,
+              "width": 7,
+              "height": 58,
+              "fill": "#0D393C",
+              "cornerRadius": 3
+            },
+            {
+              "id": "cbe91b98-85f6-5ade-95e3-ba2489c211a2",
               "tag": "Text",
-              "x": 98,
-              "y": 73,
+              "x": 120,
+              "y": 72,
               "text": "Матрица приоритетов",
-              "fontSize": 32,
-              "fill": "#19334B"
+              "fontSize": 30,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "ac13761d-ef2c-412b-a8a2-da4199e7120e",
+              "id": "f2cb9b00-37d7-5bab-b069-faf8cb0ed045",
               "tag": "Text",
-              "x": 98,
-              "y": 117,
+              "x": 120,
+              "y": 114,
               "text": "Решите, что сделать, запланировать, поручить или отменить.",
-              "fontSize": 17,
-              "fill": "#42566A"
+              "fontSize": 16,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "428489a1-0fa9-422b-a342-3765e0c5158b",
+              "id": "9aebc253-9350-5868-ab9d-e52b24154828",
               "tag": "Rect",
-              "x": 98,
-              "y": 173,
-              "width": 447,
-              "height": 222,
-              "fill": "#E3F3ED",
+              "x": 96,
+              "y": 164,
+              "width": 448,
+              "height": 217,
+              "fill": "#E5EDFE",
               "cornerRadius": 15
             },
             {
-              "id": "db9dd21a-89a1-46ad-85e3-f6dbb213f2f2",
-              "tag": "Text",
-              "x": 120,
-              "y": 193,
-              "text": "01   /   Важно и срочно",
-              "fontSize": 16,
-              "fill": "#19334B"
+              "id": "28671744-78ed-5e2e-a7be-727649e7328b",
+              "tag": "Rect",
+              "x": 114,
+              "y": 184,
+              "width": 40,
+              "height": 26,
+              "fill": "#315DC4",
+              "cornerRadius": 6
             },
             {
-              "id": "782fb10e-b675-483a-8621-96ab97e36a1b",
+              "id": "f74777f5-d116-5831-a983-957193578498",
               "tag": "Text",
-              "x": 120,
-              "y": 227,
+              "x": 122,
+              "y": 188,
+              "text": "01",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "ef8d42e7-3d98-58f2-91d6-a0aa0d39ccdd",
+              "tag": "Text",
+              "x": 168,
+              "y": 187,
+              "text": "Важно и срочно",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#315DC4"
+            },
+            {
+              "id": "f1bb1635-373b-5f6e-a0f7-fabe1181c7d9",
+              "tag": "Text",
+              "x": 116,
+              "y": 221,
               "text": "Сделать сейчас",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "af00d4c9-7088-49d2-8903-a88138cda606",
+              "id": "2951b32f-3419-57d0-9fe1-ce35ea70924c",
+              "tag": "Rect",
+              "x": 115,
+              "y": 267,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "c010975f-28d7-5af4-aa11-04e2bb92bb4c",
               "tag": "Text",
-              "x": 120,
-              "y": 288,
+              "x": 128,
+              "y": 277,
               "text": "[Задача]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "79391731-b0bd-4689-a234-d752520ffaf6",
+              "id": "44e7330a-d56d-5da2-99bf-e52ca8039fc8",
+              "tag": "Rect",
+              "x": 115,
+              "y": 319,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "79d880b6-4705-5618-9885-c30da29742d5",
               "tag": "Text",
-              "x": 120,
-              "y": 335,
+              "x": 128,
+              "y": 329,
               "text": "[Срок]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "be28cba4-e64d-4661-a837-9adf6334954c",
+              "id": "90e028a4-f5b3-5637-820e-7a547c0832b8",
               "tag": "Rect",
-              "x": 561,
-              "y": 173,
-              "width": 447,
-              "height": 222,
-              "fill": "#FFF1D6",
+              "x": 558,
+              "y": 164,
+              "width": 448,
+              "height": 217,
+              "fill": "#F5E9FF",
               "cornerRadius": 15
             },
             {
-              "id": "3e3a696d-f7be-4e0b-a3f1-1800563270e9",
-              "tag": "Text",
-              "x": 583,
-              "y": 193,
-              "text": "02   /   Важно, не срочно",
-              "fontSize": 16,
-              "fill": "#19334B"
+              "id": "515abc3e-e60b-5eea-9f23-7e9a4eca1fc5",
+              "tag": "Rect",
+              "x": 576,
+              "y": 184,
+              "width": 40,
+              "height": 26,
+              "fill": "#8649BD",
+              "cornerRadius": 6
             },
             {
-              "id": "35399740-c812-4a29-ab4a-d5eba9c8a590",
+              "id": "dd99860d-6f67-53fc-9cfa-072f7a0754d8",
               "tag": "Text",
-              "x": 583,
-              "y": 227,
+              "x": 584,
+              "y": 188,
+              "text": "02",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "2d5b5b96-4570-5c45-a540-e02b1db1eecf",
+              "tag": "Text",
+              "x": 630,
+              "y": 187,
+              "text": "Важно, не срочно",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#8649BD"
+            },
+            {
+              "id": "e3dfb422-0db7-540c-8e13-70f342a84656",
+              "tag": "Text",
+              "x": 578,
+              "y": 221,
               "text": "Запланировать",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "be698d0d-425f-4dae-88c0-f6a970a2b0ee",
+              "id": "1b30a503-c470-51f5-91db-007a780e1fec",
+              "tag": "Rect",
+              "x": 577,
+              "y": 267,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "de8e1adb-c84b-55ed-8d49-594674e832fa",
               "tag": "Text",
-              "x": 583,
-              "y": 288,
+              "x": 590,
+              "y": 277,
               "text": "[Задача]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "f3d55c9e-c001-4932-a1b5-4f95fbce92d6",
+              "id": "185d0476-a028-570e-85fd-670cd79de4e7",
+              "tag": "Rect",
+              "x": 577,
+              "y": 319,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "0a806fdb-e46a-52e5-acb5-e79baedf7c5c",
               "tag": "Text",
-              "x": 583,
-              "y": 335,
+              "x": 590,
+              "y": 329,
               "text": "[Время]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "4be376eb-3876-48d9-9ddd-2a443907c8ad",
+              "id": "914146b6-5f55-51ea-94e5-ef265194034e",
               "tag": "Rect",
-              "x": 98,
-              "y": 411,
-              "width": 447,
-              "height": 222,
-              "fill": "#E4ECFF",
+              "x": 96,
+              "y": 395,
+              "width": 448,
+              "height": 217,
+              "fill": "#DFF4EA",
               "cornerRadius": 15
             },
             {
-              "id": "62e84781-c9b9-4602-80ed-15980c714111",
-              "tag": "Text",
-              "x": 120,
-              "y": 431,
-              "text": "03   /   Срочно, неважно",
-              "fontSize": 16,
-              "fill": "#19334B"
+              "id": "231951f8-32bc-56ca-9abe-8e0fb10d0ef5",
+              "tag": "Rect",
+              "x": 114,
+              "y": 415,
+              "width": 40,
+              "height": 26,
+              "fill": "#0A725D",
+              "cornerRadius": 6
             },
             {
-              "id": "1589021e-a7f7-4688-bc1e-081217d08275",
+              "id": "3dc64c7a-2816-5c96-9ed1-292759b70cb6",
               "tag": "Text",
-              "x": 120,
-              "y": 465,
+              "x": 122,
+              "y": 419,
+              "text": "03",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "24a58a27-dc71-54cf-b811-0b1777f01815",
+              "tag": "Text",
+              "x": 168,
+              "y": 418,
+              "text": "Срочно, неважно",
+              "fontSize": 16,
+              "fontWeight": 700,
+              "fill": "#0A725D"
+            },
+            {
+              "id": "6da96f13-dfc0-52f7-b4a2-a67aae3e04c1",
+              "tag": "Text",
+              "x": 116,
+              "y": 452,
               "text": "Делегировать",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "9bbdc977-9afc-44f3-a25b-2ad9f67611fa",
-              "tag": "Text",
-              "x": 120,
-              "y": 526,
-              "text": "[Задача]",
-              "fontSize": 20,
-              "fill": "#19334B"
-            },
-            {
-              "id": "0fdeb242-11bd-4af1-854d-29e693dcfbde",
-              "tag": "Text",
-              "x": 120,
-              "y": 573,
-              "text": "[Ответственный]",
-              "fontSize": 20,
-              "fill": "#19334B"
-            },
-            {
-              "id": "c02a7adb-5610-4f53-975a-c45b2df81530",
+              "id": "e29cacb5-45e0-594e-9715-035553cbdda7",
               "tag": "Rect",
-              "x": 561,
-              "y": 411,
-              "width": 447,
-              "height": 222,
-              "fill": "#F9E6EA",
+              "x": 115,
+              "y": 498,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "31e109e0-eda3-5ba7-aa5e-3e9e81447617",
+              "tag": "Text",
+              "x": 128,
+              "y": 508,
+              "text": "[Задача]",
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
+            },
+            {
+              "id": "2bf6534a-01d8-534f-9e5d-916578730d3e",
+              "tag": "Rect",
+              "x": 115,
+              "y": 550,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "fd00df66-f752-5ad5-a12d-b5840a769e40",
+              "tag": "Text",
+              "x": 128,
+              "y": 560,
+              "text": "[Ответственный]",
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
+            },
+            {
+              "id": "417cffd5-fd14-54cb-963c-de7e5799b5f9",
+              "tag": "Rect",
+              "x": 558,
+              "y": 395,
+              "width": 448,
+              "height": 217,
+              "fill": "#FFF0D9",
               "cornerRadius": 15
             },
             {
-              "id": "9474a2a8-9b28-4bdb-a4ae-c03308afa359",
+              "id": "86620478-c80b-5a36-ac8b-89f1899259ca",
+              "tag": "Rect",
+              "x": 576,
+              "y": 415,
+              "width": 40,
+              "height": 26,
+              "fill": "#A95512",
+              "cornerRadius": 6
+            },
+            {
+              "id": "9985269a-79e8-5c41-86e1-b649ff032011",
               "tag": "Text",
-              "x": 583,
-              "y": 431,
-              "text": "04   /   Низкий приоритет",
+              "x": 584,
+              "y": 419,
+              "text": "04",
+              "fontSize": 15,
+              "fontWeight": 700,
+              "fill": "#FFFFFF"
+            },
+            {
+              "id": "9d52cbc0-6661-51ce-9dc6-8bd3bf257368",
+              "tag": "Text",
+              "x": 630,
+              "y": 418,
+              "text": "Низкий приоритет",
               "fontSize": 16,
-              "fill": "#19334B"
+              "fontWeight": 700,
+              "fill": "#A95512"
             },
             {
-              "id": "dc92943d-ee1c-4009-8c3f-63cd8e767548",
+              "id": "2ec4af0c-5c5e-5bff-ae6e-b8e057e7bc26",
               "tag": "Text",
-              "x": 583,
-              "y": 465,
+              "x": 578,
+              "y": 452,
               "text": "Убрать или отложить",
-              "fontSize": 27,
-              "fill": "#19334B"
+              "fontSize": 25,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "a901a545-aeed-480e-a9c0-fee5f4b55e66",
+              "id": "c9811849-eb1e-5458-8207-6736fb207945",
+              "tag": "Rect",
+              "x": 577,
+              "y": 498,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "b7570bc1-9aa1-5ea8-b8bf-f34825bb479d",
               "tag": "Text",
-              "x": 583,
-              "y": 526,
+              "x": 590,
+              "y": 508,
               "text": "[Задача]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "fed7de81-6f99-43ec-9ac8-e6381746ba09",
+              "id": "01de84f8-3f11-5e38-9ded-d7faf9fcad92",
+              "tag": "Rect",
+              "x": 577,
+              "y": 550,
+              "width": 410,
+              "height": 43,
+              "fill": "#FFFFFF",
+              "cornerRadius": 7
+            },
+            {
+              "id": "965a4132-6516-54ac-a8a1-978ef98366e1",
               "tag": "Text",
-              "x": 583,
-              "y": 573,
+              "x": 590,
+              "y": 560,
               "text": "[Причина изменений]",
-              "fontSize": 20,
-              "fill": "#19334B"
+              "fontSize": 17,
+              "fontWeight": 400,
+              "fill": "#203048"
             }
           ]
         }

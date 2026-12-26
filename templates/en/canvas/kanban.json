@@ -3,7 +3,7 @@
   "templates": [
     {
       "id": "e4f86a75-ad30-4413-a93f-2978b9748ae9",
-      "edition": 1,
+      "edition": 2,
       "format": "canvas",
       "title": "Project kanban board",
       "category": "Teamwork",
@@ -14,284 +14,424 @@
         "scene": {
           "children": [
             {
-              "id": "f8997738-113e-4c44-bae1-37523506499a",
+              "id": "9dc398bf-e6ba-56a8-ba88-a12c4a639e42",
+              "tag": "Rect",
+              "x": 96,
+              "y": 79,
+              "width": 7,
+              "height": 58,
+              "fill": "#0D393C",
+              "cornerRadius": 3
+            },
+            {
+              "id": "3e7c79f5-96a8-5915-9157-bff116f329d9",
               "tag": "Text",
-              "x": 98,
-              "y": 73,
+              "x": 120,
+              "y": 72,
               "text": "Project kanban board",
-              "fontSize": 32,
-              "fill": "#19334B"
+              "fontSize": 30,
+              "fontWeight": 700,
+              "fill": "#0D393C"
             },
             {
-              "id": "2147169e-0bc0-414b-9104-fb5f6e55858b",
+              "id": "a6071926-9f40-5bfd-b930-f4f35f36574d",
               "tag": "Text",
-              "x": 98,
-              "y": 117,
+              "x": 120,
+              "y": 114,
               "text": "Move task cards from the backlog through work in progress to completion.",
-              "fontSize": 17,
-              "fill": "#42566A"
+              "fontSize": 16,
+              "fontWeight": 400,
+              "fill": "#203048"
             },
             {
-              "id": "73991df6-c3ed-4b45-b88c-a26415d436a7",
+              "id": "e846a039-7817-56c3-ad5e-e5b3e764cb9c",
               "tag": "Rect",
-              "x": 98,
-              "y": 173,
-              "width": 292,
-              "height": 453,
-              "fill": "#E3F3ED",
-              "cornerRadius": 15
+              "x": 96,
+              "y": 164,
+              "width": 294,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
             },
             {
-              "id": "5edea245-8bc7-4577-908f-bdea26c8f0d9",
+              "id": "08167f85-3226-5db4-9238-9bb2fc3bf245",
+              "tag": "Rect",
+              "x": 96,
+              "y": 164,
+              "width": 294,
+              "height": 67,
+              "fill": "#E5EDFE",
+              "cornerRadius": 12
+            },
+            {
+              "id": "8716dace-d263-5c1d-81b7-ad1cf5589c04",
+              "tag": "Rect",
+              "x": 111,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#315DC4",
+              "cornerRadius": 3
+            },
+            {
+              "id": "84aded1d-3b6b-53f1-a680-3f3c3dbccf2a",
               "tag": "Text",
-              "x": 117,
+              "x": 110,
               "y": 192,
-              "text": "01   /   03",
-              "fontSize": 15,
-              "fill": "#19334B"
-            },
-            {
-              "id": "59044f08-8a3a-41c2-b60d-aefd605a9366",
-              "tag": "Text",
-              "x": 117,
-              "y": 227,
               "text": "To do",
-              "fontSize": 24,
-              "fill": "#19334B"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#315DC4"
             },
             {
-              "id": "2e5c8909-0730-409f-8960-029f3ae8c39f",
+              "id": "3518ac90-9701-5287-96fc-ab73a62ba5ba",
               "tag": "Group",
-              "x": 112,
-              "y": 282,
+              "x": 108,
+              "y": 246,
               "children": [
                 {
-                  "id": "60997bed-e02e-4f25-9e39-73dbba9f6938",
+                  "id": "b1a6fdca-6e39-5e98-a037-17b6c1da6892",
                   "tag": "Rect",
                   "x": 0,
                   "y": 0,
-                  "width": 264,
+                  "width": 270,
                   "height": 137,
                   "fill": "#FFFFFF",
-                  "cornerRadius": 15
+                  "cornerRadius": 10
                 },
                 {
-                  "id": "114aa370-2210-44b6-98b9-6d31b20f18b2",
+                  "id": "1dd96e5e-592e-56c1-9614-80cc9c5e2ffa",
+                  "tag": "Rect",
+                  "x": 15,
+                  "y": 15,
+                  "width": 48,
+                  "height": 21,
+                  "fill": "#E5EDFE",
+                  "cornerRadius": 6
+                },
+                {
+                  "id": "a53f2839-b774-5442-9e61-c86d49f1d9af",
+                  "tag": "Text",
+                  "x": 21,
+                  "y": 17,
+                  "text": "# 03",
+                  "fontSize": 13,
+                  "fontWeight": 700,
+                  "fill": "#315DC4"
+                },
+                {
+                  "id": "113a6d91-8337-5382-9d99-e4091d0921c6",
                   "tag": "Text",
                   "x": 16,
-                  "y": 16,
+                  "y": 44,
                   "text": "Testing",
-                  "fontSize": 22,
-                  "fill": "#19334B"
+                  "fontSize": 21,
+                  "fontWeight": 700,
+                  "fill": "#0D393C"
                 },
                 {
-                  "id": "f7e5a261-da0b-4241-9d4e-79ccf985a789",
+                  "id": "8c7c7ce2-68db-5ea0-8538-69dc5f1b193c",
                   "tag": "Text",
                   "x": 16,
-                  "y": 60,
+                  "y": 87,
                   "text": "[Owner]",
-                  "fontSize": 16,
-                  "fill": "#19334B"
+                  "fontSize": 15,
+                  "fontWeight": 400,
+                  "fill": "#203048"
                 },
                 {
-                  "id": "b7dff0d9-a217-4546-ad8e-c389767a0791",
+                  "id": "43413d3b-602a-5c0d-bfe2-33c6837371f6",
                   "tag": "Text",
                   "x": 16,
-                  "y": 93,
+                  "y": 108,
                   "text": "[Due date]",
-                  "fontSize": 16,
-                  "fill": "#19334B"
+                  "fontSize": 14,
+                  "fontWeight": 400,
+                  "fill": "#566885"
                 }
               ]
             },
             {
-              "id": "ee9bf841-2740-4495-b658-1d8bc780b3e4",
+              "id": "b523165c-3cf3-5c8b-8f90-c29df3e6155b",
               "tag": "Group",
-              "x": 112,
-              "y": 439,
+              "x": 108,
+              "y": 396,
               "children": [
                 {
-                  "id": "a3da78a0-8dd4-40a3-a5ca-07a2be2bad84",
+                  "id": "6c615707-3633-5d6d-9594-ed86d09df63b",
                   "tag": "Rect",
                   "x": 0,
                   "y": 0,
-                  "width": 264,
+                  "width": 270,
                   "height": 137,
                   "fill": "#FFFFFF",
-                  "cornerRadius": 15
+                  "cornerRadius": 10
                 },
                 {
-                  "id": "16ff6be3-1581-44f8-a40d-3fe2feffea83",
+                  "id": "c987b075-d5b3-5fa7-8a18-28a2b36d0c44",
+                  "tag": "Rect",
+                  "x": 15,
+                  "y": 15,
+                  "width": 48,
+                  "height": 21,
+                  "fill": "#E5EDFE",
+                  "cornerRadius": 6
+                },
+                {
+                  "id": "14f78bef-ba67-5051-9637-d8ef74738d60",
+                  "tag": "Text",
+                  "x": 21,
+                  "y": 17,
+                  "text": "# 04",
+                  "fontSize": 13,
+                  "fontWeight": 700,
+                  "fill": "#315DC4"
+                },
+                {
+                  "id": "530cfcfd-714f-5660-9877-a43f46ddbeec",
                   "tag": "Text",
                   "x": 16,
-                  "y": 16,
+                  "y": 44,
                   "text": "Launch",
-                  "fontSize": 22,
-                  "fill": "#19334B"
+                  "fontSize": 21,
+                  "fontWeight": 700,
+                  "fill": "#0D393C"
                 },
                 {
-                  "id": "7050e70a-782a-4256-a388-c9fbaaac9aba",
+                  "id": "8a469507-801a-5571-93e5-5d83b6f3fe58",
                   "tag": "Text",
                   "x": 16,
-                  "y": 60,
+                  "y": 87,
                   "text": "[Owner]",
-                  "fontSize": 16,
-                  "fill": "#19334B"
+                  "fontSize": 15,
+                  "fontWeight": 400,
+                  "fill": "#203048"
                 },
                 {
-                  "id": "6676d5fa-f3af-4f2f-a826-0bf791664dac",
+                  "id": "865c66f8-5c84-58a6-9aec-a8d5941368e5",
                   "tag": "Text",
                   "x": 16,
-                  "y": 93,
+                  "y": 108,
                   "text": "[Due date]",
-                  "fontSize": 16,
-                  "fill": "#19334B"
+                  "fontSize": 14,
+                  "fontWeight": 400,
+                  "fill": "#566885"
                 }
               ]
             },
             {
-              "id": "cfaefdbe-ba6c-4a7e-bcad-9a05adff0900",
+              "id": "5bba7ce0-3f34-5ddf-90c0-2948911f9b5c",
               "tag": "Rect",
-              "x": 406,
-              "y": 173,
-              "width": 292,
-              "height": 453,
-              "fill": "#FFF1D6",
-              "cornerRadius": 15
+              "x": 404,
+              "y": 164,
+              "width": 294,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
             },
             {
-              "id": "428f8452-1d6f-423e-b2c5-b756faa197f7",
+              "id": "c36d4832-eaa8-5af6-805d-3b75eaf74918",
+              "tag": "Rect",
+              "x": 404,
+              "y": 164,
+              "width": 294,
+              "height": 67,
+              "fill": "#F5E9FF",
+              "cornerRadius": 12
+            },
+            {
+              "id": "b7d590fe-3594-59d0-a33d-3233be2b22ae",
+              "tag": "Rect",
+              "x": 419,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#8649BD",
+              "cornerRadius": 3
+            },
+            {
+              "id": "699de1a9-6954-5f26-8c48-0f238e90c1b3",
               "tag": "Text",
-              "x": 425,
+              "x": 418,
               "y": 192,
-              "text": "02   /   03",
-              "fontSize": 15,
-              "fill": "#19334B"
-            },
-            {
-              "id": "cae8f3c9-5785-4243-98bf-9cc4d9016d49",
-              "tag": "Text",
-              "x": 425,
-              "y": 227,
               "text": "In progress",
-              "fontSize": 24,
-              "fill": "#19334B"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#8649BD"
             },
             {
-              "id": "31e73b40-585a-4470-bb30-771839e58ef7",
+              "id": "1dc36434-d6d4-5da6-bbbc-3a6987c4e54c",
               "tag": "Group",
-              "x": 420,
-              "y": 282,
+              "x": 416,
+              "y": 246,
               "children": [
                 {
-                  "id": "cf3706f8-0b52-484a-abcf-bf57582bf306",
+                  "id": "d201cc59-be1d-5b46-a960-3f6cf8f9c2e1",
                   "tag": "Rect",
                   "x": 0,
                   "y": 0,
-                  "width": 264,
+                  "width": 270,
                   "height": 137,
                   "fill": "#FFFFFF",
-                  "cornerRadius": 15
+                  "cornerRadius": 10
                 },
                 {
-                  "id": "2f8ca01a-e5dd-42f0-a41d-f81ba3627846",
+                  "id": "d7e9bcd5-bd6a-578f-b029-adf9f516e3ef",
+                  "tag": "Rect",
+                  "x": 15,
+                  "y": 15,
+                  "width": 48,
+                  "height": 21,
+                  "fill": "#F5E9FF",
+                  "cornerRadius": 6
+                },
+                {
+                  "id": "f18df217-ddb1-5638-9266-b4068e5fdd1d",
+                  "tag": "Text",
+                  "x": 21,
+                  "y": 17,
+                  "text": "# 02",
+                  "fontSize": 13,
+                  "fontWeight": 700,
+                  "fill": "#8649BD"
+                },
+                {
+                  "id": "5b97f34f-aca4-5894-9611-15f38ac7753a",
                   "tag": "Text",
                   "x": 16,
-                  "y": 16,
+                  "y": 44,
                   "text": "Development",
-                  "fontSize": 22,
-                  "fill": "#19334B"
+                  "fontSize": 21,
+                  "fontWeight": 700,
+                  "fill": "#0D393C"
                 },
                 {
-                  "id": "6cadcb54-ab47-49f8-b6b3-74b39fea7820",
+                  "id": "e9888530-163c-5459-8d94-b11b1d0fca26",
                   "tag": "Text",
                   "x": 16,
-                  "y": 60,
+                  "y": 87,
                   "text": "[Owner]",
-                  "fontSize": 16,
-                  "fill": "#19334B"
+                  "fontSize": 15,
+                  "fontWeight": 400,
+                  "fill": "#203048"
                 },
                 {
-                  "id": "a9ad034d-d8ba-46ac-91f7-bfbefc66c538",
+                  "id": "ba330f09-5d35-5f4c-a0b8-3f65e003e172",
                   "tag": "Text",
                   "x": 16,
-                  "y": 93,
+                  "y": 108,
                   "text": "[Due date]",
-                  "fontSize": 16,
-                  "fill": "#19334B"
+                  "fontSize": 14,
+                  "fontWeight": 400,
+                  "fill": "#566885"
                 }
               ]
             },
             {
-              "id": "e6374868-4735-4528-b048-4f94e0fc50f0",
+              "id": "df347e86-7bbc-5fec-8584-094cb89e64f3",
               "tag": "Rect",
-              "x": 714,
-              "y": 173,
-              "width": 292,
-              "height": 453,
-              "fill": "#E4ECFF",
-              "cornerRadius": 15
+              "x": 712,
+              "y": 164,
+              "width": 294,
+              "height": 445,
+              "fill": "#F2F5FA",
+              "cornerRadius": 16
             },
             {
-              "id": "3bd9e6bf-8004-4d6a-a25e-480f8f0fee4a",
+              "id": "f45485ea-45b1-5585-a475-3155b191b313",
+              "tag": "Rect",
+              "x": 712,
+              "y": 164,
+              "width": 294,
+              "height": 67,
+              "fill": "#DFF4EA",
+              "cornerRadius": 12
+            },
+            {
+              "id": "659a4f1c-470b-5751-9355-b8a0d45d517f",
+              "tag": "Rect",
+              "x": 727,
+              "y": 177,
+              "width": 30,
+              "height": 6,
+              "fill": "#0A725D",
+              "cornerRadius": 3
+            },
+            {
+              "id": "58f56398-13d5-5306-8b45-897a2dd06840",
               "tag": "Text",
-              "x": 733,
+              "x": 726,
               "y": 192,
-              "text": "03   /   03",
-              "fontSize": 15,
-              "fill": "#19334B"
-            },
-            {
-              "id": "773badbf-9e98-47ba-9707-ba00589d21f6",
-              "tag": "Text",
-              "x": 733,
-              "y": 227,
               "text": "Done",
-              "fontSize": 24,
-              "fill": "#19334B"
+              "fontSize": 21,
+              "fontWeight": 700,
+              "fill": "#0A725D"
             },
             {
-              "id": "214d9f0c-a71c-4605-85f3-b7e65ea87069",
+              "id": "cdf2d600-2a78-51ac-b67a-a67591eee00e",
               "tag": "Group",
-              "x": 728,
-              "y": 282,
+              "x": 724,
+              "y": 246,
               "children": [
                 {
-                  "id": "c075338b-9125-498f-90b9-ea4fb3937cb1",
+                  "id": "097b455f-c6c0-5bce-96a0-706ee7c6cb2d",
                   "tag": "Rect",
                   "x": 0,
                   "y": 0,
-                  "width": 264,
+                  "width": 270,
                   "height": 137,
                   "fill": "#FFFFFF",
-                  "cornerRadius": 15
+                  "cornerRadius": 10
                 },
                 {
-                  "id": "0d651266-4086-4713-9a32-0609f891b70a",
+                  "id": "ce15a4ca-393e-533e-9b02-6ec7332c0c43",
+                  "tag": "Rect",
+                  "x": 15,
+                  "y": 15,
+                  "width": 48,
+                  "height": 21,
+                  "fill": "#DFF4EA",
+                  "cornerRadius": 6
+                },
+                {
+                  "id": "c4a81129-a640-562c-9ba8-4a3e56a1f555",
+                  "tag": "Text",
+                  "x": 21,
+                  "y": 17,
+                  "text": "# 01",
+                  "fontSize": 13,
+                  "fontWeight": 700,
+                  "fill": "#0A725D"
+                },
+                {
+                  "id": "792f2244-e256-5e27-82f9-405f3f920d17",
                   "tag": "Text",
                   "x": 16,
-                  "y": 16,
+                  "y": 44,
                   "text": "Design",
-                  "fontSize": 22,
-                  "fill": "#19334B"
+                  "fontSize": 21,
+                  "fontWeight": 700,
+                  "fill": "#0D393C"
                 },
                 {
-                  "id": "9560a4f2-b39d-4a50-96c1-8d8d2a2c1518",
+                  "id": "658848d3-04b7-541a-894f-f85c99c7a57f",
                   "tag": "Text",
                   "x": 16,
-                  "y": 60,
+                  "y": 87,
                   "text": "[Owner]",
-                  "fontSize": 16,
-                  "fill": "#19334B"
+                  "fontSize": 15,
+                  "fontWeight": 400,
+                  "fill": "#203048"
                 },
                 {
-                  "id": "7e4b3a00-f944-4009-9d23-803689aeac1b",
+                  "id": "ebebdaa2-4a10-56c0-acb6-8cef9eb71f71",
                   "tag": "Text",
                   "x": 16,
-                  "y": 93,
+                  "y": 108,
                   "text": "[Due date]",
-                  "fontSize": 16,
-                  "fill": "#19334B"
+                  "fontSize": 14,
+                  "fontWeight": 400,
+                  "fill": "#566885"
                 }
               ]
             }
