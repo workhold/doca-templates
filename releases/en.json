@@ -1,14 +1,68 @@
 {
   "locale": "en",
-  "tag": "en-v2.1.0",
+  "tag": "en-v2.2.0",
   "version": 2,
-  "sha256": "7b6d1fe4fba4bd1721225481a97b8311a87b4146d60836d279c7451a6ddb7c1b",
+  "sha256": "2f9fadb8b77a1b56cd32c01f17234bc400f36c8b489cbcc6bbf1f899691b713e",
   "templates": [
+    {
+      "id": "018a4ae7-edee-40d7-bf4c-5772fc9e9718",
+      "edition": 1,
+      "format": "canvas",
+      "title": "Brainstorming board"
+    },
+    {
+      "id": "a094a25d-5d4a-42d9-9f9d-672acea5a3d5",
+      "edition": 1,
+      "format": "canvas",
+      "title": "Customer journey map"
+    },
+    {
+      "id": "e4f86a75-ad30-4413-a93f-2978b9748ae9",
+      "edition": 1,
+      "format": "canvas",
+      "title": "Project kanban board"
+    },
+    {
+      "id": "bd1a6cf6-fa66-4db4-bf57-bf160421e639",
+      "edition": 1,
+      "format": "canvas",
+      "title": "Priority matrix"
+    },
+    {
+      "id": "a57833c6-e810-4c56-aaae-a2052a6d49af",
+      "edition": 1,
+      "format": "canvas",
+      "title": "SWOT analysis"
+    },
     {
       "id": "5e8a7b0c-bba3-403b-a2be-030155479956",
       "edition": 1,
       "format": "canvas",
       "title": "Team retrospective board"
+    },
+    {
+      "id": "ae4b1e0d-d953-439d-b2f7-5dc3f17c0125",
+      "edition": 1,
+      "format": "markdown",
+      "title": "API reference"
+    },
+    {
+      "id": "0185ee66-faa5-4de3-944d-5fc304a35448",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Bug report"
+    },
+    {
+      "id": "d7365106-ae8f-46d9-bbfb-d9f103ef184b",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Incident review"
+    },
+    {
+      "id": "b1e7b11c-1390-445f-8cc7-8ba3d173c084",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Interview scorecard"
     },
     {
       "id": "c778d153-b03c-42da-84aa-f1b0948cfa37",
@@ -17,10 +71,136 @@
       "title": "Decision meeting notes"
     },
     {
+      "id": "1d34fbc3-e09d-49cc-aab3-6b872a5f5b11",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Quarterly OKRs"
+    },
+    {
+      "id": "8f515570-70df-4527-8fb2-59587bcfdfb8",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Reading notes"
+    },
+    {
+      "id": "a152106f-3902-42c9-b369-651fa4905ea4",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Release checklist"
+    },
+    {
+      "id": "76edd323-3f1a-43aa-874e-4ca2ab2487b5",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Four-week study plan"
+    },
+    {
+      "id": "f8b97d20-6f2e-4467-8d1e-031630f29d85",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Technical design review"
+    },
+    {
+      "id": "0ffe5654-df0a-456f-b367-ee8dd11330c0",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Travel itinerary"
+    },
+    {
+      "id": "35bc7322-8112-49a9-aa26-c8a30599fbc8",
+      "edition": 1,
+      "format": "presentation",
+      "title": "Business pitch deck"
+    },
+    {
       "id": "1a1567e3-bc25-4dd9-a01c-f794a4c07238",
       "edition": 1,
       "format": "presentation",
       "title": "Project kickoff"
+    },
+    {
+      "id": "0088bb15-a25e-446b-8751-cc8bd11ad1f3",
+      "edition": 1,
+      "format": "presentation",
+      "title": "Quarterly business review"
+    },
+    {
+      "id": "65a0116e-6f35-4b62-abbd-722280865837",
+      "edition": 1,
+      "format": "presentation",
+      "title": "Thesis defense"
+    },
+    {
+      "id": "bbe95fc9-df22-4f7b-84a5-6d5b4620bf2f",
+      "edition": 1,
+      "format": "presentation",
+      "title": "Training workshop"
+    },
+    {
+      "id": "e160d0cc-7194-45b0-a02e-86b7bc11c951",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Annual performance review"
+    },
+    {
+      "id": "44fddb71-cba7-4c9a-9e11-c4777c2ca9f5",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Change announcement"
+    },
+    {
+      "id": "9a64d6cb-f2c1-4f23-a18e-5efb880003db",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Daily work log"
+    },
+    {
+      "id": "1099f2d3-3102-43be-8bef-78eac5b54361",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Job description"
+    },
+    {
+      "id": "9a908bc8-0770-401d-a82b-b5290a9bc3fe",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Lesson plan"
+    },
+    {
+      "id": "bdd00d91-4e97-4199-bd6f-40b57383ed1e",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Monthly performance report"
+    },
+    {
+      "id": "779c1800-eebf-460a-b409-34ab5b42f50e",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "One-on-one meeting"
+    },
+    {
+      "id": "5d5932e3-65d6-4a45-869b-27d60add6199",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Standard operating procedure"
+    },
+    {
+      "id": "915782eb-f9df-488b-914b-4ff10c5a5fde",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Product requirements (PRD)"
+    },
+    {
+      "id": "431d2a74-38e1-48be-8e45-bab4574c4848",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Project plan"
+    },
+    {
+      "id": "62ddd090-af2b-41f1-b7b5-684c3d9c7ed7",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Résumé"
     },
     {
       "id": "cd36e02b-ad30-4a7e-bf0d-cb5bd46743c4",
@@ -29,10 +209,70 @@
       "title": "Weekly project report"
     },
     {
+      "id": "5c3e6604-54a7-490c-a5c6-f12c8f0b68d3",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Work handover"
+    },
+    {
       "id": "9a429c8b-f5e2-4910-b178-a1d07dabe27a",
       "edition": 1,
       "format": "spreadsheet",
       "title": "Event budget tracker"
+    },
+    {
+      "id": "fb974c02-dce9-40c9-b26b-8ae6160f2c4e",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Travel expense claim"
+    },
+    {
+      "id": "f190ba24-c9a2-438b-87be-f30214434c78",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Weighted gradebook"
+    },
+    {
+      "id": "56cc870c-8088-4e2a-aabf-e28aa57c215e",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Inventory ledger"
+    },
+    {
+      "id": "9c0a2f27-2aa6-49d5-aa0c-44a95aa5c21b",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Household monthly budget"
+    },
+    {
+      "id": "03607e53-fb6b-40f9-bb07-b28a27c2a439",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Itemized quote"
+    },
+    {
+      "id": "097d1b62-568a-4d15-a42b-959407979cfe",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Sales pipeline"
+    },
+    {
+      "id": "f338a895-a6a6-4e87-80ea-05f2ceb6a94a",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Supplier comparison"
+    },
+    {
+      "id": "c0ba0e4c-3f42-4a15-810a-78dc5a02a34d",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Task tracker"
+    },
+    {
+      "id": "5d7b690e-4ba1-4ece-b61f-6745c3ff3bf9",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Project timesheet"
     }
   ]
 }

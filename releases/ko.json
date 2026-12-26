@@ -1,14 +1,68 @@
 {
   "locale": "ko",
-  "tag": "ko-v2.1.0",
+  "tag": "ko-v2.2.0",
   "version": 2,
-  "sha256": "4d1cbe210491d2484c45284bb9a99fa7257fd0f33ff52690e6828d50ea783715",
+  "sha256": "2af4ef1b6cb9e8df7b7ed7c503bf0206fcb3d28b8811aae723e7e3ba709b388d",
   "templates": [
+    {
+      "id": "938945db-f6f7-4f79-826d-a455a0d600fa",
+      "edition": 1,
+      "format": "canvas",
+      "title": "브레인스토밍 보드"
+    },
+    {
+      "id": "e0fa8c7a-33b5-4d2d-95fd-b598b608e88d",
+      "edition": 1,
+      "format": "canvas",
+      "title": "고객 여정 지도"
+    },
+    {
+      "id": "a4010828-eda0-4113-9916-717e82b9c6d9",
+      "edition": 1,
+      "format": "canvas",
+      "title": "프로젝트 칸반 보드"
+    },
+    {
+      "id": "783e09c4-ec18-4c6b-b5a9-7f3e1faddfa4",
+      "edition": 1,
+      "format": "canvas",
+      "title": "우선순위 매트릭스"
+    },
+    {
+      "id": "4b04d096-7ef5-4f68-a9be-e2d72dcf0f69",
+      "edition": 1,
+      "format": "canvas",
+      "title": "SWOT 분석"
+    },
     {
       "id": "27ea5597-c458-4ded-93cb-fb2c1a9f7bab",
       "edition": 1,
       "format": "canvas",
       "title": "팀 회고 보드"
+    },
+    {
+      "id": "8b0aecde-96b2-47d0-b167-e679e7fd9fd5",
+      "edition": 1,
+      "format": "markdown",
+      "title": "API 명세서"
+    },
+    {
+      "id": "1445ba4d-a481-4d11-85bf-a4905960cbdc",
+      "edition": 1,
+      "format": "markdown",
+      "title": "버그 보고서"
+    },
+    {
+      "id": "a8cf80b2-565c-4b94-b6cb-9a7ae891fe5f",
+      "edition": 1,
+      "format": "markdown",
+      "title": "장애 회고"
+    },
+    {
+      "id": "a8b9d191-f553-421c-af07-e07ac46c9de0",
+      "edition": 1,
+      "format": "markdown",
+      "title": "면접 평가표"
     },
     {
       "id": "daa4c27b-ac5d-43a6-b85c-a201ab93a417",
@@ -17,10 +71,136 @@
       "title": "의사 결정 회의록"
     },
     {
+      "id": "a619e054-6ac2-492b-8ad5-bb31912b28b1",
+      "edition": 1,
+      "format": "markdown",
+      "title": "분기 OKR"
+    },
+    {
+      "id": "b0fdfbe9-8b16-42d3-8e82-39603ba69f38",
+      "edition": 1,
+      "format": "markdown",
+      "title": "독서 노트"
+    },
+    {
+      "id": "8e4cccd2-4893-483e-a9f8-2ca348625ac2",
+      "edition": 1,
+      "format": "markdown",
+      "title": "출시 체크리스트"
+    },
+    {
+      "id": "e5bc2aa1-ed18-40f2-a951-8736c65ddfd8",
+      "edition": 1,
+      "format": "markdown",
+      "title": "4주 학습 계획"
+    },
+    {
+      "id": "c705ffb8-73ad-4eea-b8eb-23355743e119",
+      "edition": 1,
+      "format": "markdown",
+      "title": "기술 설계 검토"
+    },
+    {
+      "id": "b7dff86e-d00b-4ed4-a39f-f44eb90190a2",
+      "edition": 1,
+      "format": "markdown",
+      "title": "여행 일정표"
+    },
+    {
+      "id": "0cd13508-5948-43e6-8c4a-38d0cb9f904f",
+      "edition": 1,
+      "format": "presentation",
+      "title": "사업 계획 발표"
+    },
+    {
       "id": "6116b244-58c5-4f72-a809-aeb401f927ad",
       "edition": 1,
       "format": "presentation",
       "title": "프로젝트 착수 회의"
+    },
+    {
+      "id": "4a62017c-50e3-4800-b753-21e9da913367",
+      "edition": 1,
+      "format": "presentation",
+      "title": "분기 실적 보고"
+    },
+    {
+      "id": "96478892-3d94-40e2-b9ea-4b5a6bc163f1",
+      "edition": 1,
+      "format": "presentation",
+      "title": "학위 논문 발표"
+    },
+    {
+      "id": "0a814a08-46f1-4f39-8bc1-ee46be30bf13",
+      "edition": 1,
+      "format": "presentation",
+      "title": "교육 워크숍"
+    },
+    {
+      "id": "39ac3475-0db4-4b58-b33c-387da6f4b200",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "연말 성과 보고서"
+    },
+    {
+      "id": "e2f1106f-a80d-439d-bfa0-7adaf19d7189",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "사내 변경 공지"
+    },
+    {
+      "id": "da9d4035-8ca7-418b-a5f0-d1fb62234a39",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "업무 일지"
+    },
+    {
+      "id": "28d71c75-031f-47cc-9d2a-a64287a2ee35",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "채용 직무 기술서"
+    },
+    {
+      "id": "128e67f8-bf1d-44d6-a61a-8943eb86a692",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "수업 지도안"
+    },
+    {
+      "id": "026116b1-d258-45b1-a5ea-170fce2932ef",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "월간 업무 보고서"
+    },
+    {
+      "id": "cb65c1df-e2c8-4da2-9e0f-7a807cdac6a6",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "일대일 면담 기록"
+    },
+    {
+      "id": "8201f6b0-b3fb-4c74-a515-d524c736db75",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "표준 작업 절차서"
+    },
+    {
+      "id": "095eafec-78b2-415a-b1a4-44cf0ab203cf",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "제품 요구사항 정의서 PRD"
+    },
+    {
+      "id": "40621dc4-a805-4bb8-9ae6-58e31a90a35a",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "프로젝트 계획서"
+    },
+    {
+      "id": "35e50b2f-1eaf-41c7-9fda-bccdc1c8e654",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "이력서"
     },
     {
       "id": "7448b20d-3c52-44ee-ab75-953c3b911210",
@@ -29,10 +209,70 @@
       "title": "프로젝트 주간 보고서"
     },
     {
+      "id": "2719a34a-209e-4e5a-b63f-ee7a7c8a893e",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "업무 인수인계서"
+    },
+    {
       "id": "fbfb9a4d-8c8d-46a7-90b7-e34ad85cf068",
       "edition": 1,
       "format": "spreadsheet",
       "title": "행사 예산 관리표"
+    },
+    {
+      "id": "3981448f-8778-4ea3-b1a8-b4b0fb0b7d7b",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "출장비 정산서"
+    },
+    {
+      "id": "e7efa44d-1b47-4446-a805-64a87eb32348",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "성적 관리표"
+    },
+    {
+      "id": "40d8a946-4bc0-4a51-a062-6b5bae9d5bdb",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "재고 수불부"
+    },
+    {
+      "id": "316dfc07-5b7e-4220-bc9f-2c80302788c6",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "월간 가계부"
+    },
+    {
+      "id": "4d2abc56-733f-44f2-b7ca-9ff4050b3d1c",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "제품 견적서"
+    },
+    {
+      "id": "8b8ed302-3d2e-4f39-ac9f-948fea74b7ac",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "영업 기회 관리표"
+    },
+    {
+      "id": "0f463890-cafb-402a-a5df-6d2f861f7189",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "구매 견적 비교표"
+    },
+    {
+      "id": "f65fcf62-3da2-4109-a8f7-75bbc038a97f",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "작업 진행표"
+    },
+    {
+      "id": "5f2c52b2-46ec-41bc-8575-6ffdeba879d9",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "프로젝트 근무 시간표"
     }
   ]
 }

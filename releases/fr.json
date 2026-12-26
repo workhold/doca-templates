@@ -1,14 +1,68 @@
 {
   "locale": "fr",
-  "tag": "fr-v2.1.0",
+  "tag": "fr-v2.2.0",
   "version": 2,
-  "sha256": "d09747267403caba615f2e4de33b9df64959e0e16bba29a74123bad38206de0b",
+  "sha256": "7861e3a7f1aac43e8bf3942a78c361191bfdbeeed210b76563042c44b22c962c",
   "templates": [
+    {
+      "id": "1841e27e-6d7a-4c9a-a6f1-d197a8e98b98",
+      "edition": 1,
+      "format": "canvas",
+      "title": "Tableau de remue-méninges"
+    },
+    {
+      "id": "4a256677-39e4-45d9-abf6-a740a4426908",
+      "edition": 1,
+      "format": "canvas",
+      "title": "Parcours client"
+    },
+    {
+      "id": "b59c953f-b311-47e5-9fa2-77a2e425126d",
+      "edition": 1,
+      "format": "canvas",
+      "title": "Tableau kanban"
+    },
+    {
+      "id": "95b1d085-63b0-4ce7-8bdd-62c605bd6299",
+      "edition": 1,
+      "format": "canvas",
+      "title": "Matrice des priorités"
+    },
+    {
+      "id": "2230f16a-be30-4ed5-8068-f9a3dfe52ac7",
+      "edition": 1,
+      "format": "canvas",
+      "title": "Matrice SWOT"
+    },
     {
       "id": "1553f03e-7059-40de-b663-686840b9ae2e",
       "edition": 1,
       "format": "canvas",
       "title": "Tableau de rétrospective"
+    },
+    {
+      "id": "bbfc6ef1-9c17-46eb-abd1-dda0d89fa9b2",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Documentation API"
+    },
+    {
+      "id": "99fc36c6-7f7e-416c-b398-926deb0d9792",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Rapport de bogue"
+    },
+    {
+      "id": "9c33d7ff-6924-4669-873d-f2d603bcd1db",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Bilan d’incident"
+    },
+    {
+      "id": "818c914e-cc16-4d6e-8063-4da52b31c966",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Grille d’entretien"
     },
     {
       "id": "e5317bd7-3e02-499d-8352-017e0b7f1e65",
@@ -17,10 +71,136 @@
       "title": "Compte rendu de décision"
     },
     {
+      "id": "a6101e26-4e8b-4309-b007-a36a27415f71",
+      "edition": 1,
+      "format": "markdown",
+      "title": "OKR trimestriels"
+    },
+    {
+      "id": "30f5b035-5abf-45bb-b71f-cde297f12f03",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Fiche de lecture"
+    },
+    {
+      "id": "4f296617-3115-4fb2-b25a-6637592df47b",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Liste de contrôle de mise en ligne"
+    },
+    {
+      "id": "e47c6f68-9b45-4ce2-a539-41d722b75378",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Programme d’étude sur quatre semaines"
+    },
+    {
+      "id": "a2c91259-8b73-45dd-aa00-51949bcbac49",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Revue de conception technique"
+    },
+    {
+      "id": "8ad6a031-93a7-4089-9f01-2bdd9006bf37",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Carnet de voyage"
+    },
+    {
+      "id": "0c210821-b560-45f9-aabf-17a91fbd6a97",
+      "edition": 1,
+      "format": "presentation",
+      "title": "Présentation de projet commercial"
+    },
+    {
       "id": "5ba80e3e-bc9d-4be7-a332-ea3b91259cdd",
       "edition": 1,
       "format": "presentation",
       "title": "Lancement du projet"
+    },
+    {
+      "id": "1d83cd0c-337d-4c1a-bcbe-0e4d7b343868",
+      "edition": 1,
+      "format": "presentation",
+      "title": "Bilan trimestriel"
+    },
+    {
+      "id": "f4ff0347-efab-4c90-bc56-3787af665aaf",
+      "edition": 1,
+      "format": "presentation",
+      "title": "Soutenance de mémoire"
+    },
+    {
+      "id": "36bba843-d4b1-4e8d-aedf-b503fee746f0",
+      "edition": 1,
+      "format": "presentation",
+      "title": "Atelier de formation"
+    },
+    {
+      "id": "8e3eb5c2-f1c4-4798-beda-332842e71285",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Bilan annuel individuel"
+    },
+    {
+      "id": "07c5bc6a-4dd2-403e-8c4a-ae46f5b3b405",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Note de service"
+    },
+    {
+      "id": "3794cb7b-dde1-45ba-bf86-59398e575272",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Rapport journalier"
+    },
+    {
+      "id": "1cf6fb23-f9e5-4756-9b8d-135cbb044e07",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Fiche de poste"
+    },
+    {
+      "id": "0fb33861-8b55-4fda-a685-b16369206328",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Fiche de préparation de cours"
+    },
+    {
+      "id": "4108a56b-957f-459e-80c0-1bbbc5621868",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Bilan mensuel"
+    },
+    {
+      "id": "0d9bbb3b-b55b-4e70-8219-4c08772623a3",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Entretien individuel"
+    },
+    {
+      "id": "67187f55-9291-4c22-b92e-151a3e6c846c",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Procédure opérationnelle"
+    },
+    {
+      "id": "204e8cef-3429-484b-9ee6-97ee8906656d",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Exigences produit (PRD)"
+    },
+    {
+      "id": "4be3ef96-5d34-4abd-a177-7077916282c4",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Plan de projet"
+    },
+    {
+      "id": "4c968f11-914f-47cc-9846-e78ad81edef1",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Curriculum vitæ"
     },
     {
       "id": "85c439e5-582d-4e72-a91d-b47ee6885b87",
@@ -29,10 +209,70 @@
       "title": "Rapport hebdomadaire du projet"
     },
     {
+      "id": "a74933f9-9cf5-4b14-80e7-fa89bced9388",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Passation de poste"
+    },
+    {
       "id": "d02fa588-935c-4b07-9787-1c505f2941e4",
       "edition": 1,
       "format": "spreadsheet",
       "title": "Suivi du budget de l’événement"
+    },
+    {
+      "id": "c04718a3-5350-4879-9295-a45810d2a795",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Note de frais de déplacement"
+    },
+    {
+      "id": "e47dd030-8faa-460a-98c5-8736a69e5d3e",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Carnet de notes pondérées"
+    },
+    {
+      "id": "7af2f045-c1d8-496f-9719-32ae55be9ceb",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Registre des stocks"
+    },
+    {
+      "id": "1f73522b-b20d-464f-a4df-c19326f811b4",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Budget mensuel du foyer"
+    },
+    {
+      "id": "414dd7a4-b3e5-486a-bdaf-97aea053a2e0",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Devis détaillé"
+    },
+    {
+      "id": "baa964d0-e992-4512-a8b3-2f278cb842a9",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Suivi des opportunités"
+    },
+    {
+      "id": "d468c50e-9c76-41f4-801e-418868becafe",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Comparatif des fournisseurs"
+    },
+    {
+      "id": "53b33333-d958-42de-9b30-91d99fcee34a",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Suivi des tâches"
+    },
+    {
+      "id": "41d8032c-2960-4c65-b7a9-40b472d366f8",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Relevé des heures"
     }
   ]
 }

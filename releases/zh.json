@@ -1,14 +1,68 @@
 {
   "locale": "zh",
-  "tag": "zh-v2.1.0",
+  "tag": "zh-v2.2.0",
   "version": 2,
-  "sha256": "e2a529c4efbb271af7ebd00a65cb6b26c1492f9cb512fcd754856cfd48afa783",
+  "sha256": "60e3fa14c19e52e79b240f1eec4554258fbdbd98fdaeb28d529342e0b09380d4",
   "templates": [
+    {
+      "id": "2fe2c777-54a4-49e6-84f0-22f7f54fa4fa",
+      "edition": 1,
+      "format": "canvas",
+      "title": "头脑风暴画布"
+    },
+    {
+      "id": "3f3ad29a-bb4d-4740-932f-260ecfc50b9c",
+      "edition": 1,
+      "format": "canvas",
+      "title": "用户旅程地图"
+    },
+    {
+      "id": "36bbc309-899c-48a3-abe1-e5a20b7c003b",
+      "edition": 1,
+      "format": "canvas",
+      "title": "项目看板"
+    },
+    {
+      "id": "686ba970-5f48-4c1c-8210-36fdcfbf8a83",
+      "edition": 1,
+      "format": "canvas",
+      "title": "时间管理四象限"
+    },
+    {
+      "id": "dd1ae172-7457-43de-bd03-eef76e5f10e3",
+      "edition": 1,
+      "format": "canvas",
+      "title": "SWOT 分析矩阵"
+    },
     {
       "id": "752a12a6-2a66-4d19-90ef-b45481c23d35",
       "edition": 1,
       "format": "canvas",
       "title": "团队复盘画布"
+    },
+    {
+      "id": "38a085fc-540f-426f-84ba-39107f175d1d",
+      "edition": 1,
+      "format": "markdown",
+      "title": "API 接口文档"
+    },
+    {
+      "id": "f28e00bf-df1d-49ff-8bab-9f575afda6bc",
+      "edition": 1,
+      "format": "markdown",
+      "title": "缺陷报告"
+    },
+    {
+      "id": "cb4bd010-a4f4-47aa-a5e8-97f040555b7b",
+      "edition": 1,
+      "format": "markdown",
+      "title": "故障复盘"
+    },
+    {
+      "id": "8b5cbcdb-918b-4a48-aba7-d2ed0fa4c2cf",
+      "edition": 1,
+      "format": "markdown",
+      "title": "面试评估记录"
     },
     {
       "id": "ae8514cb-80a1-4b03-98ee-57cd77e755b1",
@@ -17,10 +71,136 @@
       "title": "决策会议纪要"
     },
     {
+      "id": "18916655-e429-4ebf-9f29-b65df5ee476d",
+      "edition": 1,
+      "format": "markdown",
+      "title": "季度目标与关键结果 OKR"
+    },
+    {
+      "id": "d88c521c-668c-493f-8603-6cb3c14bdb64",
+      "edition": 1,
+      "format": "markdown",
+      "title": "读书笔记"
+    },
+    {
+      "id": "9d3b50c4-bf4d-4174-bcae-501eceed5950",
+      "edition": 1,
+      "format": "markdown",
+      "title": "版本发布检查清单"
+    },
+    {
+      "id": "cad36151-cae6-4265-b169-3d60ba54cbb2",
+      "edition": 1,
+      "format": "markdown",
+      "title": "四周学习计划"
+    },
+    {
+      "id": "986f12a6-ee91-4976-84b0-fa2f70f01a9c",
+      "edition": 1,
+      "format": "markdown",
+      "title": "技术方案评审"
+    },
+    {
+      "id": "ae63feff-d44b-4c34-ab80-69161335a912",
+      "edition": 1,
+      "format": "markdown",
+      "title": "旅行行程单"
+    },
+    {
+      "id": "4cf54f4d-36e8-4daa-beaf-2c83e6870aa0",
+      "edition": 1,
+      "format": "presentation",
+      "title": "商业计划路演"
+    },
+    {
       "id": "14f8173c-8a53-45d8-9c2b-39bb232f4f44",
       "edition": 1,
       "format": "presentation",
       "title": "项目启动会"
+    },
+    {
+      "id": "e2caf9a7-787b-4974-a4ee-41ad574eed9d",
+      "edition": 1,
+      "format": "presentation",
+      "title": "季度经营汇报"
+    },
+    {
+      "id": "b3568481-ae84-4ceb-8086-d077b6b179bf",
+      "edition": 1,
+      "format": "presentation",
+      "title": "毕业论文答辩"
+    },
+    {
+      "id": "72796c8a-6ace-468f-af81-000b1c5c5340",
+      "edition": 1,
+      "format": "presentation",
+      "title": "培训课件"
+    },
+    {
+      "id": "b3313b88-80cd-4f8f-bff5-62b9c0da5592",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "年终述职报告"
+    },
+    {
+      "id": "744dbc03-4362-4a01-b8e1-4086cbfc6112",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "内部通知"
+    },
+    {
+      "id": "926e56d9-28ff-412b-9367-5ad793cbc4f0",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "工作日报"
+    },
+    {
+      "id": "c381f7ce-8951-4e6e-a962-2a55d4dee247",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "招聘岗位说明书"
+    },
+    {
+      "id": "d0afae89-4c10-47e2-9b31-9a23b8d1b94f",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "课程教案"
+    },
+    {
+      "id": "4c3a4ad7-3cd7-4141-bf4e-244a75652984",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "月度工作总结"
+    },
+    {
+      "id": "a5c83216-d295-4ab5-9eec-fd46303f5b9c",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "一对一沟通记录"
+    },
+    {
+      "id": "b2b18f8c-602d-4750-ae14-bad702ba05af",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "标准操作流程 SOP"
+    },
+    {
+      "id": "7d95f81f-65f9-4bc3-9b1c-2be8061c4012",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "产品需求文档 PRD"
+    },
+    {
+      "id": "28ab182b-b3dc-4f73-a437-422866b6c8dc",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "项目计划书"
+    },
+    {
+      "id": "35ccd8c6-e8eb-46cd-bc20-1a309247ac32",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "个人简历"
     },
     {
       "id": "f0e3c22d-07bf-464c-ab97-78cfae72d50d",
@@ -29,10 +209,70 @@
       "title": "项目周报"
     },
     {
+      "id": "245f16c2-1352-4052-bc87-421d8bbfe31b",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "工作交接清单"
+    },
+    {
       "id": "e2b48c65-e437-4524-8cc5-063545de11b8",
       "edition": 1,
       "format": "spreadsheet",
       "title": "活动预算跟踪表"
+    },
+    {
+      "id": "a248d941-30ea-4fda-9856-600ac714bcef",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "差旅报销单"
+    },
+    {
+      "id": "499e8be8-c524-4c62-a7e5-b03aebc0cfc8",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "学生成绩册"
+    },
+    {
+      "id": "5149db55-3fd2-4496-8916-bb7b7c769cc2",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "库存进销存台账"
+    },
+    {
+      "id": "44cc7f08-f360-4392-9cb4-8570b1fcf11b",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "家庭月度收支表"
+    },
+    {
+      "id": "d4d04536-cc47-4f78-a7c0-78d0eaaadb3c",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "产品报价单"
+    },
+    {
+      "id": "fed0dd66-c4b3-4c23-9ab3-98f64b02413d",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "销售商机跟进表"
+    },
+    {
+      "id": "73c0a02b-7ddd-4bcb-ad23-f7ef7ba05540",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "采购比价表"
+    },
+    {
+      "id": "91af3050-9dcf-402d-9eee-8f27fbadb6b5",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "任务进度跟踪表"
+    },
+    {
+      "id": "cca10920-7617-44f7-8e9e-f5013f5abea4",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "项目工时表"
     }
   ]
 }

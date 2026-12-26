@@ -1,14 +1,68 @@
 {
   "locale": "ru",
-  "tag": "ru-v2.1.0",
+  "tag": "ru-v2.2.0",
   "version": 2,
-  "sha256": "dc39c07f3dd882d8e52d8cc8e262d1a561c0987b8bdd4f2a7abbf1efed327c76",
+  "sha256": "cec04b1b5d4a4f20a6b85fd740c92057fd5367f1a70f94c7e96ecfc33c87787d",
   "templates": [
+    {
+      "id": "ce8a2c4d-aba4-4922-b62c-52319dfcfc95",
+      "edition": 1,
+      "format": "canvas",
+      "title": "Мозговой штурм"
+    },
+    {
+      "id": "b2a371fa-fd8d-41a1-9d15-cb204170a3d6",
+      "edition": 1,
+      "format": "canvas",
+      "title": "Путь клиента"
+    },
+    {
+      "id": "6451d549-028a-4159-9621-44080be9fb4e",
+      "edition": 1,
+      "format": "canvas",
+      "title": "Канбан-доска проекта"
+    },
+    {
+      "id": "c3ef7e2c-9d90-469b-9c34-1049e001e9a8",
+      "edition": 1,
+      "format": "canvas",
+      "title": "Матрица приоритетов"
+    },
+    {
+      "id": "0f57fb07-27b8-4fec-b200-5b5a6ddd910d",
+      "edition": 1,
+      "format": "canvas",
+      "title": "SWOT-анализ"
+    },
     {
       "id": "a795561d-d867-411a-bc2e-9c4b3e0b83bb",
       "edition": 1,
       "format": "canvas",
       "title": "Доска ретроспективы команды"
+    },
+    {
+      "id": "f8516bed-64c9-4747-8305-6c347cc4a4db",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Описание API"
+    },
+    {
+      "id": "aa889cd0-f38f-4bd2-aee4-f8d51b025080",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Отчёт об ошибке"
+    },
+    {
+      "id": "c992ae1f-ec0d-4836-a704-8c5c713568b7",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Разбор инцидента"
+    },
+    {
+      "id": "39f91818-94af-46c7-8616-695f3d0b8832",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Оценка собеседования"
     },
     {
       "id": "8b8107ba-f50e-4c20-ab90-8a8ff36ec293",
@@ -17,10 +71,136 @@
       "title": "Протокол принятия решений"
     },
     {
+      "id": "25ef4868-a25a-42fd-9b21-eeed3e112abd",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Квартальные OKR"
+    },
+    {
+      "id": "b5a60276-1a6c-4add-8f40-55c304403fe5",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Читательский дневник"
+    },
+    {
+      "id": "39af1d86-c97b-4482-802e-f4babc5be0e1",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Чек-лист выпуска"
+    },
+    {
+      "id": "6d40bae6-915b-4e56-8505-3343c9a797d4",
+      "edition": 1,
+      "format": "markdown",
+      "title": "План учёбы на четыре недели"
+    },
+    {
+      "id": "ea8e8b88-c121-42c6-b34e-4d6104c55fbe",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Разбор технического решения"
+    },
+    {
+      "id": "09c102f2-65ff-4d3e-a0ae-1389e025e493",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Маршрут поездки"
+    },
+    {
+      "id": "15197cec-0038-40ce-93fc-9b7cc2203ce4",
+      "edition": 1,
+      "format": "presentation",
+      "title": "Презентация бизнеса"
+    },
+    {
       "id": "4cefd435-e283-41ac-8eb4-e03269a8045d",
       "edition": 1,
       "format": "presentation",
       "title": "Старт проекта"
+    },
+    {
+      "id": "e016374c-7853-4fc7-b834-8f1dba891057",
+      "edition": 1,
+      "format": "presentation",
+      "title": "Квартальный отчёт"
+    },
+    {
+      "id": "74ca63d5-8515-4595-b090-51017393186d",
+      "edition": 1,
+      "format": "presentation",
+      "title": "Защита дипломной работы"
+    },
+    {
+      "id": "b02a03e3-5255-4a62-99ef-0f9c52fbd547",
+      "edition": 1,
+      "format": "presentation",
+      "title": "Учебный семинар"
+    },
+    {
+      "id": "d7d6928a-94dd-4394-add2-b914bc84cf78",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Годовой отчёт о работе"
+    },
+    {
+      "id": "9d922bd7-b7ae-4e33-a69f-edb71dd6ada6",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Уведомление об изменениях"
+    },
+    {
+      "id": "3c6e9620-df15-4b15-9402-1922084106d6",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Ежедневный отчёт"
+    },
+    {
+      "id": "62fac844-8a98-410e-9291-06b0cd369e42",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Описание вакансии"
+    },
+    {
+      "id": "768d4f92-f67b-4c6d-b800-e1559483c040",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "План урока"
+    },
+    {
+      "id": "8d4a6591-d7dd-4b2c-adf3-b2e9570ce4ad",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Ежемесячный отчёт"
+    },
+    {
+      "id": "e146a8da-c4be-4584-802f-b5b23f31a0b6",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Встреча один на один"
+    },
+    {
+      "id": "bf4caf6b-e4ad-486c-a5f4-98ded3fda711",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Регламент выполнения работ"
+    },
+    {
+      "id": "5a60ae5b-f8fc-4524-a943-60a611044ac5",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Требования к продукту (PRD)"
+    },
+    {
+      "id": "8aa93ae4-635e-4262-aa57-126d1d861123",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "План проекта"
+    },
+    {
+      "id": "7a91be58-cf7d-4343-9fed-8d29a6a823d1",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Резюме"
     },
     {
       "id": "dff4a9ce-80f4-48af-bed2-098dbd4fb84d",
@@ -29,10 +209,70 @@
       "title": "Еженедельный отчёт по проекту"
     },
     {
+      "id": "5fca9d98-0ae2-4cea-b4b5-8a62d2cbe886",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "Передача дел"
+    },
+    {
       "id": "ffbb4d22-623c-45d7-b9fa-e6da981e3b25",
       "edition": 1,
       "format": "spreadsheet",
       "title": "Контроль бюджета мероприятия"
+    },
+    {
+      "id": "63b63c81-c036-4d30-90dc-f3438adf045d",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Отчёт о командировке"
+    },
+    {
+      "id": "d540682b-0c93-43de-a39b-d48e08a517a9",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Журнал оценок"
+    },
+    {
+      "id": "c200b5de-0385-4b30-be90-04764eeac768",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Учёт запасов"
+    },
+    {
+      "id": "167e53f8-dca3-49c4-8fbf-21529d6d987b",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Семейный бюджет на месяц"
+    },
+    {
+      "id": "26bc106f-4c7f-427d-bce1-e43d5e8889e2",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Коммерческое предложение"
+    },
+    {
+      "id": "85b4f26b-2e82-4b16-a4cc-61c0df0a2e4d",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Воронка продаж"
+    },
+    {
+      "id": "5771a617-d347-4059-8286-a8bb6d3241f0",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Сравнение поставщиков"
+    },
+    {
+      "id": "36025e0b-b050-47b0-b3ea-9ae57f10214e",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Контроль задач"
+    },
+    {
+      "id": "fbfcd2ce-0bfe-4d49-8f95-0c99f99f18f5",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Табель проекта"
     }
   ]
 }

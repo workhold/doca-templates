@@ -1,14 +1,68 @@
 {
   "locale": "ja",
-  "tag": "ja-v2.1.0",
+  "tag": "ja-v2.2.0",
   "version": 2,
-  "sha256": "d70181c6c5f297cc48e38c121a79fdbd69623961c207b5596b349c39a6ff874b",
+  "sha256": "b8e99e98755ea79fa663fe7d02b0c4bb4abb7b864cabf867516b2051e8d6fc3d",
   "templates": [
+    {
+      "id": "5d0566e1-d30d-4af1-9f07-ad204e40dbf6",
+      "edition": 1,
+      "format": "canvas",
+      "title": "アイデア発想ボード"
+    },
+    {
+      "id": "b8a5b28d-896d-4c54-a87d-684d5bbd2843",
+      "edition": 1,
+      "format": "canvas",
+      "title": "カスタマージャーニー"
+    },
+    {
+      "id": "59476918-07bf-4291-8dab-c485dbfcc1c5",
+      "edition": 1,
+      "format": "canvas",
+      "title": "プロジェクトかんばん"
+    },
+    {
+      "id": "9a5f068d-4fc9-46aa-86bc-9ccfa1a20be8",
+      "edition": 1,
+      "format": "canvas",
+      "title": "時間管理マトリクス"
+    },
+    {
+      "id": "a7a78514-e431-4930-934a-2260e9d323c2",
+      "edition": 1,
+      "format": "canvas",
+      "title": "SWOT 分析"
+    },
     {
       "id": "0a1085f3-b651-4851-bc88-e130b2b9358b",
       "edition": 1,
       "format": "canvas",
       "title": "チーム振り返りボード"
+    },
+    {
+      "id": "929e9315-397a-44fc-9bf4-d715ee94aab3",
+      "edition": 1,
+      "format": "markdown",
+      "title": "API 仕様書"
+    },
+    {
+      "id": "292a4e2a-f03c-4898-ab0e-21a3bbf56bf7",
+      "edition": 1,
+      "format": "markdown",
+      "title": "不具合報告"
+    },
+    {
+      "id": "6701cf94-6f84-4115-bca1-7c34f27bdc9a",
+      "edition": 1,
+      "format": "markdown",
+      "title": "障害振り返り"
+    },
+    {
+      "id": "85585f89-7bf4-4845-af53-4ed8044b5267",
+      "edition": 1,
+      "format": "markdown",
+      "title": "面接評価シート"
     },
     {
       "id": "f828bc92-1cd5-43d1-be65-994b6becf549",
@@ -17,10 +71,136 @@
       "title": "意思決定会議の議事録"
     },
     {
+      "id": "906951a9-9b36-47b9-942a-f3828461d61d",
+      "edition": 1,
+      "format": "markdown",
+      "title": "四半期 OKR"
+    },
+    {
+      "id": "1e7cff2d-c315-4a6f-a239-ede86930ed1c",
+      "edition": 1,
+      "format": "markdown",
+      "title": "読書ノート"
+    },
+    {
+      "id": "78fdb88e-f359-4e4e-921e-5f5a6fcab81d",
+      "edition": 1,
+      "format": "markdown",
+      "title": "リリースチェックリスト"
+    },
+    {
+      "id": "d9ea0471-b0c1-4998-9d90-b07f7ecf5494",
+      "edition": 1,
+      "format": "markdown",
+      "title": "4週間の学習計画"
+    },
+    {
+      "id": "e68d9a25-2cbc-4c98-883b-9c788abf1aa7",
+      "edition": 1,
+      "format": "markdown",
+      "title": "技術設計レビュー"
+    },
+    {
+      "id": "4b86f4de-b43a-48e8-a2ec-b5b1e4057b1b",
+      "edition": 1,
+      "format": "markdown",
+      "title": "旅のしおり"
+    },
+    {
+      "id": "03e463ff-5b6a-4559-8e60-e07ea4b64de5",
+      "edition": 1,
+      "format": "presentation",
+      "title": "事業計画ピッチ"
+    },
+    {
       "id": "9590f9e0-9ce3-4155-9e42-995d8970ea2a",
       "edition": 1,
       "format": "presentation",
       "title": "プロジェクトキックオフ"
+    },
+    {
+      "id": "86e210eb-7159-4134-b184-ecd9ca74f4da",
+      "edition": 1,
+      "format": "presentation",
+      "title": "四半期事業報告"
+    },
+    {
+      "id": "cfa495dc-02f3-41e5-b5c2-cd11689dabb2",
+      "edition": 1,
+      "format": "presentation",
+      "title": "学位論文発表"
+    },
+    {
+      "id": "d103bbc5-6860-450a-b3c9-2aaf99f0f4f0",
+      "edition": 1,
+      "format": "presentation",
+      "title": "研修資料"
+    },
+    {
+      "id": "3b694a67-951d-440b-a660-97e4daabc445",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "年度業務振り返り"
+    },
+    {
+      "id": "ff337f6e-717d-40f0-a364-255498820f3e",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "変更のお知らせ"
+    },
+    {
+      "id": "b872dc4c-d11d-45d1-8c3d-24b26a378565",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "業務日報"
+    },
+    {
+      "id": "09e4782c-d63c-4e89-bf0d-dd93328c10fa",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "募集要項"
+    },
+    {
+      "id": "26a95302-9074-4615-83ab-5406c52b1212",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "授業計画案"
+    },
+    {
+      "id": "f2c8e6c5-4d2c-4136-9f94-be397190c5ad",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "月次業務報告"
+    },
+    {
+      "id": "75aa7c32-0082-4d7c-a700-b035ef64ba05",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "1on1 面談記録"
+    },
+    {
+      "id": "b18e221a-b45e-40b4-8bd0-7a526ada6fbd",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "標準作業手順書"
+    },
+    {
+      "id": "4d5fcca0-1288-4b7e-8de8-787057899c46",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "製品要件定義書 PRD"
+    },
+    {
+      "id": "c4a6d7cd-c37f-4ffc-a64f-b0df3b2a71ac",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "プロジェクト計画書"
+    },
+    {
+      "id": "c154f7cb-8792-4b13-88bc-0a20e58c0ee5",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "履歴書・職務経歴書"
     },
     {
       "id": "d4d95f68-dfa6-4d6a-9380-af1166c31a40",
@@ -29,10 +209,70 @@
       "title": "プロジェクト週報"
     },
     {
+      "id": "32f0ce53-ce9b-467e-9922-5b538499626e",
+      "edition": 1,
+      "format": "rich_text",
+      "title": "業務引継書"
+    },
+    {
       "id": "a79d4c4f-81bb-40a1-b914-c7c2f2530d7f",
       "edition": 1,
       "format": "spreadsheet",
       "title": "イベント予算管理表"
+    },
+    {
+      "id": "b9dec5ed-b202-4560-b856-a0332e6f3c25",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "出張精算書"
+    },
+    {
+      "id": "d9479266-39ab-4c21-80dd-7c07e5c88d63",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "成績集計表"
+    },
+    {
+      "id": "e485b4ff-0ae8-4360-a5d3-5c3045abe482",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "在庫受払表"
+    },
+    {
+      "id": "48fe81ea-4e4c-4e89-ab69-b700fa15fcd7",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "月間家計簿"
+    },
+    {
+      "id": "ff40aa76-608a-4422-9b38-fbd57c0fdf59",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "商品見積書"
+    },
+    {
+      "id": "4e291cd5-96eb-474c-8d12-e71cf9de5479",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "商談管理表"
+    },
+    {
+      "id": "63f670f1-1704-4dbd-bb42-016051c1f95b",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "相見積比較表"
+    },
+    {
+      "id": "35b91021-fc83-4f9c-a9d1-babafac755c3",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "タスク進捗表"
+    },
+    {
+      "id": "b94886a8-6abf-4803-a505-dc270dd0fb6c",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "作業時間表"
     }
   ]
 }
