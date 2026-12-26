@@ -4,22 +4,24 @@
 
 先确定填写人、交付物和复用步骤。用 [方括号] 标出需要替换的内容。清除真实姓名、内部链接、租户数据、密钥、评论、文档引用和上传素材。用纯文本、原生形状和公式表达示例。
 
-推荐在独立的 Doca 0.3.38 测试站点，进入「模板管理 → 系统模板 → 新建模板」，选定类型，填写标题、分类、简介及正文，保存草稿。从预览里点击「导出模板包」。普通用户也可以先在文档「更多 → 保存为模板」，从「我的模板」提交，经管理员审核发布后由管理员导出。
+推荐在支持 v2 导出的独立 Doca 测试站点，进入「模板管理 → 系统模板 → 新建模板」，选定类型，填写标题、分类、简介及正文，保存草稿。从预览里点击「导出模板包」。普通用户也可以先在文档「更多 → 保存为模板」，从「我的模板」提交，经管理员审核发布后由管理员导出。
 
 ## 2. 增加源文件
 
-Fork 仓库并创建分支。每个文件放一个完整的 v1 单模板包，路径为 `templates/<format>/<英文短名>.json`，短名使用小写字母、数字和单个连字符。导出文件可以直接使用。也可以从下面的最小示例开始编写 `templates/markdown/reading-note.json`。
+Fork 仓库并创建分支。每个文件放一个完整的 v2 单模板包，路径为 `templates/<format>/<英文短名>.json`，短名使用小写字母、数字和单个连字符。导出文件可以直接使用。也可以从下面的最小示例开始编写 `templates/markdown/reading-note.json`。
 
 ```json
 {
-  "version": 1,
+  "version": 2,
   "templates": [
     {
+      "id": "839aae61-31fc-4d4b-86a3-49dad0a29d40",
+      "edition": 1,
       "format": "markdown",
       "title": "阅读笔记",
       "category": "个人成长",
       "summary": "记录核心观点与下一个行动。",
-      "content": "# [书名]\\n\\n## 核心观点\\n\\n[用自己的话概括]\\n\\n## 下一步\\n\\n- [ ] [计划尝试的行动]"
+      "content": "# [书名]\n\n## 核心观点\n\n[用自己的话概括]\n\n## 下一步\n\n- [ ] [计划尝试的行动]"
     }
   ]
 }
@@ -33,7 +35,9 @@ Fork 仓库并创建分支。每个文件放一个完整的 v1 单模板包，�
 | canvas | version 为 1 的画布 | scene.children 内图形 ID 唯一，文字不遮挡 |
 | presentation | schemaVersion 为 2 的演示文稿 | slideOrder、slides、elementOrder 和 elements 互相对应 |
 
-包版本、仓库发布标签和正文格式版本各自独立。不要把 Office 文件、HTML 或截图填入 content。请保留导出的原生结构。包和条目只接受示例中的字段。仓库要求标题、分类、简介均非空，长度分别至多 160、60、500 个 UTF-16 单元，同类型标题唯一。每项序列化正文最多 760 KiB，整包 1–50 项、最多 8 MiB。禁止 material: 引用、上传文件 ID、临时地址和脚本。
+新增模板时用 `node -p "crypto.randomUUID()"` 生成小写 UUID v4，设置 `edition` 为 1。请勿复用示例 ID。改已有模板时保留原 ID 和类型，即使重命名或移动文件也一样。标题、分类、简介或正文有变化就递增该项 edition（上限 2147483647）。本地修改过官方模板后导出使用本地 ID，投稿更新原模板时请从原文件保留官方 ID，按仓库上一版递增。复制为另一模板或换类型需新 ID。CI 会对比基线，拒绝丢失原 ID、改变类型或内容变更未升版。
+
+包的 version、单项 edition、仓库发布标签和正文格式版本各自独立。不要把 Office 文件、HTML 或截图填入 content。请保留导出的原生结构。包和条目只接受示例中的字段。仓库要求标题、分类、简介均非空，长度分别至多 160、60、500 个 UTF-16 单元，同类型标题唯一。每项序列化正文最多 760 KiB，整包 1–50 项、最多 8 MiB。禁止 material: 引用、上传文件 ID、临时地址和脚本。
 
 ## 3. 生成和验收
 
@@ -44,7 +48,7 @@ node scripts/build.mjs
 (cd artifacts && sha256sum -c doca-templates.json.sha256)
 ```
 
-macOS 将校验命令换为 `shasum -a 256 -c doca-templates.json.sha256`。脚本按文件路径排序，执行结构和大小检查，将整包与校验文件写入被忽略的 artifacts 目录。CI 重跑这些检查。原生格式的最终校验由 Doca 执行。
+macOS 将校验命令换为 `shasum -a 256 -c doca-templates.json.sha256`。脚本按文件路径排序，执行结构和大小检查，将整包、含各项版本与整包 SHA-256 的 doca-templates.manifest.json 清单以及校验文件写入被忽略的 artifacts 目录。CI 重跑这些检查。原生格式的最终校验由 Doca 执行。
 
 - 在空白测试站点按 [README](README.md) 导入生成的整包。确认数量与脚本一致，草稿对普通成员不可见。
 - 管理员预览并发布新模板。普通成员按类型找到它，创建两份文档，编辑第一份并重开，确认第二份和原模板不变。
@@ -53,13 +57,13 @@ macOS 将校验命令换为 `shasum -a 256 -c doca-templates.json.sha256`。脚�
 
 ## 4. 维护者发布
 
-在合并后的干净 main 上重新构建并完成上述站点验收。为该提交创建新的版本标签，例如 v1.1.0。不要覆盖旧资产。发布说明列出适用的 Doca 版本、增删改清单和升级提示。
+在合并后的干净 main 上重新构建并完成上述站点验收。为该提交创建新的版本标签，例如 v2.0.0。不要覆盖旧资产。发布说明列出适用的 Doca 版本、增删改清单和升级提示。
 
 ```sh
-git tag -a v1.1.0 -m "Doca templates v1.1.0"
-git push origin refs/tags/v1.1.0
-gh release create v1.1.0 --verify-tag --notes-file artifacts/notes.md \
-  artifacts/doca-templates.json artifacts/doca-templates.json.sha256
+git tag -a v2.0.0 -m "Doca templates v2.0.0"
+git push origin refs/tags/v2.0.0
+gh release create v2.0.0 --verify-tag --notes-file artifacts/notes.md \
+  artifacts/doca-templates.json artifacts/doca-templates.json.sha256 artifacts/doca-templates.manifest.json
 ```
 
 先将发布说明写入 artifacts/notes.md。发布后从 Release 重新下载并核对 SHA-256，在隔离站点再次导入。

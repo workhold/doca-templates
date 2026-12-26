@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 
 process.chdir(fileURLToPath(new URL('../', import.meta.url)));
 const formats = ['canvas', 'markdown', 'presentation', 'rich_text', 'spreadsheet'];
+const ids = new Set();
 const titles = new Set();
 const templates = [];
 const bytes = value => Buffer.byteLength(JSON.stringify(value));
@@ -28,11 +29,15 @@ function read(file) {
   assert(raw.length <= 8*1024*1024);
   const pack = JSON.parse(raw);
   assert.deepEqual(Object.keys(pack).sort(), ['templates', 'version']);
-  assert(pack.version === 1 && Array.isArray(pack.templates) && pack.templates.length === 1, 'Expected a single template export');
+  assert(pack.version === 2 && Array.isArray(pack.templates) && pack.templates.length === 1, 'Expected a single template export');
   const [item] = pack.templates;
-  assert.deepEqual(Object.keys(item).sort(), ['category', 'content', 'format', 'summary', 'title']);
+  assert.deepEqual(Object.keys(item).sort(), ['category', 'content', 'edition', 'format', 'id', 'summary', 'title']);
   const { format, title, content: c } = item;
   assert.equal(format, path[0]);
+  assert(/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(item.id), 'Expected lowercase UUID v4');
+  assert(!ids.has(item.id), 'Duplicate template ID');
+  ids.add(item.id);
+  assert(Number.isInteger(item.edition) && item.edition > 0 && item.edition <= 2147483647, 'Invalid edition');
   for (const [key, max] of Object.entries({ title:160, category:60, summary:500 })) {
     const text = item[key];
     assert(typeof text === 'string' && text === text.trim() && text.length > 0 && text.length <= max, 'Invalid ' + key);
@@ -56,10 +61,13 @@ for (const file of readdirSync('templates', {recursive:true, withFileTypes:true}
   catch (err) { throw new Error(file + ': ' + err.message, {cause:err}); }
 }
 assert(templates.length >= 1 && templates.length <= 50, 'Expected 1–50 templates');
-const body = JSON.stringify({version: 1, templates}) + '\n';
+const body = JSON.stringify({version: 2, templates}) + '\n';
 assert(Buffer.byteLength(body) <= 8*1024*1024, 'Pack exceeds 8 MiB');
 mkdirSync('artifacts', { recursive:true });
 const name = 'doca-templates.json';
 writeFileSync('artifacts/' + name, body);
-writeFileSync('artifacts/' + name + '.sha256', createHash('sha256').update(body).digest('hex') + '  ' + name + '\n');
+const sha256 = createHash('sha256').update(body).digest('hex');
+const manifest = { version: 2, sha256, templates: templates.map(({id, edition, format, title}) => ({id, edition, format, title})) };
+writeFileSync('artifacts/doca-templates.manifest.json', JSON.stringify(manifest) + '\n');
+writeFileSync('artifacts/' + name + '.sha256', sha256 + '  ' + name + '\n');
 console.log(name, templates.length, 'templates');

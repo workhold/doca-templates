@@ -2,7 +2,7 @@
 
 [下载模板包](https://github.com/workhold/doca-templates/releases/latest) · [开发与投稿](CONTRIBUTING.md) · [Doca](https://github.com/workhold/doca) · [English](README.en.md)
 
-适用于 Doca **0.3.38** 的本地模板库。模板是可编辑的原生内容。项目名称、金额与行动项均为示例，使用时请替换。
+**v2 仅适用于支持版本化模板包的 Doca 构建，目前宿主在本地验证中。** 已发布的 Doca 0.3.38 请下载 [v1.0.0](https://github.com/workhold/doca-templates/releases/tag/v1.0.0)，参见[旧版安装说明](https://github.com/workhold/doca-templates/blob/v1.0.0/README.md)。模板是可编辑的原生内容。项目名称、金额与行动项均为示例，使用时请替换。
 
 | 模板 | 类型 | 可以怎样用 |
 | --- | --- | --- |
@@ -12,14 +12,15 @@
 | [团队复盘画布](templates/canvas/team-retro.json) | 画布 | 在保持、停止、尝试三栏中填写观察、影响和行动 |
 | [项目启动会](templates/presentation/project-kickoff.json) | 演示 | 用四页讲清会议目标、范围、里程碑和待决事项 |
 
-## 管理员安装
+## 安装和更新
 
-1. 从 [Releases](https://github.com/workhold/doca-templates/releases) 选取匹配的版本，下载同一版本的 `doca-templates.json` 和 `doca-templates.json.sha256`。在下载目录运行 `sha256sum -c doca-templates.json.sha256`。macOS 使用 `shasum -a 256 -c doca-templates.json.sha256`。校验失败请重新下载。
-2. 在 Doca Web 管理后台的「内容与治理 → 模板管理 → 系统模板」点击「导入模板包 (.json)」，选择 JSON 文件。只需某一项时，也可从对应版本的源码目录下载上表中该项的原始 JSON。
-3. 导入生成独立草稿。预览、修改并逐项发布。使用普通成员账号进入右上角「模板库」，选择模板并点击「使用此模板」，检查新建文档。
-4. 站点不会自动联网或同步。重复导入会产生新草稿。更新前可从旧模板预览导出备份，核对新版后发布，再下架旧版。下架不影响已创建的文档。编辑已发布模板会使它回到草稿状态。
+在 Web 管理后台打开「内容与治理 → 模板管理 → 系统模板」。如果已有 v1 模板，请先在对应的旧模板预览中点击「关联官方模板 ID」，选同类型模板或填写源文件的 `templates[0].id`，核对后确认。每个 ID 和本地模板都只能关联一次，不会按名称猜测。直接导入未关联的模板会新增草稿。
 
-导入失败时检查文件版本、体积、内容格式和外部素材。任意一项未通过校验，整包都不会写入。源码压缩包和校验文件不能作为模板导入。
+- **在线**。点击「下载官方模板」，由 Doca 后端从本仓库最新正式 Release 获取并校验。安装后每 6 小时检查一次清单，也可立即「检查更新」。发现新版后点击「下载更新」。检查不会改动模板。
+- **离线**。从同一 Release 下载 `doca-templates.json` 和 `doca-templates.json.sha256`，执行 `sha256sum -c doca-templates.json.sha256`，macOS 使用 `shasum -a 256 -c doca-templates.json.sha256`。校验通过后点击「导入模板包 (.json)」选择 JSON。单个模板也可直接用对应源 JSON。清单、校验文件和源码压缩包不能导入。
+- **更新规则**。两条路径按 UUID 识别。新模板先预览再发布。同 ID 更高 `edition` 原位更新，已发布的会立即生效，草稿和已下架的状态不变。同版、旧版和已移除项跳过。首次覆盖已关联的旧模板或有本地修改的模板需确认，取消则整包不写入。先导出备份。个人模板和已有文档不受影响。
+
+发布后用普通成员账号进入「模板库 → 使用此模板」核对结果。导入失败时检查包版本、体积、内容格式与外部素材。
 
 ## 参与开发
 
