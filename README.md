@@ -2,7 +2,7 @@
 
 [全部语言版本](https://github.com/workhold/doca-templates/releases) · [开发与投稿](CONTRIBUTING.md) · [Doca](https://github.com/workhold/doca) · [English](README.en.md)
 
-**v2 仅适用于支持版本化模板包的 Doca 构建，目前宿主在本地验证中。** 已发布的 Doca 0.3.38 请下载 [v1.0.0](https://github.com/workhold/doca-templates/releases/tag/v1.0.0)，参见[旧版安装说明](https://github.com/workhold/doca-templates/blob/v1.0.0/README.md)。模板是可编辑的原生内容。项目名称、金额与行动项均为示例，使用时请替换。
+**从 [Doca 0.3.39](https://github.com/workhold/doca/releases/tag/v0.3.39) 起，管理员可在系统模板中按语言安装和更新 v2 模板库。** 升级前请阅读[模板接入说明](https://github.com/workhold/doca/blob/v0.3.39/docs/creation-resources.zh-CN.md)。Doca 0.3.38 请下载 [v1.0.0](https://github.com/workhold/doca-templates/releases/tag/v1.0.0)，参见[旧版安装说明](https://github.com/workhold/doca-templates/blob/v1.0.0/README.md)。模板是可编辑的原生内容。项目名称、金额与行动项均为示例，使用时请替换。
 
 ## 按语言选择 Release
 
