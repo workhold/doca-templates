@@ -1,0 +1,167 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "d02fa588-935c-4b07-9787-1c505f2941e4",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Suivi du budget de l’événement",
+      "category": "Finances",
+      "summary": "Saisissez les dépenses par poste pour calculer les soldes et les totaux.",
+      "content": {
+        "id": "54c36787-a13a-472d-85f1-6af81272ce5e",
+        "name": "Budget de l’événement",
+        "appVersion": "0.25.1",
+        "locale": "frFR",
+        "styles": {
+          "accent": {
+            "bl": 1,
+            "bg": {
+              "rgb": "#D9F1EC"
+            },
+            "cl": {
+              "rgb": "#104C46"
+            }
+          }
+        },
+        "sheetOrder": [
+          "budget"
+        ],
+        "sheets": {
+          "budget": {
+            "id": "budget",
+            "name": "Budget",
+            "rowCount": 1000,
+            "columnCount": 100,
+            "defaultColumnWidth": 145,
+            "defaultRowHeight": 30,
+            "cellData": {
+              "0": {
+                "0": {
+                  "v": "Poste",
+                  "t": 1,
+                  "s": "accent"
+                },
+                "1": {
+                  "v": "Budget",
+                  "t": 1,
+                  "s": "accent"
+                },
+                "2": {
+                  "v": "Dépenses",
+                  "t": 1,
+                  "s": "accent"
+                },
+                "3": {
+                  "v": "Solde",
+                  "t": 1,
+                  "s": "accent"
+                }
+              },
+              "1": {
+                "0": {
+                  "v": "Location de salle",
+                  "t": 1
+                },
+                "1": {
+                  "v": 8000,
+                  "t": 2
+                },
+                "2": {
+                  "v": 7500,
+                  "t": 2
+                },
+                "3": {
+                  "t": 2,
+                  "v": 500,
+                  "f": "=B2-C2"
+                }
+              },
+              "2": {
+                "0": {
+                  "v": "Conception",
+                  "t": 1
+                },
+                "1": {
+                  "v": 3000,
+                  "t": 2
+                },
+                "2": {
+                  "v": 2800,
+                  "t": 2
+                },
+                "3": {
+                  "t": 2,
+                  "v": 200,
+                  "f": "=B3-C3"
+                }
+              },
+              "3": {
+                "0": {
+                  "v": "Fournitures",
+                  "t": 1
+                },
+                "1": {
+                  "v": 2000,
+                  "t": 2
+                },
+                "2": {
+                  "v": 2150,
+                  "t": 2
+                },
+                "3": {
+                  "t": 2,
+                  "v": -150,
+                  "f": "=B4-C4"
+                }
+              },
+              "4": {
+                "0": {
+                  "v": "Transport",
+                  "t": 1
+                },
+                "1": {
+                  "v": 1000,
+                  "t": 2
+                },
+                "2": {
+                  "v": 850,
+                  "t": 2
+                },
+                "3": {
+                  "t": 2,
+                  "v": 150,
+                  "f": "=B5-C5"
+                }
+              },
+              "5": {
+                "0": {
+                  "v": "Total",
+                  "t": 1,
+                  "s": "accent"
+                },
+                "1": {
+                  "v": 14000,
+                  "t": 2,
+                  "s": "accent",
+                  "f": "=SUM(B2:B5)"
+                },
+                "2": {
+                  "v": 13300,
+                  "t": 2,
+                  "s": "accent",
+                  "f": "=SUM(C2:C5)"
+                },
+                "3": {
+                  "t": 2,
+                  "v": 700,
+                  "f": "=B6-C6"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

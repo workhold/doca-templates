@@ -13,7 +13,7 @@ jobs:
         with:
           node-version: 24
       - run: node scripts/build.mjs
-      - run: cd artifacts && sha256sum -c doca-templates.json.sha256
+      - run: for dir in artifacts/*/; do (cd "$dir" && sha256sum -c *.sha256) || exit 1; done
       - if: github.event_name == 'pull_request' || github.event.before != '0000000000000000000000000000000000000000'
         env:
           BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}

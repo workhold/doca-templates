@@ -1,3 +1,4 @@
+import { locales, stem } from './languages.mjs';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
@@ -7,7 +8,7 @@ process.chdir(fileURLToPath(new URL('../', import.meta.url)));
 const formats = ['canvas', 'markdown', 'presentation', 'rich_text', 'spreadsheet'];
 const ids = new Set();
 const titles = new Set();
-const templates = [];
+const libraries = new Map(locales.map(locale => [locale, []]));
 const bytes = value => Buffer.byteLength(JSON.stringify(value));
 function inspect(value, depth = 0, budget = { count: 0 }) {
   assert(++budget.count <= 100000 && depth <= 40, 'Content too large or deeply nested');
@@ -24,7 +25,7 @@ function inspect(value, depth = 0, budget = { count: 0 }) {
 }
 function read(file) {
   const path = file.split('/');
-  assert(path.length === 2 && formats.includes(path[0]) && /^[a-z0-9]+(-[a-z0-9]+)*\.json$/.test(path[1]), 'Use templates/<format>/<slug>.json');
+  assert(path.length === 3 && libraries.has(path[0]) && formats.includes(path[1]) && /^[a-z0-9]+(-[a-z0-9]+)*\.json$/.test(path[2]), 'Use templates/<locale>/<format>/<slug>.json');
   const raw = readFileSync('templates/' + file);
   assert(raw.length <= 8*1024*1024);
   const pack = JSON.parse(raw);
@@ -33,7 +34,7 @@ function read(file) {
   const [item] = pack.templates;
   assert.deepEqual(Object.keys(item).sort(), ['category', 'content', 'edition', 'format', 'id', 'summary', 'title']);
   const { format, title, content: c } = item;
-  assert.equal(format, path[0]);
+  assert.equal(format, path[1]);
   assert(/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/.test(item.id), 'Expected lowercase UUID v4');
   assert(!ids.has(item.id), 'Duplicate template ID');
   ids.add(item.id);
@@ -42,8 +43,8 @@ function read(file) {
     const text = item[key];
     assert(typeof text === 'string' && text === text.trim() && text.length > 0 && text.length <= max, 'Invalid ' + key);
   }
-  assert(!titles.has(format + '/' + title), 'Duplicate title within format');
-  titles.add(format + '/' + title);
+  assert(!titles.has(path[0] + '/' + format + '/' + title), 'Duplicate title within format');
+  titles.add(path[0] + '/' + format + '/' + title);
   assert(bytes(c) <= 760*1024, 'Content exceeds 760 KiB');
   inspect(c);
   if (format === 'markdown') {
@@ -57,17 +58,20 @@ function read(file) {
   return item;
 }
 for (const file of readdirSync('templates', {recursive:true, withFileTypes:true}).filter(d => !d.isDirectory()).map(d => d.parentPath.slice('templates/'.length) + '/' + d.name).sort()) {
-  try { templates.push(read(file)); }
+  try { const item = read(file); libraries.get(file.split('/')[0]).push(item); }
   catch (err) { throw new Error(file + ': ' + err.message, {cause:err}); }
 }
-assert(templates.length >= 1 && templates.length <= 50, 'Expected 1–50 templates');
-const body = JSON.stringify({version: 2, templates}) + '\n';
-assert(Buffer.byteLength(body) <= 8*1024*1024, 'Pack exceeds 8 MiB');
-mkdirSync('artifacts', { recursive:true });
-const name = 'doca-templates.json';
-writeFileSync('artifacts/' + name, body);
-const sha256 = createHash('sha256').update(body).digest('hex');
-const manifest = { version: 2, sha256, templates: templates.map(({id, edition, format, title}) => ({id, edition, format, title})) };
-writeFileSync('artifacts/doca-templates.manifest.json', JSON.stringify(manifest) + '\n');
-writeFileSync('artifacts/' + name + '.sha256', sha256 + '  ' + name + '\n');
-console.log(name, templates.length, 'templates');
+for (const [locale, templates] of libraries) {
+  assert(templates.length >= 1 && templates.length <= 50, locale + ' requires 1–50 templates');
+  const body = JSON.stringify({version: 2, templates}) + '\n';
+  assert(Buffer.byteLength(body) <= 8*1024*1024, 'Pack exceeds 8 MiB');
+  const out = 'artifacts/' + locale + '/';
+  mkdirSync(out, {recursive:true});
+  const name = stem(locale) + '.json';
+  const sha256 = createHash('sha256').update(body).digest('hex');
+  const manifest = {version: 2, sha256, templates: templates.map(({id, edition, format, title}) => ({id, edition, format, title}))};
+  writeFileSync(out + name, body);
+  writeFileSync(out + stem(locale) + '.manifest.json', JSON.stringify(manifest) + '\n');
+  writeFileSync(out + name + '.sha256', sha256 + '  ' + name + '\n');
+  console.log(locale, name, templates.length, 'templates');
+}
