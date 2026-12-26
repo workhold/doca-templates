@@ -1,0 +1,298 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "bdaf90fb-88eb-4f7d-bce0-f4e58f6cf1e4",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Presupuesto detallado",
+      "category": "Ventas",
+      "summary": "Calcula cada partida con su descuento.",
+      "content": {
+        "id": "3ea50c4f-92b3-439d-b0fc-7b2d1eca6d49",
+        "name": "Presupuesto detallado",
+        "appVersion": "0.25.1",
+        "locale": "esES",
+        "styles": {
+          "header": {
+            "bl": 1,
+            "bg": {
+              "rgb": "#17435C"
+            },
+            "cl": {
+              "rgb": "#FFFFFF"
+            }
+          },
+          "result": {
+            "bg": {
+              "rgb": "#E2F4EF"
+            },
+            "cl": {
+              "rgb": "#175C4A"
+            }
+          },
+          "total": {
+            "bl": 1,
+            "bg": {
+              "rgb": "#DCEAF6"
+            },
+            "cl": {
+              "rgb": "#183D56"
+            }
+          },
+          "alt": {
+            "bg": {
+              "rgb": "#F3F6FA"
+            }
+          }
+        },
+        "sheetOrder": [
+          "main"
+        ],
+        "sheets": {
+          "main": {
+            "id": "main",
+            "name": "Presupuesto detallado",
+            "rowCount": 1000,
+            "columnCount": 100,
+            "defaultColumnWidth": 130,
+            "defaultRowHeight": 32,
+            "cellData": {
+              "0": {
+                "0": {
+                  "v": "Artículo",
+                  "t": 1,
+                  "s": "header"
+                },
+                "1": {
+                  "v": "Unidad",
+                  "t": 1,
+                  "s": "header"
+                },
+                "2": {
+                  "v": "Cantidad",
+                  "t": 1,
+                  "s": "header"
+                },
+                "3": {
+                  "v": "Precio unitario",
+                  "t": 1,
+                  "s": "header"
+                },
+                "4": {
+                  "v": "Importe",
+                  "t": 1,
+                  "s": "header"
+                },
+                "5": {
+                  "v": "Descuento",
+                  "t": 1,
+                  "s": "header"
+                },
+                "6": {
+                  "v": "Importe a pagar",
+                  "t": 1,
+                  "s": "header"
+                }
+              },
+              "1": {
+                "0": {
+                  "v": "Papel",
+                  "t": 1
+                },
+                "1": {
+                  "v": "Caja",
+                  "t": 1
+                },
+                "2": {
+                  "v": 5,
+                  "t": 2
+                },
+                "3": {
+                  "v": 80,
+                  "t": 2
+                },
+                "4": {
+                  "t": 2,
+                  "v": 400,
+                  "f": "=C2*D2",
+                  "s": "result"
+                },
+                "5": {
+                  "v": 20,
+                  "t": 2
+                },
+                "6": {
+                  "t": 2,
+                  "v": 380,
+                  "f": "=E2-F2",
+                  "s": "result"
+                }
+              },
+              "2": {
+                "0": {
+                  "v": "Bolígrafos",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "1": {
+                  "v": "Unidad",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "2": {
+                  "v": 30,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "3": {
+                  "v": 5,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "4": {
+                  "t": 2,
+                  "v": 150,
+                  "f": "=C3*D3",
+                  "s": "result"
+                },
+                "5": {
+                  "v": 0,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "6": {
+                  "t": 2,
+                  "v": 150,
+                  "f": "=E3-F3",
+                  "s": "result"
+                }
+              },
+              "3": {
+                "0": {
+                  "v": "Carpetas",
+                  "t": 1
+                },
+                "1": {
+                  "v": "Unidad",
+                  "t": 1
+                },
+                "2": {
+                  "v": 10,
+                  "t": 2
+                },
+                "3": {
+                  "v": 6,
+                  "t": 2
+                },
+                "4": {
+                  "t": 2,
+                  "v": 60,
+                  "f": "=C4*D4",
+                  "s": "result"
+                },
+                "5": {
+                  "v": 0,
+                  "t": 2
+                },
+                "6": {
+                  "t": 2,
+                  "v": 60,
+                  "f": "=E4-F4",
+                  "s": "result"
+                }
+              },
+              "4": {
+                "0": {
+                  "v": "Cuadernos",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "1": {
+                  "v": "Unidad",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "2": {
+                  "v": 12,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "3": {
+                  "v": 15,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "4": {
+                  "t": 2,
+                  "v": 180,
+                  "f": "=C5*D5",
+                  "s": "result"
+                },
+                "5": {
+                  "v": 15,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "6": {
+                  "t": 2,
+                  "v": 165,
+                  "f": "=E5-F5",
+                  "s": "result"
+                }
+              },
+              "5": {
+                "0": {
+                  "v": "Total",
+                  "t": 1,
+                  "s": "total"
+                },
+                "4": {
+                  "t": 2,
+                  "v": 790,
+                  "s": "total",
+                  "f": "=SUM(E2:E5)"
+                },
+                "5": {
+                  "t": 2,
+                  "v": 35,
+                  "s": "total",
+                  "f": "=SUM(F2:F5)"
+                },
+                "6": {
+                  "t": 2,
+                  "v": 755,
+                  "s": "total",
+                  "f": "=SUM(G2:G5)"
+                }
+              }
+            },
+            "columnData": {
+              "0": {
+                "w": 117
+              },
+              "1": {
+                "w": 112
+              },
+              "2": {
+                "w": 112
+              },
+              "3": {
+                "w": 162
+              },
+              "4": {
+                "w": 112
+              },
+              "5": {
+                "w": 112
+              },
+              "6": {
+                "w": 162
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

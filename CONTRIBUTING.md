@@ -47,6 +47,7 @@ Fork 仓库并创建分支。语言目录与 Doca 一致，使用 `zh`、`en`、
 
 ```sh
 node scripts/build.mjs
+node scripts/catalog.mjs
 (cd artifacts/ja && sha256sum -c doca-templates.ja.json.sha256)
 node scripts/check-editions.mjs "$(git rev-parse origin/main)"
 ```
@@ -56,17 +57,17 @@ macOS 将校验命令换为 `shasum -a 256 -c doca-templates.ja.json.sha256`。�
 - 在空白测试站点按 [README](README.md) 导入生成的整包。确认数量与脚本一致，草稿对普通成员不可见。
 - 管理员预览并发布新模板。普通成员按类型找到它，创建两份文档，编辑第一份并重开，确认第二份和原模板不变。
 - 检查窄屏、长文本和换行。表格改数值核对计算，画布检查文字边界，演示逐页检查。下架后确认新建入口消失，已有文档可继续编辑。
-- 提交源 JSON 和 README 索引变更。PR 写明适用场景、原创或授权来源、Doca 版本、验收结果及未覆盖项。请勿提交 artifacts 或真实业务数据。
+- 提交源 JSON 和 `node scripts/catalog.mjs` 生成的 `catalog/<locale>.md`。目录从标题、分类和简介生成，请修改源 JSON 后重新生成。清点 README 的模板数量和版本链接。PR 写明适用场景、原创或授权来源、Doca 版本、验收结果及未覆盖项。请勿提交 artifacts 或真实业务数据。
 
 ## 4. 维护者发布单个语言库
 
 在干净且已推送的 main 上运行。每个语言独立使用 `<locale>-v2.x.y` 标签。只有 zh 使用 GitHub Latest 及原始文件名，其余如日语使用 `doca-templates.ja.json`。不要修改旧 Release。只更新日语时，先在 artifacts/notes-ja.md 写明适用的 Doca 构建、变更清单和注意事项，然后执行以下命令。
 
 ```sh
-node scripts/release.mjs ja 2.1.1 artifacts/notes-ja.md
+node scripts/release.mjs ja 2.2.1 artifacts/notes-ja.md
 git add releases/ja.json
-git commit -m "Update Japanese template release to ja-v2.1.1"
+git commit -m "Update Japanese template release to ja-v2.2.1"
 git push origin main
 ```
 
-脚本创建该语言的 Release，下载并逐字节核对三个附件，成功后才生成 releases/ja.json。Doca 读取 main 下对应语言的发布清单，按固定标签和 SHA-256 下载。请在推送清单后从隔离站点在线更新一次，确认其他语言的模板、版本和发布状态不变。若 Release 已发布但下载校验中断，在同一提交执行 `git fetch --tags` 和 `node scripts/release.mjs ja 2.1.1 --verify`，确认无误再提交清单。
+脚本创建该语言的 Release，下载并逐字节核对三个附件，成功后才生成 releases/ja.json。Doca 读取 main 下对应语言的发布清单，按固定标签和 SHA-256 下载。请在推送清单后从隔离站点在线更新一次，确认其他语言的模板、版本和发布状态不变。若 Release 已发布但下载校验中断，在同一提交执行 `git fetch --tags` 和 `node scripts/release.mjs ja 2.2.1 --verify`，确认无误再提交清单。

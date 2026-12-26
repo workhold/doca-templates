@@ -6,28 +6,32 @@
 
 ## 按语言选择 Release
 
-各语言库独立发布、安装和更新。一个站点可以同时安装多种语言。下载请认准语言标签，GitHub 的 Latest 只指向简体中文。下表列出首批版本。各库最新发布标签见 [releases](releases) 中对应文件的 tag。
+各语言库独立发布、安装和更新。一个站点可以同时安装多种语言。下载请认准语言标签，GitHub 的 Latest 只指向简体中文。下表列出各库的 2.2.0 版本。各库最新发布标签见 [releases](releases) 中对应文件的 tag。
 
-| 语言 | 模板目录 | 首批独立 Release | 离线包 |
+| 语言 | 模板目录 | 独立 Release | 离线包 |
 | --- | --- | --- | --- |
-| 简体中文 | [zh](templates/zh) | [zh-v2.1.0](https://github.com/workhold/doca-templates/releases/tag/zh-v2.1.0) | `doca-templates.json` |
-| English | [en](templates/en) | [en-v2.1.0](https://github.com/workhold/doca-templates/releases/tag/en-v2.1.0) | `doca-templates.en.json` |
-| 繁體中文 | [zh-Hant](templates/zh-Hant) | [zh-Hant-v2.1.0](https://github.com/workhold/doca-templates/releases/tag/zh-Hant-v2.1.0) | `doca-templates.zh-Hant.json` |
-| 日本語 | [ja](templates/ja) | [ja-v2.1.0](https://github.com/workhold/doca-templates/releases/tag/ja-v2.1.0) | `doca-templates.ja.json` |
-| Français | [fr](templates/fr) | [fr-v2.1.0](https://github.com/workhold/doca-templates/releases/tag/fr-v2.1.0) | `doca-templates.fr.json` |
-| 한국어 | [ko](templates/ko) | [ko-v2.1.0](https://github.com/workhold/doca-templates/releases/tag/ko-v2.1.0) | `doca-templates.ko.json` |
-| Español | [es](templates/es) | [es-v2.1.0](https://github.com/workhold/doca-templates/releases/tag/es-v2.1.0) | `doca-templates.es.json` |
-| Русский | [ru](templates/ru) | [ru-v2.1.0](https://github.com/workhold/doca-templates/releases/tag/ru-v2.1.0) | `doca-templates.ru.json` |
+| 简体中文 | [zh · 目录](catalog/zh.md) | [zh-v2.2.0](https://github.com/workhold/doca-templates/releases/tag/zh-v2.2.0) | `doca-templates.json` |
+| English | [en · 目录](catalog/en.md) | [en-v2.2.0](https://github.com/workhold/doca-templates/releases/tag/en-v2.2.0) | `doca-templates.en.json` |
+| 繁體中文 | [zh-Hant · 目录](catalog/zh-Hant.md) | [zh-Hant-v2.2.0](https://github.com/workhold/doca-templates/releases/tag/zh-Hant-v2.2.0) | `doca-templates.zh-Hant.json` |
+| 日本語 | [ja · 目录](catalog/ja.md) | [ja-v2.2.0](https://github.com/workhold/doca-templates/releases/tag/ja-v2.2.0) | `doca-templates.ja.json` |
+| Français | [fr · 目录](catalog/fr.md) | [fr-v2.2.0](https://github.com/workhold/doca-templates/releases/tag/fr-v2.2.0) | `doca-templates.fr.json` |
+| 한국어 | [ko · 目录](catalog/ko.md) | [ko-v2.2.0](https://github.com/workhold/doca-templates/releases/tag/ko-v2.2.0) | `doca-templates.ko.json` |
+| Español | [es · 目录](catalog/es.md) | [es-v2.2.0](https://github.com/workhold/doca-templates/releases/tag/es-v2.2.0) | `doca-templates.es.json` |
+| Русский | [ru · 目录](catalog/ru.md) | [ru-v2.2.0](https://github.com/workhold/doca-templates/releases/tag/ru-v2.2.0) | `doca-templates.ru.json` |
 
-每种语言都有以下五个起始模板。各语言使用独立 UUID，后续可以单独新增模板或更新正文。
+## 按场景选模板
 
-| 模板 | 类型 | 可以怎样用 |
-| --- | --- | --- |
-| [项目周报](templates/zh/rich_text/weekly-report.json) | 富文本 | 从一句话结论写到交付证据、风险和下周计划 |
-| [决策会议纪要](templates/zh/markdown/meeting-notes.json) | Markdown | 对比两个方案，记录选择依据和行动清单 |
-| [活动预算跟踪表](templates/zh/spreadsheet/event-budget.json) | 表格 | 修改预算与实际金额，公式会计算结余和合计 |
-| [团队复盘画布](templates/zh/canvas/team-retro.json) | 画布 | 在保持、停止、尝试三栏中填写观察、影响和行动 |
-| [项目启动会](templates/zh/presentation/project-kickoff.json) | 演示 | 用四页讲清会议目标、范围、里程碑和待决事项 |
+每种语言都有 **45 个可编辑模板**，共 360 个独立 UUID。查看[简中完整目录](catalog/zh.md)或[全部源文件](templates)。从 2.1.0 更新时，原有 5 项的 ID、版本和正文不变，新增的 40 项先存为草稿。若只需要其中一项，打开目录里的模板链接，下载原始 JSON 后离线导入即可。
+
+| 类型 | 数量 | 常用模板 |
+| --- | ---: | --- |
+| 富文本 | 13 | [项目计划书](templates/zh/rich_text/project-plan.json)、产品需求、日报、周报、月报、年终述职、简历、岗位说明书、工作交接、一对一沟通、内部通知、教案、SOP |
+| Markdown | 11 | [季度 OKR](templates/zh/markdown/quarterly-okr.json)、会议纪要、面试评估、技术方案、API 文档、缺陷报告、故障复盘、发布清单、读书笔记、学习计划、旅行行程 |
+| 表格 | 10 | [采购比价](templates/zh/spreadsheet/supplier-comparison.json)、进销存、产品报价、活动预算、差旅报销、家庭收支、工时、销售商机、任务进度、学生成绩 |
+| 画布 | 6 | [项目看板](templates/zh/canvas/kanban.json)、SWOT、时间管理四象限、用户旅程、头脑风暴、团队复盘 |
+| 演示文稿 | 5 | [商业计划路演](templates/zh/presentation/business-pitch.json)、项目启动会、季度经营汇报、培训课件、毕业论文答辩 |
+
+使用前替换方括号里的提示和示例数据。表格中的公式会随输入更新，增加行时请同步扩展公式和汇总范围。销售商机按 0–100 输入概率，成绩册默认按作业 20%、小测 30%、期末 50% 计算。
 
 ## 安装和更新
 
@@ -41,6 +45,6 @@
 
 ## 参与开发
 
-在独立测试站点制作并导出单个模板，将 JSON 放入对应类型目录。使用 Node.js 24 执行 `node scripts/build.mjs`，无需安装依赖。提交前请按[贡献指南](CONTRIBUTING.md)验证真实导入、预览、发布、编辑和重开流程。
+在独立测试站点制作并导出单个模板，将 JSON 放入对应类型目录。使用 Node.js 24 执行 `node scripts/build.mjs` 和 `node scripts/catalog.mjs`，无需安装依赖。提交前请按[贡献指南](CONTRIBUTING.md)验证真实导入、预览、发布、编辑和重开流程。
 
 本仓库按 [MIT](LICENSE) 授权。请仅提交有权公开并按该许可分发的内容。

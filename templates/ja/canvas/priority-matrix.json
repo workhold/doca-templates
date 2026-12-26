@@ -1,0 +1,223 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "9a5f068d-4fc9-46aa-86bc-9ccfa1a20be8",
+      "edition": 1,
+      "format": "canvas",
+      "title": "時間管理マトリクス",
+      "category": "暮らし",
+      "summary": "重要度と緊急度で実行・予定・委任・削除を決めます。",
+      "content": {
+        "version": 1,
+        "name": "時間管理マトリクス",
+        "scene": {
+          "children": [
+            {
+              "id": "230778b9-6fce-4e89-8fa4-e13b946cc434",
+              "tag": "Text",
+              "x": 98,
+              "y": 73,
+              "text": "時間管理マトリクス",
+              "fontSize": 32,
+              "fill": "#19334B"
+            },
+            {
+              "id": "223f231a-83b5-4987-b048-77f92ed39da0",
+              "tag": "Text",
+              "x": 98,
+              "y": 117,
+              "text": "重要度と緊急度で実行・予定・委任・削除を決めます。",
+              "fontSize": 17,
+              "fill": "#42566A"
+            },
+            {
+              "id": "b301e3f4-cff1-4f48-91e3-2ffd9b605aac",
+              "tag": "Rect",
+              "x": 98,
+              "y": 173,
+              "width": 447,
+              "height": 222,
+              "fill": "#E3F3ED",
+              "cornerRadius": 15
+            },
+            {
+              "id": "24eaeb6c-f384-4ca3-afde-810e4be44f2c",
+              "tag": "Text",
+              "x": 120,
+              "y": 193,
+              "text": "01   /   重要・緊急",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "45014c8a-8758-4eef-bb7f-20ab49244ca2",
+              "tag": "Text",
+              "x": 120,
+              "y": 227,
+              "text": "今すぐ実行",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "991f9279-286f-408d-a420-0b73505c0550",
+              "tag": "Text",
+              "x": 120,
+              "y": 288,
+              "text": "[タスク]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "226e6da8-4bb9-4fa6-b4dd-0474bf318e23",
+              "tag": "Text",
+              "x": 120,
+              "y": 335,
+              "text": "[期限]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "cef714d3-56b8-4a1b-96b3-8c4eb3ea36be",
+              "tag": "Rect",
+              "x": 561,
+              "y": 173,
+              "width": 447,
+              "height": 222,
+              "fill": "#FFF1D6",
+              "cornerRadius": 15
+            },
+            {
+              "id": "df04aad2-5c91-498f-b3a7-433658ed9522",
+              "tag": "Text",
+              "x": 583,
+              "y": 193,
+              "text": "02   /   重要・緊急でない",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "870e7030-fcf6-46d6-84d5-13efa15098bf",
+              "tag": "Text",
+              "x": 583,
+              "y": 227,
+              "text": "予定に入れる",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "ac743401-b4ad-4a4b-885e-d2cc317618fc",
+              "tag": "Text",
+              "x": 583,
+              "y": 288,
+              "text": "[タスク]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "423b006f-1e23-4adc-ad5b-f27a555c62cc",
+              "tag": "Text",
+              "x": 583,
+              "y": 335,
+              "text": "[時刻]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "c975dc50-5bf7-440a-ab45-c0395cbe3698",
+              "tag": "Rect",
+              "x": 98,
+              "y": 411,
+              "width": 447,
+              "height": 222,
+              "fill": "#E4ECFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "b5656f7a-86f0-4042-a6cc-b38cdcc81155",
+              "tag": "Text",
+              "x": 120,
+              "y": 431,
+              "text": "03   /   緊急・重要度低",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "46c636fb-34d8-4fab-bd4c-7e217bfb3d39",
+              "tag": "Text",
+              "x": 120,
+              "y": 465,
+              "text": "任せる",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "9085f4db-9363-48c1-931b-39fa1b5922ee",
+              "tag": "Text",
+              "x": 120,
+              "y": 526,
+              "text": "[タスク]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "28149c3b-f724-45f2-9690-b3b9b1433085",
+              "tag": "Text",
+              "x": 120,
+              "y": 573,
+              "text": "[担当者]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "75c24201-a26b-4555-a657-82d93d4e37ac",
+              "tag": "Rect",
+              "x": 561,
+              "y": 411,
+              "width": 447,
+              "height": 222,
+              "fill": "#F9E6EA",
+              "cornerRadius": 15
+            },
+            {
+              "id": "2a1acb3f-eb4e-45c9-927d-a8f8057d48ac",
+              "tag": "Text",
+              "x": 583,
+              "y": 431,
+              "text": "04   /   優先度が低い",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "5aaee896-6d2b-489d-a335-5c6c9b44c500",
+              "tag": "Text",
+              "x": 583,
+              "y": 465,
+              "text": "削除・延期",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "507bb94b-e5be-4f99-add5-c6507b3b3743",
+              "tag": "Text",
+              "x": 583,
+              "y": 526,
+              "text": "[タスク]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "e0f24c52-7bf7-4da3-8168-046608d9c22e",
+              "tag": "Text",
+              "x": 583,
+              "y": 573,
+              "text": "[変更理由]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

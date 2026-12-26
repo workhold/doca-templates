@@ -1,0 +1,280 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "f338a895-a6a6-4e87-80ea-05f2ceb6a94a",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Supplier comparison",
+      "category": "Operations",
+      "summary": "Compare delivered costs and lead times for equal quantities.",
+      "content": {
+        "id": "fbaac977-4e01-4e1a-a336-ca5449b1e046",
+        "name": "Supplier comparison",
+        "appVersion": "0.25.1",
+        "locale": "enUS",
+        "styles": {
+          "header": {
+            "bl": 1,
+            "bg": {
+              "rgb": "#17435C"
+            },
+            "cl": {
+              "rgb": "#FFFFFF"
+            }
+          },
+          "result": {
+            "bg": {
+              "rgb": "#E2F4EF"
+            },
+            "cl": {
+              "rgb": "#175C4A"
+            }
+          },
+          "total": {
+            "bl": 1,
+            "bg": {
+              "rgb": "#DCEAF6"
+            },
+            "cl": {
+              "rgb": "#183D56"
+            }
+          },
+          "alt": {
+            "bg": {
+              "rgb": "#F3F6FA"
+            }
+          }
+        },
+        "sheetOrder": [
+          "main"
+        ],
+        "sheets": {
+          "main": {
+            "id": "main",
+            "name": "Supplier comparison",
+            "rowCount": 1000,
+            "columnCount": 100,
+            "defaultColumnWidth": 130,
+            "defaultRowHeight": 32,
+            "cellData": {
+              "0": {
+                "0": {
+                  "v": "Supplier",
+                  "t": 1,
+                  "s": "header"
+                },
+                "1": {
+                  "v": "Item",
+                  "t": 1,
+                  "s": "header"
+                },
+                "2": {
+                  "v": "Quantity",
+                  "t": 1,
+                  "s": "header"
+                },
+                "3": {
+                  "v": "Unit price",
+                  "t": 1,
+                  "s": "header"
+                },
+                "4": {
+                  "v": "Shipping",
+                  "t": 1,
+                  "s": "header"
+                },
+                "5": {
+                  "v": "Delivered cost",
+                  "t": 1,
+                  "s": "header"
+                },
+                "6": {
+                  "v": "Lead time (days)",
+                  "t": 1,
+                  "s": "header"
+                }
+              },
+              "1": {
+                "0": {
+                  "v": "Supplier A",
+                  "t": 1
+                },
+                "1": {
+                  "v": "Notebooks",
+                  "t": 1
+                },
+                "2": {
+                  "v": 100,
+                  "t": 2
+                },
+                "3": {
+                  "v": 13,
+                  "t": 2
+                },
+                "4": {
+                  "v": 100,
+                  "t": 2
+                },
+                "5": {
+                  "t": 2,
+                  "v": 1400,
+                  "f": "=C2*D2+E2",
+                  "s": "result"
+                },
+                "6": {
+                  "v": 4,
+                  "t": 2
+                }
+              },
+              "2": {
+                "0": {
+                  "v": "Supplier B",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "1": {
+                  "v": "Notebooks",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "2": {
+                  "v": 100,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "3": {
+                  "v": 15,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "4": {
+                  "v": 0,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "5": {
+                  "t": 2,
+                  "v": 1500,
+                  "f": "=C3*D3+E3",
+                  "s": "result"
+                },
+                "6": {
+                  "v": 2,
+                  "t": 2,
+                  "s": "alt"
+                }
+              },
+              "3": {
+                "0": {
+                  "v": "Supplier C",
+                  "t": 1
+                },
+                "1": {
+                  "v": "Notebooks",
+                  "t": 1
+                },
+                "2": {
+                  "v": 100,
+                  "t": 2
+                },
+                "3": {
+                  "v": 12,
+                  "t": 2
+                },
+                "4": {
+                  "v": 160,
+                  "t": 2
+                },
+                "5": {
+                  "t": 2,
+                  "v": 1360,
+                  "f": "=C4*D4+E4",
+                  "s": "result"
+                },
+                "6": {
+                  "v": 6,
+                  "t": 2
+                }
+              },
+              "4": {
+                "0": {
+                  "v": "Supplier D",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "1": {
+                  "v": "Notebooks",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "2": {
+                  "v": 100,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "3": {
+                  "v": 14,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "4": {
+                  "v": 40,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "5": {
+                  "t": 2,
+                  "v": 1440,
+                  "f": "=C5*D5+E5",
+                  "s": "result"
+                },
+                "6": {
+                  "v": 3,
+                  "t": 2,
+                  "s": "alt"
+                }
+              },
+              "5": {
+                "0": {
+                  "v": "Lowest cost",
+                  "t": 1,
+                  "s": "total"
+                },
+                "5": {
+                  "t": 2,
+                  "v": 1360,
+                  "s": "total",
+                  "f": "=MIN(F2:F5)"
+                }
+              }
+            },
+            "columnData": {
+              "0": {
+                "w": 126
+              },
+              "1": {
+                "w": 112
+              },
+              "2": {
+                "w": 112
+              },
+              "3": {
+                "w": 117
+              },
+              "4": {
+                "w": 112
+              },
+              "5": {
+                "w": 153
+              },
+              "6": {
+                "w": 171
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "e0fa8c7a-33b5-4d2d-95fd-b598b608e88d",
+      "edition": 1,
+      "format": "canvas",
+      "title": "고객 여정 지도",
+      "category": "제품 개발",
+      "summary": "발견부터 재사용까지 감정과 불편을 기록하세요.",
+      "content": {
+        "version": 1,
+        "name": "고객 여정 지도",
+        "scene": {
+          "children": [
+            {
+              "id": "cec3f4bd-e403-4e44-a8d0-ae629aae7590",
+              "tag": "Text",
+              "x": 98,
+              "y": 73,
+              "text": "고객 여정 지도",
+              "fontSize": 32,
+              "fill": "#19334B"
+            },
+            {
+              "id": "a9a9024a-d787-491b-aec7-0019175d07a9",
+              "tag": "Text",
+              "x": 98,
+              "y": 117,
+              "text": "발견부터 재사용까지 감정과 불편을 기록하세요.",
+              "fontSize": 17,
+              "fill": "#42566A"
+            },
+            {
+              "id": "ea0c1753-dec2-4545-af7d-c1e6ff2f565c",
+              "tag": "Rect",
+              "x": 98,
+              "y": 173,
+              "width": 215,
+              "height": 453,
+              "fill": "#E3F3ED",
+              "cornerRadius": 15
+            },
+            {
+              "id": "8e9ef3f7-6e59-4399-8e2f-321bdf6e3fac",
+              "tag": "Text",
+              "x": 117,
+              "y": 192,
+              "text": "01   /   04",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "a4de2586-3255-4dc6-8f1e-4652c27ea645",
+              "tag": "Text",
+              "x": 117,
+              "y": 227,
+              "text": "발견",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "50b852f8-aa5b-48e7-b17b-525501b84899",
+              "tag": "Rect",
+              "x": 110,
+              "y": 281,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "bfb8edb6-50ec-41ba-93a2-5a2424050f1e",
+              "tag": "Text",
+              "x": 122,
+              "y": 299,
+              "text": "[접점]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "d0466a6e-2e7b-4967-8ad8-c46f843b2806",
+              "tag": "Rect",
+              "x": 110,
+              "y": 361,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "2b4dde00-682a-45e5-a0cd-e96add4fd0e0",
+              "tag": "Text",
+              "x": 122,
+              "y": 379,
+              "text": "[현재 기분]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "59ca08be-bec4-48bd-b02a-5dc6400ebd2f",
+              "tag": "Rect",
+              "x": 110,
+              "y": 441,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "b0d2f674-68b1-41b3-a78e-d73349f3c5e9",
+              "tag": "Text",
+              "x": 122,
+              "y": 459,
+              "text": "[불편 사항]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "c2c01786-08f6-4677-b136-e0a9702dd8c7",
+              "tag": "Rect",
+              "x": 110,
+              "y": 521,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "8614968e-d62c-44cc-bc56-1fe870568fec",
+              "tag": "Text",
+              "x": 122,
+              "y": 539,
+              "text": "[개선할 점]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "fe3c8ae9-3712-4003-b91f-ec3353b505e5",
+              "tag": "Rect",
+              "x": 329,
+              "y": 173,
+              "width": 215,
+              "height": 453,
+              "fill": "#FFF1D6",
+              "cornerRadius": 15
+            },
+            {
+              "id": "e8af0295-a730-4673-a55e-a64a777def6f",
+              "tag": "Text",
+              "x": 348,
+              "y": 192,
+              "text": "02   /   04",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "98919afd-0fc2-4d6f-8750-872527c2ab04",
+              "tag": "Text",
+              "x": 348,
+              "y": 227,
+              "text": "비교",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "c82fd2de-e819-4205-80cf-a88bc772ba83",
+              "tag": "Rect",
+              "x": 341,
+              "y": 281,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "db8f2524-df05-4951-90bd-3c021c130f47",
+              "tag": "Text",
+              "x": 353,
+              "y": 299,
+              "text": "[접점]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "88b96dd6-afdc-4dcb-bd73-80aaad417826",
+              "tag": "Rect",
+              "x": 341,
+              "y": 361,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "0ae6f3ec-6300-4565-95c4-02b4ca9e50f1",
+              "tag": "Text",
+              "x": 353,
+              "y": 379,
+              "text": "[현재 기분]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "dfb298f6-099d-4458-92b3-405a5c163615",
+              "tag": "Rect",
+              "x": 341,
+              "y": 441,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "22737e38-7859-4c69-88bf-db81e00761b0",
+              "tag": "Text",
+              "x": 353,
+              "y": 459,
+              "text": "[불편 사항]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "892b7300-e0e5-43cd-a4ef-742683165c58",
+              "tag": "Rect",
+              "x": 341,
+              "y": 521,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "c949a06d-a544-4742-8885-9e54f29aeb99",
+              "tag": "Text",
+              "x": 353,
+              "y": 539,
+              "text": "[개선할 점]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "3c79c6fd-dfc0-42ce-a96f-6f1182dce32d",
+              "tag": "Rect",
+              "x": 560,
+              "y": 173,
+              "width": 215,
+              "height": 453,
+              "fill": "#E4ECFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "b63f36ac-d3bd-47ab-b105-ebb7895ffd42",
+              "tag": "Text",
+              "x": 579,
+              "y": 192,
+              "text": "03   /   04",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "62c75505-778e-43f2-bb50-155e8b95f7eb",
+              "tag": "Text",
+              "x": 579,
+              "y": 227,
+              "text": "첫 사용",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "788eca3a-a58d-4467-a1e8-39d8094bafce",
+              "tag": "Rect",
+              "x": 572,
+              "y": 281,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "8f5eb709-5577-49fa-ab5a-ca4d6e25435a",
+              "tag": "Text",
+              "x": 584,
+              "y": 299,
+              "text": "[접점]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "b3452647-ca41-4572-bae4-4d87fac75b70",
+              "tag": "Rect",
+              "x": 572,
+              "y": 361,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "6b188784-f260-4c91-bc54-38c7220cfe22",
+              "tag": "Text",
+              "x": 584,
+              "y": 379,
+              "text": "[현재 기분]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "e0e08241-b6c7-445f-a8b0-d96c47538a83",
+              "tag": "Rect",
+              "x": 572,
+              "y": 441,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "a0919445-22c6-4c71-9abf-217a7df62638",
+              "tag": "Text",
+              "x": 584,
+              "y": 459,
+              "text": "[불편 사항]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "0bef4cf1-193c-497c-97a2-61f17d4aeda1",
+              "tag": "Rect",
+              "x": 572,
+              "y": 521,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "cb52f5cb-4511-4798-ab86-af9a2e4656b3",
+              "tag": "Text",
+              "x": 584,
+              "y": 539,
+              "text": "[개선할 점]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "0b2aefa8-1f33-4a68-a280-2e27cb9d72b0",
+              "tag": "Rect",
+              "x": 791,
+              "y": 173,
+              "width": 215,
+              "height": 453,
+              "fill": "#F9E6EA",
+              "cornerRadius": 15
+            },
+            {
+              "id": "c4a5be07-ac74-4566-80aa-558e6ba6e972",
+              "tag": "Text",
+              "x": 810,
+              "y": 192,
+              "text": "04   /   04",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "f2105c5e-d011-42aa-8c1e-77fd0a5dc8b1",
+              "tag": "Text",
+              "x": 810,
+              "y": 227,
+              "text": "재사용",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "693658ab-58c8-496b-be2e-2e8ea7956a0c",
+              "tag": "Rect",
+              "x": 803,
+              "y": 281,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "06edcd88-bc17-4ae6-958e-6792bf33fc6c",
+              "tag": "Text",
+              "x": 815,
+              "y": 299,
+              "text": "[접점]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "c40dde20-466b-4fb3-a460-fb34d48e9714",
+              "tag": "Rect",
+              "x": 803,
+              "y": 361,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "605f84dd-0f8d-4e32-8a08-eb53f5ec6d8f",
+              "tag": "Text",
+              "x": 815,
+              "y": 379,
+              "text": "[현재 기분]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "21ecb75c-2aa0-4c54-b85f-48ded3925c09",
+              "tag": "Rect",
+              "x": 803,
+              "y": 441,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "4b1e5481-08b4-410a-a887-07d1295c09fa",
+              "tag": "Text",
+              "x": 815,
+              "y": 459,
+              "text": "[불편 사항]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "7e31abd1-945b-4237-8d13-f0ace57d9897",
+              "tag": "Rect",
+              "x": 803,
+              "y": 521,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "ecc46e55-cfc8-4c4e-a57f-fd7c497bd245",
+              "tag": "Text",
+              "x": 815,
+              "y": 539,
+              "text": "[개선할 점]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

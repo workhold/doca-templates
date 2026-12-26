@@ -1,0 +1,223 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "d2ed6c17-a9fb-4e22-835d-a64cc39b854d",
+      "edition": 1,
+      "format": "canvas",
+      "title": "時間管理四象限",
+      "category": "個人生活",
+      "summary": "從重要性和緊急程度判斷立即處理、排期、委派或取消。",
+      "content": {
+        "version": 1,
+        "name": "時間管理四象限",
+        "scene": {
+          "children": [
+            {
+              "id": "ad29b41d-d779-4672-a68e-2cd74721366f",
+              "tag": "Text",
+              "x": 98,
+              "y": 73,
+              "text": "時間管理四象限",
+              "fontSize": 32,
+              "fill": "#19334B"
+            },
+            {
+              "id": "334fc2cc-1fe9-465e-8c83-0b548da71299",
+              "tag": "Text",
+              "x": 98,
+              "y": 117,
+              "text": "從重要性和緊急程度判斷立即處理、排期、委派或取消。",
+              "fontSize": 17,
+              "fill": "#42566A"
+            },
+            {
+              "id": "123ad5c8-a576-4b48-bc65-d71e0ca42dfe",
+              "tag": "Rect",
+              "x": 98,
+              "y": 173,
+              "width": 447,
+              "height": 222,
+              "fill": "#E3F3ED",
+              "cornerRadius": 15
+            },
+            {
+              "id": "955b1f94-6c41-40c1-91db-bf17c0d791e9",
+              "tag": "Text",
+              "x": 120,
+              "y": 193,
+              "text": "01   /   重要且緊急",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "2dc47572-f179-4126-a498-94dabb92299c",
+              "tag": "Text",
+              "x": 120,
+              "y": 227,
+              "text": "立即處理",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "f1b03dbf-ebe6-481d-a85d-672c3cb7af4f",
+              "tag": "Text",
+              "x": 120,
+              "y": 288,
+              "text": "[任務]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "9e84da55-2296-47a8-bf90-64bddf1f40ef",
+              "tag": "Text",
+              "x": 120,
+              "y": 335,
+              "text": "[截止日期]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "2f51532d-27b4-43c0-8a9a-6ac790346862",
+              "tag": "Rect",
+              "x": 561,
+              "y": 173,
+              "width": 447,
+              "height": 222,
+              "fill": "#FFF1D6",
+              "cornerRadius": 15
+            },
+            {
+              "id": "e139f80b-118e-4526-aa36-2bcb40e4ae6b",
+              "tag": "Text",
+              "x": 583,
+              "y": 193,
+              "text": "02   /   重要不緊急",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "f01c687f-d28d-470a-a336-538a9932bb97",
+              "tag": "Text",
+              "x": 583,
+              "y": 227,
+              "text": "安排時間",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "595897ee-4b92-4b84-b84b-819ad7373ba6",
+              "tag": "Text",
+              "x": 583,
+              "y": 288,
+              "text": "[任務]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "579cf580-44b4-44e8-bc19-3467d00b3b29",
+              "tag": "Text",
+              "x": 583,
+              "y": 335,
+              "text": "[時間]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "7710a61a-5857-4066-9c72-13a3af3ba957",
+              "tag": "Rect",
+              "x": 98,
+              "y": 411,
+              "width": 447,
+              "height": 222,
+              "fill": "#E4ECFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "27af7ebc-ebe2-45f4-add7-d01d78720774",
+              "tag": "Text",
+              "x": 120,
+              "y": 431,
+              "text": "03   /   緊急不重要",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "aafd45f3-07f7-423a-8751-1bb9ffb1cfd2",
+              "tag": "Text",
+              "x": 120,
+              "y": 465,
+              "text": "委派他人",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "32f1867e-e0b0-4010-92d9-52302554e0ad",
+              "tag": "Text",
+              "x": 120,
+              "y": 526,
+              "text": "[任務]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "c29cbbfb-f47b-4ca1-bb45-9a7f4814aff8",
+              "tag": "Text",
+              "x": 120,
+              "y": 573,
+              "text": "[負責人]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "8861da82-f480-4e8d-bd37-0ed98e0b3ba4",
+              "tag": "Rect",
+              "x": 561,
+              "y": 411,
+              "width": 447,
+              "height": 222,
+              "fill": "#F9E6EA",
+              "cornerRadius": 15
+            },
+            {
+              "id": "86d26776-d3e8-4516-93e6-a428e17c1a84",
+              "tag": "Text",
+              "x": 583,
+              "y": 431,
+              "text": "04   /   低優先順序",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "4f7a21ba-852a-437e-bef1-0b80a799ad58",
+              "tag": "Text",
+              "x": 583,
+              "y": 465,
+              "text": "取消或推遲",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "ef8826a0-b823-4d1a-b84f-c83ca59e2325",
+              "tag": "Text",
+              "x": 583,
+              "y": 526,
+              "text": "[任務]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "fb9819bf-9eb9-4a56-bd6b-c76d77b67af3",
+              "tag": "Text",
+              "x": 583,
+              "y": 573,
+              "text": "[變更原因]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

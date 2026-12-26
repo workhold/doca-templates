@@ -13,6 +13,11 @@ jobs:
         with:
           node-version: 24
       - run: node scripts/build.mjs
+      - name: Check the localized catalogs
+        run: |
+          node scripts/catalog.mjs
+          git diff --exit-code -- catalog
+          test -z "$(git ls-files --others --exclude-standard catalog)"
       - run: for dir in artifacts/*/; do (cd "$dir" && sha256sum -c *.sha256) || exit 1; done
       - if: github.event_name == 'pull_request' || github.event.before != '0000000000000000000000000000000000000000'
         env:

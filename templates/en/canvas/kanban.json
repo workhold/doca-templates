@@ -1,0 +1,303 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "e4f86a75-ad30-4413-a93f-2978b9748ae9",
+      "edition": 1,
+      "format": "canvas",
+      "title": "Project kanban board",
+      "category": "Teamwork",
+      "summary": "Move task cards from the backlog through work in progress to completion.",
+      "content": {
+        "version": 1,
+        "name": "Project kanban board",
+        "scene": {
+          "children": [
+            {
+              "id": "f8997738-113e-4c44-bae1-37523506499a",
+              "tag": "Text",
+              "x": 98,
+              "y": 73,
+              "text": "Project kanban board",
+              "fontSize": 32,
+              "fill": "#19334B"
+            },
+            {
+              "id": "2147169e-0bc0-414b-9104-fb5f6e55858b",
+              "tag": "Text",
+              "x": 98,
+              "y": 117,
+              "text": "Move task cards from the backlog through work in progress to completion.",
+              "fontSize": 17,
+              "fill": "#42566A"
+            },
+            {
+              "id": "73991df6-c3ed-4b45-b88c-a26415d436a7",
+              "tag": "Rect",
+              "x": 98,
+              "y": 173,
+              "width": 292,
+              "height": 453,
+              "fill": "#E3F3ED",
+              "cornerRadius": 15
+            },
+            {
+              "id": "5edea245-8bc7-4577-908f-bdea26c8f0d9",
+              "tag": "Text",
+              "x": 117,
+              "y": 192,
+              "text": "01   /   03",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "59044f08-8a3a-41c2-b60d-aefd605a9366",
+              "tag": "Text",
+              "x": 117,
+              "y": 227,
+              "text": "To do",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "2e5c8909-0730-409f-8960-029f3ae8c39f",
+              "tag": "Group",
+              "x": 112,
+              "y": 282,
+              "children": [
+                {
+                  "id": "60997bed-e02e-4f25-9e39-73dbba9f6938",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "114aa370-2210-44b6-98b9-6d31b20f18b2",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "Testing",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "f7e5a261-da0b-4241-9d4e-79ccf985a789",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[Owner]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "b7dff0d9-a217-4546-ad8e-c389767a0791",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[Due date]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            },
+            {
+              "id": "ee9bf841-2740-4495-b658-1d8bc780b3e4",
+              "tag": "Group",
+              "x": 112,
+              "y": 439,
+              "children": [
+                {
+                  "id": "a3da78a0-8dd4-40a3-a5ca-07a2be2bad84",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "16ff6be3-1581-44f8-a40d-3fe2feffea83",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "Launch",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "7050e70a-782a-4256-a388-c9fbaaac9aba",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[Owner]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "6676d5fa-f3af-4f2f-a826-0bf791664dac",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[Due date]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            },
+            {
+              "id": "cfaefdbe-ba6c-4a7e-bcad-9a05adff0900",
+              "tag": "Rect",
+              "x": 406,
+              "y": 173,
+              "width": 292,
+              "height": 453,
+              "fill": "#FFF1D6",
+              "cornerRadius": 15
+            },
+            {
+              "id": "428f8452-1d6f-423e-b2c5-b756faa197f7",
+              "tag": "Text",
+              "x": 425,
+              "y": 192,
+              "text": "02   /   03",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "cae8f3c9-5785-4243-98bf-9cc4d9016d49",
+              "tag": "Text",
+              "x": 425,
+              "y": 227,
+              "text": "In progress",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "31e73b40-585a-4470-bb30-771839e58ef7",
+              "tag": "Group",
+              "x": 420,
+              "y": 282,
+              "children": [
+                {
+                  "id": "cf3706f8-0b52-484a-abcf-bf57582bf306",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "2f8ca01a-e5dd-42f0-a41d-f81ba3627846",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "Development",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "6cadcb54-ab47-49f8-b6b3-74b39fea7820",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[Owner]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "a9ad034d-d8ba-46ac-91f7-bfbefc66c538",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[Due date]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            },
+            {
+              "id": "e6374868-4735-4528-b048-4f94e0fc50f0",
+              "tag": "Rect",
+              "x": 714,
+              "y": 173,
+              "width": 292,
+              "height": 453,
+              "fill": "#E4ECFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "3bd9e6bf-8004-4d6a-a25e-480f8f0fee4a",
+              "tag": "Text",
+              "x": 733,
+              "y": 192,
+              "text": "03   /   03",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "773badbf-9e98-47ba-9707-ba00589d21f6",
+              "tag": "Text",
+              "x": 733,
+              "y": 227,
+              "text": "Done",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "214d9f0c-a71c-4605-85f3-b7e65ea87069",
+              "tag": "Group",
+              "x": 728,
+              "y": 282,
+              "children": [
+                {
+                  "id": "c075338b-9125-498f-90b9-ea4fb3937cb1",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "0d651266-4086-4713-9a32-0609f891b70a",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "Design",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "9560a4f2-b39d-4a50-96c1-8d8d2a2c1518",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[Owner]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "7e4b3a00-f944-4009-9d23-803689aeac1b",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[Due date]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

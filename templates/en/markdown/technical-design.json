@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "f8b97d20-6f2e-4467-8d1e-031630f29d85",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Technical design review",
+      "category": "Product & engineering",
+      "summary": "Compare costs, risks and rollback conditions.",
+      "content": "# Technical design review\n\n[Project name]  ·  [Owner]  ·  [Reviewer]\n\n## Rationale\n\n- [Current approach]\n- [Problem]\n- [Goal]\n\n## Scope\n\n- [In scope]\n- [Out of scope]\n\n## Option\n\n| Option | Benefits | Cost | Risk |\n| --- | --- | --- | --- |\n| A |   |   |   |\n| B |   |   |   |\n| C |   |   |   |\n\n## Chosen approach\n\n> Example  ·  Use a read cache to reduce latency and leave writes unchanged.\n\n- [Method]\n- [Data or example]\n- [Input] · [Output]\n\n## Verification method\n\n| Use case | Expected result | Metric |\n| --- | --- | --- |\n|   |   |   |\n|   |   |   |\n|   |   |   |\n\n## Rollback plan\n\n- [Trigger]\n- [Steps]\n- [Owner]\n"
+    }
+  ]
+}

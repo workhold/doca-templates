@@ -1,0 +1,223 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "e9031c1f-3a5e-4e35-885a-d0955a1e559c",
+      "edition": 1,
+      "format": "canvas",
+      "title": "Matriz DAFO",
+      "category": "Gestión de proyectos",
+      "summary": "Distingue fortalezas y debilidades internas de oportunidades y amenazas externas.",
+      "content": {
+        "version": 1,
+        "name": "Matriz DAFO",
+        "scene": {
+          "children": [
+            {
+              "id": "2bd2169a-f4c5-406a-888a-a250b4b1e125",
+              "tag": "Text",
+              "x": 98,
+              "y": 73,
+              "text": "Matriz DAFO",
+              "fontSize": 32,
+              "fill": "#19334B"
+            },
+            {
+              "id": "63f8b4e8-0398-4c11-ac87-5024df1f2bdf",
+              "tag": "Text",
+              "x": 98,
+              "y": 117,
+              "text": "Distingue fortalezas y debilidades internas de oportunidades y amenazas externas.",
+              "fontSize": 17,
+              "fill": "#42566A"
+            },
+            {
+              "id": "ca026fc4-9189-4edd-9112-2d4580b338b9",
+              "tag": "Rect",
+              "x": 98,
+              "y": 173,
+              "width": 447,
+              "height": 222,
+              "fill": "#E3F3ED",
+              "cornerRadius": 15
+            },
+            {
+              "id": "fee3dfb8-3e82-40c9-88ad-25f0279b225c",
+              "tag": "Text",
+              "x": 120,
+              "y": 193,
+              "text": "01   /   Interno",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "6ce8cab0-8e77-4c88-a2b1-866602fce465",
+              "tag": "Text",
+              "x": 120,
+              "y": 227,
+              "text": "Fortalezas",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "398c24f1-3340-4df6-a882-41ab110f638b",
+              "tag": "Text",
+              "x": 120,
+              "y": 288,
+              "text": "[Datos o ejemplo]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "db9ef0bd-92cd-402b-903f-1449c3325da1",
+              "tag": "Text",
+              "x": 120,
+              "y": 335,
+              "text": "[Mantener]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "3d5ff1b1-b312-4f3b-bb4e-c34ae46e5288",
+              "tag": "Rect",
+              "x": 561,
+              "y": 173,
+              "width": 447,
+              "height": 222,
+              "fill": "#FFF1D6",
+              "cornerRadius": 15
+            },
+            {
+              "id": "faf34dac-14e9-4f43-a7cf-5c53a7e663fb",
+              "tag": "Text",
+              "x": 583,
+              "y": 193,
+              "text": "02   /   Interno",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "ad3d5a8c-793d-478a-acf9-cd92ea3eb5e9",
+              "tag": "Text",
+              "x": 583,
+              "y": 227,
+              "text": "Debilidades",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "6f8359a9-d5e8-487e-9597-18cf18878741",
+              "tag": "Text",
+              "x": 583,
+              "y": 288,
+              "text": "[Causa]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "32ceb22d-e5f6-4df7-8369-3a0ae5e36133",
+              "tag": "Text",
+              "x": 583,
+              "y": 335,
+              "text": "[Mejorar]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "ac00c539-7f2b-40cd-8aba-827faf6857f0",
+              "tag": "Rect",
+              "x": 98,
+              "y": 411,
+              "width": 447,
+              "height": 222,
+              "fill": "#E4ECFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "6b624654-77fd-4c9c-8cdc-1c7104e2c1ee",
+              "tag": "Text",
+              "x": 120,
+              "y": 431,
+              "text": "03   /   Externo",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "99a67dc7-3f9a-44bc-b728-4dc0d2a7be16",
+              "tag": "Text",
+              "x": 120,
+              "y": 465,
+              "text": "Oportunidades",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "99ede823-6ddd-4394-8c95-b4e010a42f52",
+              "tag": "Text",
+              "x": 120,
+              "y": 526,
+              "text": "[Señal de alerta]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "c259e531-a356-4e09-8c3a-4409be8578af",
+              "tag": "Text",
+              "x": 120,
+              "y": 573,
+              "text": "[Aplicación]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "51089157-556e-4b76-b3cd-de3e8f39b043",
+              "tag": "Rect",
+              "x": 561,
+              "y": 411,
+              "width": 447,
+              "height": 222,
+              "fill": "#F9E6EA",
+              "cornerRadius": 15
+            },
+            {
+              "id": "43fc8b1d-4292-4dfc-b2c0-e10d4ef6ed61",
+              "tag": "Text",
+              "x": 583,
+              "y": 431,
+              "text": "04   /   Externo",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "d44c314a-7b9c-42d5-92ec-109f915103fb",
+              "tag": "Text",
+              "x": 583,
+              "y": 465,
+              "text": "Amenazas",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "dae3c0a1-57fb-4d9b-9691-bc4beaa81fc2",
+              "tag": "Text",
+              "x": 583,
+              "y": 526,
+              "text": "[Impacto]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "54d06766-6eb1-4782-8176-d324717dd2d2",
+              "tag": "Text",
+              "x": 583,
+              "y": 573,
+              "text": "[Alternativa]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

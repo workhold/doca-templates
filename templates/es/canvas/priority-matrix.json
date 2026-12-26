@@ -1,0 +1,223 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "3dd597f6-5d3c-4625-b7bf-08d838d041ba",
+      "edition": 1,
+      "format": "canvas",
+      "title": "Matriz de prioridades",
+      "category": "Vida personal",
+      "summary": "Decide qué hacer, programar, delegar o eliminar.",
+      "content": {
+        "version": 1,
+        "name": "Matriz de prioridades",
+        "scene": {
+          "children": [
+            {
+              "id": "eb81c732-e96e-47a7-8765-56dde1c9fb20",
+              "tag": "Text",
+              "x": 98,
+              "y": 73,
+              "text": "Matriz de prioridades",
+              "fontSize": 32,
+              "fill": "#19334B"
+            },
+            {
+              "id": "20a3bc9f-4e3d-4731-9ba2-e3291e712ab0",
+              "tag": "Text",
+              "x": 98,
+              "y": 117,
+              "text": "Decide qué hacer, programar, delegar o eliminar.",
+              "fontSize": 17,
+              "fill": "#42566A"
+            },
+            {
+              "id": "d13181ac-5493-43d3-b420-df6bfc6e5498",
+              "tag": "Rect",
+              "x": 98,
+              "y": 173,
+              "width": 447,
+              "height": 222,
+              "fill": "#E3F3ED",
+              "cornerRadius": 15
+            },
+            {
+              "id": "70820615-5d56-4dbb-9828-f2ea956d77c0",
+              "tag": "Text",
+              "x": 120,
+              "y": 193,
+              "text": "01   /   Importante y urgente",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "1e87a017-84fc-45f6-96af-7c724978da4b",
+              "tag": "Text",
+              "x": 120,
+              "y": 227,
+              "text": "Hacer ahora",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "24f87467-0334-4270-b80e-f7c179600d53",
+              "tag": "Text",
+              "x": 120,
+              "y": 288,
+              "text": "[Tarea]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "673d0743-4f93-43c0-9ea1-337114e62923",
+              "tag": "Text",
+              "x": 120,
+              "y": 335,
+              "text": "[Fecha límite]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "6f33281f-4d75-402a-95f1-f010416f41a4",
+              "tag": "Rect",
+              "x": 561,
+              "y": 173,
+              "width": 447,
+              "height": 222,
+              "fill": "#FFF1D6",
+              "cornerRadius": 15
+            },
+            {
+              "id": "d83997c4-d7fb-4ec5-856d-6d56b61e9e6e",
+              "tag": "Text",
+              "x": 583,
+              "y": 193,
+              "text": "02   /   Importante, sin urgencia",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "4c19902d-3d89-4de1-99ea-d64999e5b1a5",
+              "tag": "Text",
+              "x": 583,
+              "y": 227,
+              "text": "Programar",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "70eeceb6-9b85-4931-8bf6-0a71f8319ecd",
+              "tag": "Text",
+              "x": 583,
+              "y": 288,
+              "text": "[Tarea]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "ff8311d1-df1b-44e3-ad06-80dc4fb3c104",
+              "tag": "Text",
+              "x": 583,
+              "y": 335,
+              "text": "[Hora]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "a4e8a786-579d-48e1-b9ab-25b9bb3cdafe",
+              "tag": "Rect",
+              "x": 98,
+              "y": 411,
+              "width": 447,
+              "height": 222,
+              "fill": "#E4ECFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "ff29cf11-0c16-4580-9783-ed9dfd6ff940",
+              "tag": "Text",
+              "x": 120,
+              "y": 431,
+              "text": "03   /   Urgente, poco importante",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "c174e824-8152-4c23-a7e9-b114b63833ef",
+              "tag": "Text",
+              "x": 120,
+              "y": 465,
+              "text": "Delegar",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "5f0a4b41-b0b4-44a8-9d7d-ac3cae96a2a4",
+              "tag": "Text",
+              "x": 120,
+              "y": 526,
+              "text": "[Tarea]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "4b71d4f3-1ebd-40c9-9240-ba5b54c72586",
+              "tag": "Text",
+              "x": 120,
+              "y": 573,
+              "text": "[Responsable]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "56620f7f-8a67-46e3-b480-a37be56f2698",
+              "tag": "Rect",
+              "x": 561,
+              "y": 411,
+              "width": 447,
+              "height": 222,
+              "fill": "#F9E6EA",
+              "cornerRadius": 15
+            },
+            {
+              "id": "ad19184b-f6ad-4cee-8442-9c4855772c10",
+              "tag": "Text",
+              "x": 583,
+              "y": 431,
+              "text": "04   /   Prioridad baja",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "d6eda0a9-acaa-4e27-9783-1ca25a1a9425",
+              "tag": "Text",
+              "x": 583,
+              "y": 465,
+              "text": "Eliminar o aplazar",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "4d421b19-8aa9-4395-a5a4-f7cf45483a67",
+              "tag": "Text",
+              "x": 583,
+              "y": 526,
+              "text": "[Tarea]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "12cb61e2-ea23-4c3d-b50a-8024da582283",
+              "tag": "Text",
+              "x": 583,
+              "y": 573,
+              "text": "[Motivo del cambio]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "c3ef7e2c-9d90-469b-9c34-1049e001e9a8",
+      "edition": 1,
+      "format": "canvas",
+      "title": "Матрица приоритетов",
+      "category": "Личные дела",
+      "summary": "Решите, что сделать, запланировать, поручить или отменить.",
+      "content": {
+        "version": 1,
+        "name": "Матрица приоритетов",
+        "scene": {
+          "children": [
+            {
+              "id": "ef459ce6-8011-4adb-9bb2-2303b227bb7a",
+              "tag": "Text",
+              "x": 98,
+              "y": 73,
+              "text": "Матрица приоритетов",
+              "fontSize": 32,
+              "fill": "#19334B"
+            },
+            {
+              "id": "ac13761d-ef2c-412b-a8a2-da4199e7120e",
+              "tag": "Text",
+              "x": 98,
+              "y": 117,
+              "text": "Решите, что сделать, запланировать, поручить или отменить.",
+              "fontSize": 17,
+              "fill": "#42566A"
+            },
+            {
+              "id": "428489a1-0fa9-422b-a342-3765e0c5158b",
+              "tag": "Rect",
+              "x": 98,
+              "y": 173,
+              "width": 447,
+              "height": 222,
+              "fill": "#E3F3ED",
+              "cornerRadius": 15
+            },
+            {
+              "id": "db9dd21a-89a1-46ad-85e3-f6dbb213f2f2",
+              "tag": "Text",
+              "x": 120,
+              "y": 193,
+              "text": "01   /   Важно и срочно",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "782fb10e-b675-483a-8621-96ab97e36a1b",
+              "tag": "Text",
+              "x": 120,
+              "y": 227,
+              "text": "Сделать сейчас",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "af00d4c9-7088-49d2-8903-a88138cda606",
+              "tag": "Text",
+              "x": 120,
+              "y": 288,
+              "text": "[Задача]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "79391731-b0bd-4689-a234-d752520ffaf6",
+              "tag": "Text",
+              "x": 120,
+              "y": 335,
+              "text": "[Срок]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "be28cba4-e64d-4661-a837-9adf6334954c",
+              "tag": "Rect",
+              "x": 561,
+              "y": 173,
+              "width": 447,
+              "height": 222,
+              "fill": "#FFF1D6",
+              "cornerRadius": 15
+            },
+            {
+              "id": "3e3a696d-f7be-4e0b-a3f1-1800563270e9",
+              "tag": "Text",
+              "x": 583,
+              "y": 193,
+              "text": "02   /   Важно, не срочно",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "35399740-c812-4a29-ab4a-d5eba9c8a590",
+              "tag": "Text",
+              "x": 583,
+              "y": 227,
+              "text": "Запланировать",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "be698d0d-425f-4dae-88c0-f6a970a2b0ee",
+              "tag": "Text",
+              "x": 583,
+              "y": 288,
+              "text": "[Задача]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "f3d55c9e-c001-4932-a1b5-4f95fbce92d6",
+              "tag": "Text",
+              "x": 583,
+              "y": 335,
+              "text": "[Время]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "4be376eb-3876-48d9-9ddd-2a443907c8ad",
+              "tag": "Rect",
+              "x": 98,
+              "y": 411,
+              "width": 447,
+              "height": 222,
+              "fill": "#E4ECFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "62e84781-c9b9-4602-80ed-15980c714111",
+              "tag": "Text",
+              "x": 120,
+              "y": 431,
+              "text": "03   /   Срочно, неважно",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "1589021e-a7f7-4688-bc1e-081217d08275",
+              "tag": "Text",
+              "x": 120,
+              "y": 465,
+              "text": "Делегировать",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "9bbdc977-9afc-44f3-a25b-2ad9f67611fa",
+              "tag": "Text",
+              "x": 120,
+              "y": 526,
+              "text": "[Задача]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "0fdeb242-11bd-4af1-854d-29e693dcfbde",
+              "tag": "Text",
+              "x": 120,
+              "y": 573,
+              "text": "[Ответственный]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "c02a7adb-5610-4f53-975a-c45b2df81530",
+              "tag": "Rect",
+              "x": 561,
+              "y": 411,
+              "width": 447,
+              "height": 222,
+              "fill": "#F9E6EA",
+              "cornerRadius": 15
+            },
+            {
+              "id": "9474a2a8-9b28-4bdb-a4ae-c03308afa359",
+              "tag": "Text",
+              "x": 583,
+              "y": 431,
+              "text": "04   /   Низкий приоритет",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "dc92943d-ee1c-4009-8c3f-63cd8e767548",
+              "tag": "Text",
+              "x": 583,
+              "y": 465,
+              "text": "Убрать или отложить",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "a901a545-aeed-480e-a9c0-fee5f4b55e66",
+              "tag": "Text",
+              "x": 583,
+              "y": 526,
+              "text": "[Задача]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "fed7de81-6f99-43ec-9ac8-e6381746ba09",
+              "tag": "Text",
+              "x": 583,
+              "y": 573,
+              "text": "[Причина изменений]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

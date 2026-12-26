@@ -1,0 +1,299 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "e969ba98-41c0-457b-92ab-50522d4e0ad9",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Registro de inventario",
+      "category": "Operaciones",
+      "summary": "Calcula la reposición hasta el stock mínimo.",
+      "content": {
+        "id": "7c7665e8-c1c8-4d26-b063-a4ce2dc0b080",
+        "name": "Registro de inventario",
+        "appVersion": "0.25.1",
+        "locale": "esES",
+        "styles": {
+          "header": {
+            "bl": 1,
+            "bg": {
+              "rgb": "#17435C"
+            },
+            "cl": {
+              "rgb": "#FFFFFF"
+            }
+          },
+          "result": {
+            "bg": {
+              "rgb": "#E2F4EF"
+            },
+            "cl": {
+              "rgb": "#175C4A"
+            }
+          },
+          "total": {
+            "bl": 1,
+            "bg": {
+              "rgb": "#DCEAF6"
+            },
+            "cl": {
+              "rgb": "#183D56"
+            }
+          },
+          "alt": {
+            "bg": {
+              "rgb": "#F3F6FA"
+            }
+          }
+        },
+        "sheetOrder": [
+          "main"
+        ],
+        "sheets": {
+          "main": {
+            "id": "main",
+            "name": "Registro de inventario",
+            "rowCount": 1000,
+            "columnCount": 100,
+            "defaultColumnWidth": 130,
+            "defaultRowHeight": 32,
+            "cellData": {
+              "0": {
+                "0": {
+                  "v": "Artículo",
+                  "t": 1,
+                  "s": "header"
+                },
+                "1": {
+                  "v": "Unidad",
+                  "t": 1,
+                  "s": "header"
+                },
+                "2": {
+                  "v": "Stock inicial",
+                  "t": 1,
+                  "s": "header"
+                },
+                "3": {
+                  "v": "Entradas",
+                  "t": 1,
+                  "s": "header"
+                },
+                "4": {
+                  "v": "Salidas",
+                  "t": 1,
+                  "s": "header"
+                },
+                "5": {
+                  "v": "Stock final",
+                  "t": 1,
+                  "s": "header"
+                },
+                "6": {
+                  "v": "Stock mínimo",
+                  "t": 1,
+                  "s": "header"
+                },
+                "7": {
+                  "v": "Cantidad a reponer",
+                  "t": 1,
+                  "s": "header"
+                }
+              },
+              "1": {
+                "0": {
+                  "v": "Papel",
+                  "t": 1
+                },
+                "1": {
+                  "v": "Caja",
+                  "t": 1
+                },
+                "2": {
+                  "v": 10,
+                  "t": 2
+                },
+                "3": {
+                  "v": 3,
+                  "t": 2
+                },
+                "4": {
+                  "v": 9,
+                  "t": 2
+                },
+                "5": {
+                  "t": 2,
+                  "v": 4,
+                  "f": "=C2+D2-E2",
+                  "s": "result"
+                },
+                "6": {
+                  "v": 6,
+                  "t": 2
+                },
+                "7": {
+                  "t": 2,
+                  "v": 2,
+                  "f": "=MAX(0,G2-F2)",
+                  "s": "result"
+                }
+              },
+              "2": {
+                "0": {
+                  "v": "Bolígrafos",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "1": {
+                  "v": "Unidad",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "2": {
+                  "v": 30,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "3": {
+                  "v": 5,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "4": {
+                  "v": 18,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "5": {
+                  "t": 2,
+                  "v": 17,
+                  "f": "=C3+D3-E3",
+                  "s": "result"
+                },
+                "6": {
+                  "v": 10,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "7": {
+                  "t": 2,
+                  "v": 0,
+                  "f": "=MAX(0,G3-F3)",
+                  "s": "result"
+                }
+              },
+              "3": {
+                "0": {
+                  "v": "Carpetas",
+                  "t": 1
+                },
+                "1": {
+                  "v": "Unidad",
+                  "t": 1
+                },
+                "2": {
+                  "v": 18,
+                  "t": 2
+                },
+                "3": {
+                  "v": 0,
+                  "t": 2
+                },
+                "4": {
+                  "v": 8,
+                  "t": 2
+                },
+                "5": {
+                  "t": 2,
+                  "v": 10,
+                  "f": "=C4+D4-E4",
+                  "s": "result"
+                },
+                "6": {
+                  "v": 12,
+                  "t": 2
+                },
+                "7": {
+                  "t": 2,
+                  "v": 2,
+                  "f": "=MAX(0,G4-F4)",
+                  "s": "result"
+                }
+              },
+              "4": {
+                "0": {
+                  "v": "Cuadernos",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "1": {
+                  "v": "Unidad",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "2": {
+                  "v": 14,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "3": {
+                  "v": 6,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "4": {
+                  "v": 5,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "5": {
+                  "t": 2,
+                  "v": 15,
+                  "f": "=C5+D5-E5",
+                  "s": "result"
+                },
+                "6": {
+                  "v": 10,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "7": {
+                  "t": 2,
+                  "v": 0,
+                  "f": "=MAX(0,G5-F5)",
+                  "s": "result"
+                }
+              }
+            },
+            "columnData": {
+              "0": {
+                "w": 117
+              },
+              "1": {
+                "w": 112
+              },
+              "2": {
+                "w": 144
+              },
+              "3": {
+                "w": 112
+              },
+              "4": {
+                "w": 112
+              },
+              "5": {
+                "w": 126
+              },
+              "6": {
+                "w": 135
+              },
+              "7": {
+                "w": 189
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

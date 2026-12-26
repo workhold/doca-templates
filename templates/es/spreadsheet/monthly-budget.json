@@ -1,0 +1,240 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "e30c010c-e963-45cf-9e41-20de86fc91e5",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Presupuesto familiar mensual",
+      "category": "Vida personal",
+      "summary": "Registra ingresos y gastos para calcular el saldo mensual.",
+      "content": {
+        "id": "4d44f589-45cd-4cfa-8090-d38222c182ac",
+        "name": "Presupuesto familiar mensual",
+        "appVersion": "0.25.1",
+        "locale": "esES",
+        "styles": {
+          "header": {
+            "bl": 1,
+            "bg": {
+              "rgb": "#17435C"
+            },
+            "cl": {
+              "rgb": "#FFFFFF"
+            }
+          },
+          "result": {
+            "bg": {
+              "rgb": "#E2F4EF"
+            },
+            "cl": {
+              "rgb": "#175C4A"
+            }
+          },
+          "total": {
+            "bl": 1,
+            "bg": {
+              "rgb": "#DCEAF6"
+            },
+            "cl": {
+              "rgb": "#183D56"
+            }
+          },
+          "alt": {
+            "bg": {
+              "rgb": "#F3F6FA"
+            }
+          }
+        },
+        "sheetOrder": [
+          "main"
+        ],
+        "sheets": {
+          "main": {
+            "id": "main",
+            "name": "Presupuesto familiar mensual",
+            "rowCount": 1000,
+            "columnCount": 100,
+            "defaultColumnWidth": 130,
+            "defaultRowHeight": 32,
+            "cellData": {
+              "0": {
+                "0": {
+                  "v": "Fecha",
+                  "t": 1,
+                  "s": "header"
+                },
+                "1": {
+                  "v": "Categoría",
+                  "t": 1,
+                  "s": "header"
+                },
+                "2": {
+                  "v": "Ingresos",
+                  "t": 1,
+                  "s": "header"
+                },
+                "3": {
+                  "v": "Gastos",
+                  "t": 1,
+                  "s": "header"
+                },
+                "4": {
+                  "v": "Saldo",
+                  "t": 1,
+                  "s": "header"
+                }
+              },
+              "1": {
+                "0": {
+                  "v": "2026-04-01",
+                  "t": 1
+                },
+                "1": {
+                  "v": "Sueldo",
+                  "t": 1
+                },
+                "2": {
+                  "v": 6500,
+                  "t": 2
+                },
+                "3": {
+                  "v": 0,
+                  "t": 2
+                },
+                "4": {
+                  "t": 2,
+                  "v": 6500,
+                  "f": "=C2-D2",
+                  "s": "result"
+                }
+              },
+              "2": {
+                "0": {
+                  "v": "2026-04-02",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "1": {
+                  "v": "Alquiler",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "2": {
+                  "v": 0,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "3": {
+                  "v": 2300,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "4": {
+                  "t": 2,
+                  "v": -2300,
+                  "f": "=C3-D3",
+                  "s": "result"
+                }
+              },
+              "3": {
+                "0": {
+                  "v": "2026-04-03",
+                  "t": 1
+                },
+                "1": {
+                  "v": "Comidas",
+                  "t": 1
+                },
+                "2": {
+                  "v": 0,
+                  "t": 2
+                },
+                "3": {
+                  "v": 650,
+                  "t": 2
+                },
+                "4": {
+                  "t": 2,
+                  "v": -650,
+                  "f": "=C4-D4",
+                  "s": "result"
+                }
+              },
+              "4": {
+                "0": {
+                  "v": "2026-04-04",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "1": {
+                  "v": "Transporte",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "2": {
+                  "v": 0,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "3": {
+                  "v": 180,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "4": {
+                  "t": 2,
+                  "v": -180,
+                  "f": "=C5-D5",
+                  "s": "result"
+                }
+              },
+              "5": {
+                "0": {
+                  "v": "Total",
+                  "t": 1,
+                  "s": "total"
+                },
+                "2": {
+                  "t": 2,
+                  "v": 6500,
+                  "s": "total",
+                  "f": "=SUM(C2:C5)"
+                },
+                "3": {
+                  "t": 2,
+                  "v": 3130,
+                  "s": "total",
+                  "f": "=SUM(D2:D5)"
+                },
+                "4": {
+                  "t": 2,
+                  "v": 3370,
+                  "s": "total",
+                  "f": "=SUM(E2:E5)"
+                }
+              }
+            },
+            "columnData": {
+              "0": {
+                "w": 114
+              },
+              "1": {
+                "w": 117
+              },
+              "2": {
+                "w": 112
+              },
+              "3": {
+                "w": 112
+              },
+              "4": {
+                "w": 112
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

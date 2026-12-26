@@ -1,0 +1,303 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "59476918-07bf-4291-8dab-c485dbfcc1c5",
+      "edition": 1,
+      "format": "canvas",
+      "title": "プロジェクトかんばん",
+      "category": "チーム連携",
+      "summary": "カードを未着手から進行中、完了へ移動します。",
+      "content": {
+        "version": 1,
+        "name": "プロジェクトかんばん",
+        "scene": {
+          "children": [
+            {
+              "id": "655be9be-cf5d-43ec-8a0a-1ebbf806aa84",
+              "tag": "Text",
+              "x": 98,
+              "y": 73,
+              "text": "プロジェクトかんばん",
+              "fontSize": 32,
+              "fill": "#19334B"
+            },
+            {
+              "id": "e4f60b33-1036-49bb-8f6d-c981dea2394d",
+              "tag": "Text",
+              "x": 98,
+              "y": 117,
+              "text": "カードを未着手から進行中、完了へ移動します。",
+              "fontSize": 17,
+              "fill": "#42566A"
+            },
+            {
+              "id": "93e1c0d9-a9c6-4c41-b1c8-f7d81205ef74",
+              "tag": "Rect",
+              "x": 98,
+              "y": 173,
+              "width": 292,
+              "height": 453,
+              "fill": "#E3F3ED",
+              "cornerRadius": 15
+            },
+            {
+              "id": "799248ad-9b6a-4ff1-a0cf-fd928e8277de",
+              "tag": "Text",
+              "x": 117,
+              "y": 192,
+              "text": "01   /   03",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "c0478623-aae6-442f-aacd-faeba4e30000",
+              "tag": "Text",
+              "x": 117,
+              "y": 227,
+              "text": "未着手",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "a8339afb-f4ec-4306-9c10-ab3528be81a3",
+              "tag": "Group",
+              "x": 112,
+              "y": 282,
+              "children": [
+                {
+                  "id": "78a5da9d-c8d4-4e6c-ae55-9051f8b9fee0",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "32c48498-e861-42e0-8c97-3d41f09c3aab",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "テスト",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "df039636-3565-46a8-aa4e-f6c43e0eb929",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[担当者]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "77acc1c9-3e08-4f42-a185-c661fd81da37",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[期限]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            },
+            {
+              "id": "bd361cc0-c38a-4b1d-b177-98b045d1d359",
+              "tag": "Group",
+              "x": 112,
+              "y": 439,
+              "children": [
+                {
+                  "id": "e507620f-e675-4b3e-b826-79607eb69052",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "606425eb-4de4-437e-86ad-db8c5f3c80f7",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "公開",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "719c8bab-27a9-40e0-8166-591bd8d2f8ad",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[担当者]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "bcd57763-6f66-40e5-b3f6-09b8842ac8df",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[期限]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            },
+            {
+              "id": "1e6f3bb7-f395-4cb6-a8b5-08c46ccc37a2",
+              "tag": "Rect",
+              "x": 406,
+              "y": 173,
+              "width": 292,
+              "height": 453,
+              "fill": "#FFF1D6",
+              "cornerRadius": 15
+            },
+            {
+              "id": "a085e81e-024e-428a-8834-227fca53cfc0",
+              "tag": "Text",
+              "x": 425,
+              "y": 192,
+              "text": "02   /   03",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "ff51456f-8654-44c6-ad29-a0011cf4d38d",
+              "tag": "Text",
+              "x": 425,
+              "y": 227,
+              "text": "進行中",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "79e62eae-890c-4194-96bd-52e545a35950",
+              "tag": "Group",
+              "x": 420,
+              "y": 282,
+              "children": [
+                {
+                  "id": "3ad58eb7-d1f8-4c8a-946b-d1688de156db",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "b3d968ba-6df0-440d-8d8e-153a2b0e4537",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "開発",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "ea11c42d-cc41-424d-bdf8-3c1cf6754bcd",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[担当者]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "f0eee08b-3f17-487e-8691-f1957c3e2ad3",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[期限]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            },
+            {
+              "id": "366ac6ab-14a2-4b2b-822e-94940bb05a35",
+              "tag": "Rect",
+              "x": 714,
+              "y": 173,
+              "width": 292,
+              "height": 453,
+              "fill": "#E4ECFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "9ddcf3b0-ecf6-4ee0-a854-73c7e7e76ccc",
+              "tag": "Text",
+              "x": 733,
+              "y": 192,
+              "text": "03   /   03",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "38ef060a-6b83-4435-9fe6-6f2858bcfa5e",
+              "tag": "Text",
+              "x": 733,
+              "y": 227,
+              "text": "完了",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "5321bbbc-d2b4-4e06-bad0-2999782995c0",
+              "tag": "Group",
+              "x": 728,
+              "y": 282,
+              "children": [
+                {
+                  "id": "aabf8230-8092-42bf-a727-b1fc570da55c",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "bb77624a-cd68-40eb-89e9-e12f0e6c5788",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "設計",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "60b3eb96-b187-4217-8d33-c21339174d4d",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[担当者]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "77ac7b22-fb5f-4347-9246-e76b9aa33a0f",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[期限]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "0306cdb6-6e0c-400f-ba61-e3e1af08d1ab",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Parte de horas",
+      "category": "Operaciones",
+      "summary": "Suma horas ordinarias y extra por tarea.",
+      "content": {
+        "id": "36ec865c-4613-40ac-955e-c50a0e3eff31",
+        "name": "Parte de horas",
+        "appVersion": "0.25.1",
+        "locale": "esES",
+        "styles": {
+          "header": {
+            "bl": 1,
+            "bg": {
+              "rgb": "#17435C"
+            },
+            "cl": {
+              "rgb": "#FFFFFF"
+            }
+          },
+          "result": {
+            "bg": {
+              "rgb": "#E2F4EF"
+            },
+            "cl": {
+              "rgb": "#175C4A"
+            }
+          },
+          "total": {
+            "bl": 1,
+            "bg": {
+              "rgb": "#DCEAF6"
+            },
+            "cl": {
+              "rgb": "#183D56"
+            }
+          },
+          "alt": {
+            "bg": {
+              "rgb": "#F3F6FA"
+            }
+          }
+        },
+        "sheetOrder": [
+          "main"
+        ],
+        "sheets": {
+          "main": {
+            "id": "main",
+            "name": "Parte de horas",
+            "rowCount": 1000,
+            "columnCount": 100,
+            "defaultColumnWidth": 130,
+            "defaultRowHeight": 32,
+            "cellData": {
+              "0": {
+                "0": {
+                  "v": "Fecha",
+                  "t": 1,
+                  "s": "header"
+                },
+                "1": {
+                  "v": "Responsable",
+                  "t": 1,
+                  "s": "header"
+                },
+                "2": {
+                  "v": "Tarea",
+                  "t": 1,
+                  "s": "header"
+                },
+                "3": {
+                  "v": "Horas ordinarias",
+                  "t": 1,
+                  "s": "header"
+                },
+                "4": {
+                  "v": "Horas extra",
+                  "t": 1,
+                  "s": "header"
+                },
+                "5": {
+                  "v": "Horas totales",
+                  "t": 1,
+                  "s": "header"
+                }
+              },
+              "1": {
+                "0": {
+                  "v": "2026-04-01",
+                  "t": 1
+                },
+                "1": {
+                  "v": "A",
+                  "t": 1
+                },
+                "2": {
+                  "v": "Diseño",
+                  "t": 1
+                },
+                "3": {
+                  "v": 6,
+                  "t": 2
+                },
+                "4": {
+                  "v": 0,
+                  "t": 2
+                },
+                "5": {
+                  "t": 2,
+                  "v": 6,
+                  "f": "=D2+E2",
+                  "s": "result"
+                }
+              },
+              "2": {
+                "0": {
+                  "v": "2026-04-02",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "1": {
+                  "v": "B",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "2": {
+                  "v": "Desarrollo",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "3": {
+                  "v": 8,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "4": {
+                  "v": 1.5,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "5": {
+                  "t": 2,
+                  "v": 9.5,
+                  "f": "=D3+E3",
+                  "s": "result"
+                }
+              },
+              "3": {
+                "0": {
+                  "v": "2026-04-03",
+                  "t": 1
+                },
+                "1": {
+                  "v": "B",
+                  "t": 1
+                },
+                "2": {
+                  "v": "Pruebas",
+                  "t": 1
+                },
+                "3": {
+                  "v": 8,
+                  "t": 2
+                },
+                "4": {
+                  "v": 0,
+                  "t": 2
+                },
+                "5": {
+                  "t": 2,
+                  "v": 8,
+                  "f": "=D4+E4",
+                  "s": "result"
+                }
+              },
+              "4": {
+                "0": {
+                  "v": "2026-04-04",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "1": {
+                  "v": "A",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "2": {
+                  "v": "Lanzamiento",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "3": {
+                  "v": 7,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "4": {
+                  "v": 0,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "5": {
+                  "t": 2,
+                  "v": 7,
+                  "f": "=D5+E5",
+                  "s": "result"
+                }
+              },
+              "5": {
+                "0": {
+                  "v": "Total",
+                  "t": 1,
+                  "s": "total"
+                },
+                "3": {
+                  "t": 2,
+                  "v": 29,
+                  "s": "total",
+                  "f": "=SUM(D2:D5)"
+                },
+                "4": {
+                  "t": 2,
+                  "v": 1.5,
+                  "s": "total",
+                  "f": "=SUM(E2:E5)"
+                },
+                "5": {
+                  "t": 2,
+                  "v": 30.5,
+                  "s": "total",
+                  "f": "=SUM(F2:F5)"
+                }
+              }
+            },
+            "columnData": {
+              "0": {
+                "w": 114
+              },
+              "1": {
+                "w": 126
+              },
+              "2": {
+                "w": 126
+              },
+              "3": {
+                "w": 171
+              },
+              "4": {
+                "w": 126
+              },
+              "5": {
+                "w": 144
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

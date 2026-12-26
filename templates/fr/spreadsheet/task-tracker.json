@@ -1,0 +1,292 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "53b33333-d958-42de-9b30-91d99fcee34a",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Suivi des tâches",
+      "category": "Gestion de projet",
+      "summary": "Suivez les responsables, les échéances et les heures restantes.",
+      "content": {
+        "id": "b354e8bd-34b1-4328-a4c9-debc70679441",
+        "name": "Suivi des tâches",
+        "appVersion": "0.25.1",
+        "locale": "frFR",
+        "styles": {
+          "header": {
+            "bl": 1,
+            "bg": {
+              "rgb": "#17435C"
+            },
+            "cl": {
+              "rgb": "#FFFFFF"
+            }
+          },
+          "result": {
+            "bg": {
+              "rgb": "#E2F4EF"
+            },
+            "cl": {
+              "rgb": "#175C4A"
+            }
+          },
+          "total": {
+            "bl": 1,
+            "bg": {
+              "rgb": "#DCEAF6"
+            },
+            "cl": {
+              "rgb": "#183D56"
+            }
+          },
+          "alt": {
+            "bg": {
+              "rgb": "#F3F6FA"
+            }
+          }
+        },
+        "sheetOrder": [
+          "main"
+        ],
+        "sheets": {
+          "main": {
+            "id": "main",
+            "name": "Suivi des tâches",
+            "rowCount": 1000,
+            "columnCount": 100,
+            "defaultColumnWidth": 130,
+            "defaultRowHeight": 32,
+            "cellData": {
+              "0": {
+                "0": {
+                  "v": "Tâche",
+                  "t": 1,
+                  "s": "header"
+                },
+                "1": {
+                  "v": "Responsable",
+                  "t": 1,
+                  "s": "header"
+                },
+                "2": {
+                  "v": "Échéance",
+                  "t": 1,
+                  "s": "header"
+                },
+                "3": {
+                  "v": "Statut",
+                  "t": 1,
+                  "s": "header"
+                },
+                "4": {
+                  "v": "Heures prévues",
+                  "t": 1,
+                  "s": "header"
+                },
+                "5": {
+                  "v": "Heures réelles",
+                  "t": 1,
+                  "s": "header"
+                },
+                "6": {
+                  "v": "Heures restantes",
+                  "t": 1,
+                  "s": "header"
+                }
+              },
+              "1": {
+                "0": {
+                  "v": "Conception",
+                  "t": 1
+                },
+                "1": {
+                  "v": "A",
+                  "t": 1
+                },
+                "2": {
+                  "v": "2026-04-01",
+                  "t": 1
+                },
+                "3": {
+                  "v": "Terminé",
+                  "t": 1
+                },
+                "4": {
+                  "v": 8,
+                  "t": 2
+                },
+                "5": {
+                  "v": 9,
+                  "t": 2
+                },
+                "6": {
+                  "t": 2,
+                  "v": 0,
+                  "f": "=MAX(0,E2-F2)",
+                  "s": "result"
+                }
+              },
+              "2": {
+                "0": {
+                  "v": "Développement",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "1": {
+                  "v": "B",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "2": {
+                  "v": "2026-04-02",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "3": {
+                  "v": "En cours",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "4": {
+                  "v": 24,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "5": {
+                  "v": 16,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "6": {
+                  "t": 2,
+                  "v": 8,
+                  "f": "=MAX(0,E3-F3)",
+                  "s": "result"
+                }
+              },
+              "3": {
+                "0": {
+                  "v": "Tests",
+                  "t": 1
+                },
+                "1": {
+                  "v": "B",
+                  "t": 1
+                },
+                "2": {
+                  "v": "2026-04-03",
+                  "t": 1
+                },
+                "3": {
+                  "v": "En cours",
+                  "t": 1
+                },
+                "4": {
+                  "v": 8,
+                  "t": 2
+                },
+                "5": {
+                  "v": 2,
+                  "t": 2
+                },
+                "6": {
+                  "t": 2,
+                  "v": 6,
+                  "f": "=MAX(0,E4-F4)",
+                  "s": "result"
+                }
+              },
+              "4": {
+                "0": {
+                  "v": "Lancement",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "1": {
+                  "v": "A",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "2": {
+                  "v": "2026-04-04",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "3": {
+                  "v": "À faire",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "4": {
+                  "v": 4,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "5": {
+                  "v": 0,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "6": {
+                  "t": 2,
+                  "v": 4,
+                  "f": "=MAX(0,E5-F5)",
+                  "s": "result"
+                }
+              },
+              "5": {
+                "0": {
+                  "v": "Total",
+                  "t": 1,
+                  "s": "total"
+                },
+                "4": {
+                  "t": 2,
+                  "v": 44,
+                  "s": "total",
+                  "f": "=SUM(E2:E5)"
+                },
+                "5": {
+                  "t": 2,
+                  "v": 27,
+                  "s": "total",
+                  "f": "=SUM(F2:F5)"
+                },
+                "6": {
+                  "t": 2,
+                  "v": 18,
+                  "s": "total",
+                  "f": "=SUM(G2:G5)"
+                }
+              }
+            },
+            "columnData": {
+              "0": {
+                "w": 144
+              },
+              "1": {
+                "w": 126
+              },
+              "2": {
+                "w": 114
+              },
+              "3": {
+                "w": 112
+              },
+              "4": {
+                "w": 153
+              },
+              "5": {
+                "w": 153
+              },
+              "6": {
+                "w": 171
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

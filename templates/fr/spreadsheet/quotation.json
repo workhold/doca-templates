@@ -1,0 +1,298 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "414dd7a4-b3e5-486a-bdaf-97aea053a2e0",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Devis détaillé",
+      "category": "Ventes",
+      "summary": "Calculez chaque montant après remise.",
+      "content": {
+        "id": "18113459-8237-4760-b4be-5b8786a81811",
+        "name": "Devis détaillé",
+        "appVersion": "0.25.1",
+        "locale": "frFR",
+        "styles": {
+          "header": {
+            "bl": 1,
+            "bg": {
+              "rgb": "#17435C"
+            },
+            "cl": {
+              "rgb": "#FFFFFF"
+            }
+          },
+          "result": {
+            "bg": {
+              "rgb": "#E2F4EF"
+            },
+            "cl": {
+              "rgb": "#175C4A"
+            }
+          },
+          "total": {
+            "bl": 1,
+            "bg": {
+              "rgb": "#DCEAF6"
+            },
+            "cl": {
+              "rgb": "#183D56"
+            }
+          },
+          "alt": {
+            "bg": {
+              "rgb": "#F3F6FA"
+            }
+          }
+        },
+        "sheetOrder": [
+          "main"
+        ],
+        "sheets": {
+          "main": {
+            "id": "main",
+            "name": "Devis détaillé",
+            "rowCount": 1000,
+            "columnCount": 100,
+            "defaultColumnWidth": 130,
+            "defaultRowHeight": 32,
+            "cellData": {
+              "0": {
+                "0": {
+                  "v": "Article",
+                  "t": 1,
+                  "s": "header"
+                },
+                "1": {
+                  "v": "Unité",
+                  "t": 1,
+                  "s": "header"
+                },
+                "2": {
+                  "v": "Quantité",
+                  "t": 1,
+                  "s": "header"
+                },
+                "3": {
+                  "v": "Prix unitaire",
+                  "t": 1,
+                  "s": "header"
+                },
+                "4": {
+                  "v": "Montant",
+                  "t": 1,
+                  "s": "header"
+                },
+                "5": {
+                  "v": "Remise",
+                  "t": 1,
+                  "s": "header"
+                },
+                "6": {
+                  "v": "Montant dû",
+                  "t": 1,
+                  "s": "header"
+                }
+              },
+              "1": {
+                "0": {
+                  "v": "Papier",
+                  "t": 1
+                },
+                "1": {
+                  "v": "Carton",
+                  "t": 1
+                },
+                "2": {
+                  "v": 5,
+                  "t": 2
+                },
+                "3": {
+                  "v": 80,
+                  "t": 2
+                },
+                "4": {
+                  "t": 2,
+                  "v": 400,
+                  "f": "=C2*D2",
+                  "s": "result"
+                },
+                "5": {
+                  "v": 20,
+                  "t": 2
+                },
+                "6": {
+                  "t": 2,
+                  "v": 380,
+                  "f": "=E2-F2",
+                  "s": "result"
+                }
+              },
+              "2": {
+                "0": {
+                  "v": "Stylos",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "1": {
+                  "v": "Pièce",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "2": {
+                  "v": 30,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "3": {
+                  "v": 5,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "4": {
+                  "t": 2,
+                  "v": 150,
+                  "f": "=C3*D3",
+                  "s": "result"
+                },
+                "5": {
+                  "v": 0,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "6": {
+                  "t": 2,
+                  "v": 150,
+                  "f": "=E3-F3",
+                  "s": "result"
+                }
+              },
+              "3": {
+                "0": {
+                  "v": "Chemises",
+                  "t": 1
+                },
+                "1": {
+                  "v": "Pièce",
+                  "t": 1
+                },
+                "2": {
+                  "v": 10,
+                  "t": 2
+                },
+                "3": {
+                  "v": 6,
+                  "t": 2
+                },
+                "4": {
+                  "t": 2,
+                  "v": 60,
+                  "f": "=C4*D4",
+                  "s": "result"
+                },
+                "5": {
+                  "v": 0,
+                  "t": 2
+                },
+                "6": {
+                  "t": 2,
+                  "v": 60,
+                  "f": "=E4-F4",
+                  "s": "result"
+                }
+              },
+              "4": {
+                "0": {
+                  "v": "Cahiers",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "1": {
+                  "v": "Pièce",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "2": {
+                  "v": 12,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "3": {
+                  "v": 15,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "4": {
+                  "t": 2,
+                  "v": 180,
+                  "f": "=C5*D5",
+                  "s": "result"
+                },
+                "5": {
+                  "v": 15,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "6": {
+                  "t": 2,
+                  "v": 165,
+                  "f": "=E5-F5",
+                  "s": "result"
+                }
+              },
+              "5": {
+                "0": {
+                  "v": "Total",
+                  "t": 1,
+                  "s": "total"
+                },
+                "4": {
+                  "t": 2,
+                  "v": 790,
+                  "s": "total",
+                  "f": "=SUM(E2:E5)"
+                },
+                "5": {
+                  "t": 2,
+                  "v": 35,
+                  "s": "total",
+                  "f": "=SUM(F2:F5)"
+                },
+                "6": {
+                  "t": 2,
+                  "v": 755,
+                  "s": "total",
+                  "f": "=SUM(G2:G5)"
+                }
+              }
+            },
+            "columnData": {
+              "0": {
+                "w": 112
+              },
+              "1": {
+                "w": 112
+              },
+              "2": {
+                "w": 112
+              },
+              "3": {
+                "w": 144
+              },
+              "4": {
+                "w": 112
+              },
+              "5": {
+                "w": 112
+              },
+              "6": {
+                "w": 117
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

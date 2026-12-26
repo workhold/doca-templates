@@ -1,0 +1,303 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "36bbc309-899c-48a3-abe1-e5a20b7c003b",
+      "edition": 1,
+      "format": "canvas",
+      "title": "项目看板",
+      "category": "团队协作",
+      "summary": "移动任务卡，按待开始、进行中和已完成跟进交付。",
+      "content": {
+        "version": 1,
+        "name": "项目看板",
+        "scene": {
+          "children": [
+            {
+              "id": "42813cf5-4be4-4dab-a706-46cbf0ba50fd",
+              "tag": "Text",
+              "x": 98,
+              "y": 73,
+              "text": "项目看板",
+              "fontSize": 32,
+              "fill": "#19334B"
+            },
+            {
+              "id": "6416ba84-2a51-4e7f-ba48-d5776a071945",
+              "tag": "Text",
+              "x": 98,
+              "y": 117,
+              "text": "移动任务卡，按待开始、进行中和已完成跟进交付。",
+              "fontSize": 17,
+              "fill": "#42566A"
+            },
+            {
+              "id": "f13b099f-820b-4b4d-8d94-c7479d5a920c",
+              "tag": "Rect",
+              "x": 98,
+              "y": 173,
+              "width": 292,
+              "height": 453,
+              "fill": "#E3F3ED",
+              "cornerRadius": 15
+            },
+            {
+              "id": "40d8ddfb-d3c8-4b3d-84c8-1cb8ac66d8d2",
+              "tag": "Text",
+              "x": 117,
+              "y": 192,
+              "text": "01   /   03",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "fa85073d-8466-488f-b9cb-b388271e3941",
+              "tag": "Text",
+              "x": 117,
+              "y": 227,
+              "text": "待开始",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "c9963e32-acfc-4249-9116-de831a8b45ac",
+              "tag": "Group",
+              "x": 112,
+              "y": 282,
+              "children": [
+                {
+                  "id": "ee7433bb-d144-4f58-a087-2c62b92ab7c6",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "fa92e968-4be4-4240-8c58-14724a9dfec3",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "测试",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "b15b821f-f8dc-439d-90dc-1ad69e7d33e5",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[负责人]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "4e350096-910c-4bfd-abb9-0f319e4a2bea",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[截止日期]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            },
+            {
+              "id": "f2be0ec8-a3ae-463c-aa38-2f9b9328b484",
+              "tag": "Group",
+              "x": 112,
+              "y": 439,
+              "children": [
+                {
+                  "id": "a43a2190-cff1-45f3-b235-0a7dd183a21f",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "687deb3a-195a-4127-9774-97b75520987d",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "上线",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "2dde1bbd-1e38-4417-a558-9580ba19ef01",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[负责人]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "7802aa55-0e8f-4198-b0b0-0eb445bd9d1f",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[截止日期]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            },
+            {
+              "id": "e9a5e686-475b-4c0d-855f-d9780d35d80a",
+              "tag": "Rect",
+              "x": 406,
+              "y": 173,
+              "width": 292,
+              "height": 453,
+              "fill": "#FFF1D6",
+              "cornerRadius": 15
+            },
+            {
+              "id": "09806f02-2f46-4ce7-b99f-077b866f123d",
+              "tag": "Text",
+              "x": 425,
+              "y": 192,
+              "text": "02   /   03",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "541e3f2e-dea0-4f98-a2e5-7b94f295d8c2",
+              "tag": "Text",
+              "x": 425,
+              "y": 227,
+              "text": "进行中",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "9bb9b1fa-a3c0-4f2a-973c-f3f61445b4c6",
+              "tag": "Group",
+              "x": 420,
+              "y": 282,
+              "children": [
+                {
+                  "id": "e6d694c1-a258-48e8-96d1-ce745ba71264",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "b3797562-851c-4a08-83ea-5618f3a5021d",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "开发",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "8f21860c-1fca-4018-a90a-8086113ae5f2",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[负责人]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "0bf0f520-d831-4ac7-9d0f-087f5edc20c2",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[截止日期]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            },
+            {
+              "id": "743c1837-9564-4df9-97b1-1e14ec766eab",
+              "tag": "Rect",
+              "x": 714,
+              "y": 173,
+              "width": 292,
+              "height": 453,
+              "fill": "#E4ECFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "758cec57-6a62-443e-9555-29c3b40ba977",
+              "tag": "Text",
+              "x": 733,
+              "y": 192,
+              "text": "03   /   03",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "22c93ee1-cdce-4715-8e6d-ecf7af5ecb50",
+              "tag": "Text",
+              "x": 733,
+              "y": 227,
+              "text": "已完成",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "fce78b94-77a2-4083-af63-d5b0ef48e16a",
+              "tag": "Group",
+              "x": 728,
+              "y": 282,
+              "children": [
+                {
+                  "id": "281aba92-6857-4b7d-b41d-4d4047b80fa0",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "8df4026e-60ed-40d8-b14f-77cec01abd68",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "设计",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "61afc9cb-6fd1-48ff-ac15-fb9c4f5802e2",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[负责人]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "efa54aed-766b-4ea0-9624-aba55dc8edc7",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[截止日期]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

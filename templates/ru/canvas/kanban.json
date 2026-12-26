@@ -1,0 +1,303 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "6451d549-028a-4159-9621-44080be9fb4e",
+      "edition": 1,
+      "format": "canvas",
+      "title": "Канбан-доска проекта",
+      "category": "Командная работа",
+      "summary": "Перемещайте карточки по мере выполнения задач.",
+      "content": {
+        "version": 1,
+        "name": "Канбан-доска проекта",
+        "scene": {
+          "children": [
+            {
+              "id": "338e9d07-845e-43ef-a22e-e9c812efa979",
+              "tag": "Text",
+              "x": 98,
+              "y": 73,
+              "text": "Канбан-доска проекта",
+              "fontSize": 32,
+              "fill": "#19334B"
+            },
+            {
+              "id": "fc23638f-a3ed-4cef-8cad-b59ef6dcf9a4",
+              "tag": "Text",
+              "x": 98,
+              "y": 117,
+              "text": "Перемещайте карточки по мере выполнения задач.",
+              "fontSize": 17,
+              "fill": "#42566A"
+            },
+            {
+              "id": "cc323fe1-84bf-462b-b89c-758a23700ad2",
+              "tag": "Rect",
+              "x": 98,
+              "y": 173,
+              "width": 292,
+              "height": 453,
+              "fill": "#E3F3ED",
+              "cornerRadius": 15
+            },
+            {
+              "id": "4440cafc-1dd1-4008-abd5-dc7fe2cc1228",
+              "tag": "Text",
+              "x": 117,
+              "y": 192,
+              "text": "01   /   03",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "35e040aa-a027-42e6-93d5-e175f7f8e09d",
+              "tag": "Text",
+              "x": 117,
+              "y": 227,
+              "text": "В планах",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "14ca3122-fa60-40ab-8f53-dba777b3cc70",
+              "tag": "Group",
+              "x": 112,
+              "y": 282,
+              "children": [
+                {
+                  "id": "744d8aa0-feef-4b60-8a1a-d7df06188eda",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "b49857f4-f562-4504-a170-790b956be410",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "Тестирование",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "efc42e36-a7e1-4ab3-bd65-bf7fcbcce9a6",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[Ответственный]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "9eb130de-b396-4f4c-ae55-929daee30f3a",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[Срок]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            },
+            {
+              "id": "a62f9461-1ff1-445a-838e-f78a2e5fd775",
+              "tag": "Group",
+              "x": 112,
+              "y": 439,
+              "children": [
+                {
+                  "id": "b6a87cbb-fccd-4ff0-b4be-8fab188ece0b",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "160a29eb-45e1-4e63-80b0-28575d5f06e2",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "Запуск",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "b4bbffea-f10f-4eb9-b593-ed103b3f0dfb",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[Ответственный]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "1f1c80f3-9875-4379-a101-f7401b26eec4",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[Срок]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            },
+            {
+              "id": "7a16d98f-2614-4e29-8b0c-e8541b11e616",
+              "tag": "Rect",
+              "x": 406,
+              "y": 173,
+              "width": 292,
+              "height": 453,
+              "fill": "#FFF1D6",
+              "cornerRadius": 15
+            },
+            {
+              "id": "8687190c-874a-4379-9c9c-d5ab36c23b1a",
+              "tag": "Text",
+              "x": 425,
+              "y": 192,
+              "text": "02   /   03",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "32fecddb-920c-493b-8909-fc101974ca3f",
+              "tag": "Text",
+              "x": 425,
+              "y": 227,
+              "text": "В работе",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "53f375f2-04cd-4659-af4a-95f8b591736f",
+              "tag": "Group",
+              "x": 420,
+              "y": 282,
+              "children": [
+                {
+                  "id": "d82e23fa-01b7-47a0-8ad7-f331e8f5dd6c",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "70a7bf63-37d1-45f6-8cd8-ae66a4e3b2a3",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "Разработка",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "36d5307f-e3c1-4e27-b1d4-2e83251af6eb",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[Ответственный]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "7dafcf94-0020-4b33-abf7-3cff5ae90ef8",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[Срок]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            },
+            {
+              "id": "3641dbe4-4f35-474f-a862-3d843eafb67b",
+              "tag": "Rect",
+              "x": 714,
+              "y": 173,
+              "width": 292,
+              "height": 453,
+              "fill": "#E4ECFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "1efefeb3-b6db-4a87-87e1-739b84c2b9a1",
+              "tag": "Text",
+              "x": 733,
+              "y": 192,
+              "text": "03   /   03",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "7e4252bb-7cc2-4120-92e2-6872f4201b29",
+              "tag": "Text",
+              "x": 733,
+              "y": 227,
+              "text": "Готово",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "5fbc9315-6e32-46f3-83a1-feea681342a0",
+              "tag": "Group",
+              "x": 728,
+              "y": 282,
+              "children": [
+                {
+                  "id": "cdb281ef-4cec-4d3b-bccd-0ed9c1b2294b",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "535b440f-d9b4-4d50-be25-6f4a975aad10",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "Проектирование",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "e62ef78e-7c2a-4f8b-8979-1e218100eda8",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[Ответственный]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "c20323e5-478d-4c25-9aff-b1733128e36a",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[Срок]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

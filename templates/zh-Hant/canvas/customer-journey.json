@@ -1,0 +1,455 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "d6bb4779-c032-43af-8ab7-3cf481833b63",
+      "edition": 1,
+      "format": "canvas",
+      "title": "使用者旅程地圖",
+      "category": "產品與研發",
+      "summary": "從首次接觸到再次使用，逐步標記感受和痛點。",
+      "content": {
+        "version": 1,
+        "name": "使用者旅程地圖",
+        "scene": {
+          "children": [
+            {
+              "id": "e5508eb6-9874-48f5-b2e3-da695b87a39c",
+              "tag": "Text",
+              "x": 98,
+              "y": 73,
+              "text": "使用者旅程地圖",
+              "fontSize": 32,
+              "fill": "#19334B"
+            },
+            {
+              "id": "faab94ca-ffc2-4243-933a-13fff115769a",
+              "tag": "Text",
+              "x": 98,
+              "y": 117,
+              "text": "從首次接觸到再次使用，逐步標記感受和痛點。",
+              "fontSize": 17,
+              "fill": "#42566A"
+            },
+            {
+              "id": "b5441cf6-8941-4d0d-9998-e4fd9158ea64",
+              "tag": "Rect",
+              "x": 98,
+              "y": 173,
+              "width": 215,
+              "height": 453,
+              "fill": "#E3F3ED",
+              "cornerRadius": 15
+            },
+            {
+              "id": "f751746a-bcf1-4768-8692-dafd3bffdc58",
+              "tag": "Text",
+              "x": 117,
+              "y": 192,
+              "text": "01   /   04",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "1a3990e1-00d7-4484-98a6-81dffe87bae5",
+              "tag": "Text",
+              "x": 117,
+              "y": 227,
+              "text": "初次接觸",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "ec5bb5b9-da9c-4ebd-a790-cdf266d180c9",
+              "tag": "Rect",
+              "x": 110,
+              "y": 281,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "7c696f49-2ee8-4179-ad0b-b7d458dac4ea",
+              "tag": "Text",
+              "x": 122,
+              "y": 299,
+              "text": "[接觸渠道]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "adc2405d-38a7-466c-944f-68dc8d21d8a6",
+              "tag": "Rect",
+              "x": 110,
+              "y": 361,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "e6f5567b-0981-49c8-ab12-92e327a8c323",
+              "tag": "Text",
+              "x": 122,
+              "y": 379,
+              "text": "[當前感受]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "8048b538-68d2-489d-9565-a382481ae0a6",
+              "tag": "Rect",
+              "x": 110,
+              "y": 441,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "af5b9518-dbdf-457e-85df-62afc1c03188",
+              "tag": "Text",
+              "x": 122,
+              "y": 459,
+              "text": "[痛點]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "aa0c1e7c-fb43-4a48-bcd2-4c4c8a9ff65a",
+              "tag": "Rect",
+              "x": 110,
+              "y": 521,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "c3d3e9a2-a574-45ad-afe7-22ed3b9b0dd2",
+              "tag": "Text",
+              "x": 122,
+              "y": 539,
+              "text": "[需要改進]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "8a747355-6565-4854-af4d-e6260e531c37",
+              "tag": "Rect",
+              "x": 329,
+              "y": 173,
+              "width": 215,
+              "height": 453,
+              "fill": "#FFF1D6",
+              "cornerRadius": 15
+            },
+            {
+              "id": "43f538ce-89e8-4fd0-a848-051aae377eff",
+              "tag": "Text",
+              "x": 348,
+              "y": 192,
+              "text": "02   /   04",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "fbe84c35-e3b6-41a5-beae-49aff40c5fcb",
+              "tag": "Text",
+              "x": 348,
+              "y": 227,
+              "text": "評估比較",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "90e7c60c-6138-4d1f-90e0-0e3346b87d1e",
+              "tag": "Rect",
+              "x": 341,
+              "y": 281,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "b7061591-917b-4cd2-939f-cef9f3e1a83a",
+              "tag": "Text",
+              "x": 353,
+              "y": 299,
+              "text": "[接觸渠道]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "9a0d49a9-3a1b-4015-b0b6-1b1fa235d6c6",
+              "tag": "Rect",
+              "x": 341,
+              "y": 361,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "5a3b6be7-cf09-4716-95d4-e38b9b6655fd",
+              "tag": "Text",
+              "x": 353,
+              "y": 379,
+              "text": "[當前感受]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "c1620a99-1905-4a6d-bf64-67f7ffe41242",
+              "tag": "Rect",
+              "x": 341,
+              "y": 441,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "46597ab4-fc8a-48a2-a8fa-18c4e382f6c6",
+              "tag": "Text",
+              "x": 353,
+              "y": 459,
+              "text": "[痛點]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "77c941da-2034-4a6f-a153-734a73f3db3f",
+              "tag": "Rect",
+              "x": 341,
+              "y": 521,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "bb49b0b8-6b74-42f8-adbe-dbccac3aa2a5",
+              "tag": "Text",
+              "x": 353,
+              "y": 539,
+              "text": "[需要改進]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "1ac5026d-5982-46a8-ae39-2b7096f99828",
+              "tag": "Rect",
+              "x": 560,
+              "y": 173,
+              "width": 215,
+              "height": 453,
+              "fill": "#E4ECFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "0903993a-5dd9-4282-acd9-f66f5109fba5",
+              "tag": "Text",
+              "x": 579,
+              "y": 192,
+              "text": "03   /   04",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "a965f8ff-d8a1-43af-90f5-2732d13a99f2",
+              "tag": "Text",
+              "x": 579,
+              "y": 227,
+              "text": "首次使用",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "ed214149-7158-4c40-995c-7270690350a4",
+              "tag": "Rect",
+              "x": 572,
+              "y": 281,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "54e359e3-cd31-47ed-ab87-d5a860289c9f",
+              "tag": "Text",
+              "x": 584,
+              "y": 299,
+              "text": "[接觸渠道]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "094d33b5-bd9f-47e3-b4b8-4dcc01627cfc",
+              "tag": "Rect",
+              "x": 572,
+              "y": 361,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "a71a39a4-3cb6-45cb-bbd9-2d5af7e8b875",
+              "tag": "Text",
+              "x": 584,
+              "y": 379,
+              "text": "[當前感受]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "487336c7-6822-41ee-bbd5-890ec26db75c",
+              "tag": "Rect",
+              "x": 572,
+              "y": 441,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "a94f7798-0ea3-4e5c-a2ba-d4a7a0e1b9db",
+              "tag": "Text",
+              "x": 584,
+              "y": 459,
+              "text": "[痛點]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "20028f9d-ffba-4613-a808-f289117d06e7",
+              "tag": "Rect",
+              "x": 572,
+              "y": 521,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "01b10de9-71e1-4b89-8d8e-607b139b17f3",
+              "tag": "Text",
+              "x": 584,
+              "y": 539,
+              "text": "[需要改進]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "499f622a-5dad-4058-9128-64074f504ca0",
+              "tag": "Rect",
+              "x": 791,
+              "y": 173,
+              "width": 215,
+              "height": 453,
+              "fill": "#F9E6EA",
+              "cornerRadius": 15
+            },
+            {
+              "id": "c3f2e463-c0d7-43aa-b545-830414c4f5ca",
+              "tag": "Text",
+              "x": 810,
+              "y": 192,
+              "text": "04   /   04",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "0c236851-52c8-453c-a3e7-f51266ec417c",
+              "tag": "Text",
+              "x": 810,
+              "y": 227,
+              "text": "再次使用",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "bfb559e1-d40e-4b76-82cb-c6ec3baccee2",
+              "tag": "Rect",
+              "x": 803,
+              "y": 281,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "e55d8050-02bd-4084-b7a1-58423c03a08e",
+              "tag": "Text",
+              "x": 815,
+              "y": 299,
+              "text": "[接觸渠道]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "397423c9-2cb6-4a23-815d-72826e43a4b0",
+              "tag": "Rect",
+              "x": 803,
+              "y": 361,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "7a8352d9-cc41-46a9-8f1d-d6cf29ac31c4",
+              "tag": "Text",
+              "x": 815,
+              "y": 379,
+              "text": "[當前感受]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "336e5829-e94b-4449-a92c-22b664da22ef",
+              "tag": "Rect",
+              "x": 803,
+              "y": 441,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "375fb138-2da6-4e72-8fa8-0feb2c1d0e36",
+              "tag": "Text",
+              "x": 815,
+              "y": 459,
+              "text": "[痛點]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            },
+            {
+              "id": "99bedf9b-51b7-47ec-b34a-5f03eb22641d",
+              "tag": "Rect",
+              "x": 803,
+              "y": 521,
+              "width": 191,
+              "height": 69,
+              "fill": "#FFFFFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "564d3513-7a05-41cd-bcd8-32f5751bb400",
+              "tag": "Text",
+              "x": 815,
+              "y": 539,
+              "text": "[需要改進]",
+              "fontSize": 18,
+              "fill": "#19334B"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "b59c953f-b311-47e5-9fa2-77a2e425126d",
+      "edition": 1,
+      "format": "canvas",
+      "title": "Tableau kanban",
+      "category": "Travail en équipe",
+      "summary": "Déplacez les cartes selon l’avancement des tâches.",
+      "content": {
+        "version": 1,
+        "name": "Tableau kanban",
+        "scene": {
+          "children": [
+            {
+              "id": "6fd1bcaf-e95a-47a0-9532-077ac68c070c",
+              "tag": "Text",
+              "x": 98,
+              "y": 73,
+              "text": "Tableau kanban",
+              "fontSize": 32,
+              "fill": "#19334B"
+            },
+            {
+              "id": "0b59b401-f15a-444c-a01d-057de4bfb5af",
+              "tag": "Text",
+              "x": 98,
+              "y": 117,
+              "text": "Déplacez les cartes selon l’avancement des tâches.",
+              "fontSize": 17,
+              "fill": "#42566A"
+            },
+            {
+              "id": "317631f6-74dd-4e18-9574-01fbd7cb0212",
+              "tag": "Rect",
+              "x": 98,
+              "y": 173,
+              "width": 292,
+              "height": 453,
+              "fill": "#E3F3ED",
+              "cornerRadius": 15
+            },
+            {
+              "id": "181d0d25-cd95-4f22-a5e1-42b6995352d7",
+              "tag": "Text",
+              "x": 117,
+              "y": 192,
+              "text": "01   /   03",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "81abec23-749f-4ed6-a7ce-261341a79540",
+              "tag": "Text",
+              "x": 117,
+              "y": 227,
+              "text": "À faire",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "9c733860-63c1-435c-96e3-55b5cc1e1b47",
+              "tag": "Group",
+              "x": 112,
+              "y": 282,
+              "children": [
+                {
+                  "id": "e979045a-a72c-4421-9cf4-5850efb1b434",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "4817b3a0-9a27-4148-ad74-af8f77dc460a",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "Tests",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "697da9de-3650-4488-92b1-c7be1506a73a",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[Responsable]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "9fa2505c-a2dd-4a00-84b2-f94e459ad07b",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[Échéance]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            },
+            {
+              "id": "3e5d96ea-d693-464e-bf7a-0102e265d8da",
+              "tag": "Group",
+              "x": 112,
+              "y": 439,
+              "children": [
+                {
+                  "id": "b7b31449-091e-4e73-9cb1-770ff0f35891",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "2fda16d0-1e87-483a-8a8c-983c4128ae28",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "Lancement",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "6862b5d4-6695-44fa-95bc-1219d860ecf1",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[Responsable]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "9533b39c-cca5-4425-be34-ee6d53fe8761",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[Échéance]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            },
+            {
+              "id": "65c172e6-f92c-480f-b788-05ae4c73029e",
+              "tag": "Rect",
+              "x": 406,
+              "y": 173,
+              "width": 292,
+              "height": 453,
+              "fill": "#FFF1D6",
+              "cornerRadius": 15
+            },
+            {
+              "id": "9a96e03d-05cc-42af-9180-4dec0efa430e",
+              "tag": "Text",
+              "x": 425,
+              "y": 192,
+              "text": "02   /   03",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "c914abdf-d793-4b5a-9ea6-789fec971192",
+              "tag": "Text",
+              "x": 425,
+              "y": 227,
+              "text": "En cours",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "6b99c3f8-2bfe-45fd-a48e-46be2a010c10",
+              "tag": "Group",
+              "x": 420,
+              "y": 282,
+              "children": [
+                {
+                  "id": "af9fa996-62ab-4ad3-b2b8-5f0cdc8a27d6",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "54251d1f-7157-422e-b9b1-0b5b4a97d695",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "Développement",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "e8bbb209-55cf-45a1-a8ce-994cc7ec24f6",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[Responsable]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "7ece7f1e-f09c-45e3-8e9a-b0d005e7fc58",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[Échéance]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            },
+            {
+              "id": "85be01c4-eb38-491e-a15d-1bdfc6f97d1e",
+              "tag": "Rect",
+              "x": 714,
+              "y": 173,
+              "width": 292,
+              "height": 453,
+              "fill": "#E4ECFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "1ba0ae92-6765-45c2-a18d-cfd519c4e21c",
+              "tag": "Text",
+              "x": 733,
+              "y": 192,
+              "text": "03   /   03",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "291e0771-2a7c-437a-93b4-2b6e102c9194",
+              "tag": "Text",
+              "x": 733,
+              "y": 227,
+              "text": "Terminé",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "be39a86f-a975-43d3-8f0c-ade0c00a8244",
+              "tag": "Group",
+              "x": 728,
+              "y": 282,
+              "children": [
+                {
+                  "id": "02fd73f5-e65f-4d4a-b78c-5d9b58d64756",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "ef1a9ea6-12dd-4bcf-8a07-23264732b386",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "Conception",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "cce05f30-fa16-4b22-905e-80611e0a3782",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[Responsable]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "5f26a21a-9890-4154-ac5f-5ca28e464a2a",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[Échéance]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

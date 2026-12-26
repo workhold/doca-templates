@@ -1,0 +1,303 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "a4010828-eda0-4113-9916-717e82b9c6d9",
+      "edition": 1,
+      "format": "canvas",
+      "title": "프로젝트 칸반 보드",
+      "category": "팀 협업",
+      "summary": "작업 카드를 시작 전부터 완료까지 옮겨 관리하세요.",
+      "content": {
+        "version": 1,
+        "name": "프로젝트 칸반 보드",
+        "scene": {
+          "children": [
+            {
+              "id": "d4f90613-63bb-4ff1-a46b-3e0ade782705",
+              "tag": "Text",
+              "x": 98,
+              "y": 73,
+              "text": "프로젝트 칸반 보드",
+              "fontSize": 32,
+              "fill": "#19334B"
+            },
+            {
+              "id": "ec9f76c2-d233-4d4d-82a4-a3a0443b73ce",
+              "tag": "Text",
+              "x": 98,
+              "y": 117,
+              "text": "작업 카드를 시작 전부터 완료까지 옮겨 관리하세요.",
+              "fontSize": 17,
+              "fill": "#42566A"
+            },
+            {
+              "id": "63af1b5d-f91c-4371-aa7a-a36f02b25181",
+              "tag": "Rect",
+              "x": 98,
+              "y": 173,
+              "width": 292,
+              "height": 453,
+              "fill": "#E3F3ED",
+              "cornerRadius": 15
+            },
+            {
+              "id": "0b0bde49-2ee2-4504-9e77-ee543de18771",
+              "tag": "Text",
+              "x": 117,
+              "y": 192,
+              "text": "01   /   03",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "26b08a6b-f8e7-4c32-9159-0aeed03e687a",
+              "tag": "Text",
+              "x": 117,
+              "y": 227,
+              "text": "시작 전",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "4a3a789a-90d6-4816-80d7-19e90e35e84b",
+              "tag": "Group",
+              "x": 112,
+              "y": 282,
+              "children": [
+                {
+                  "id": "60a00ab7-1b0f-41d6-a71a-c9ff55e3c5d8",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "e76d26f1-062a-4931-a81d-88e4a7a51ce8",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "테스트",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "a0430eef-2431-4f40-a0ca-d08f86d491ba",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[담당자]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "98c076d4-880b-452e-899c-b2d413d6d9e9",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[마감일]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            },
+            {
+              "id": "5d380e63-f494-48ba-a0a0-ba4cf0862c30",
+              "tag": "Group",
+              "x": 112,
+              "y": 439,
+              "children": [
+                {
+                  "id": "ef6b4e30-76cf-42e1-a3b2-da71ad03ffaf",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "3ccf2e30-5294-4862-aed9-651f0c861ce2",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "출시",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "7c0becb9-bbcd-41eb-a5f4-8e239b9cc283",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[담당자]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "a3a6c514-0305-4682-b78e-5b76f3763081",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[마감일]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            },
+            {
+              "id": "e6ceb9cd-9b2e-4abc-9bfd-3730dc42b7c9",
+              "tag": "Rect",
+              "x": 406,
+              "y": 173,
+              "width": 292,
+              "height": 453,
+              "fill": "#FFF1D6",
+              "cornerRadius": 15
+            },
+            {
+              "id": "b9fc2cb0-ccf5-4d99-acaf-ae3bbca9d588",
+              "tag": "Text",
+              "x": 425,
+              "y": 192,
+              "text": "02   /   03",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "e1cf97b5-9661-4549-a7d0-06edfa4ad52d",
+              "tag": "Text",
+              "x": 425,
+              "y": 227,
+              "text": "진행 중",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "9f588ad4-7373-492d-95fa-e892eb295af8",
+              "tag": "Group",
+              "x": 420,
+              "y": 282,
+              "children": [
+                {
+                  "id": "62a81fcc-c446-48e9-b2e8-75342207faa1",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "351fc58c-501e-4e15-92b1-5a46d843bbd4",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "개발",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "8373ae41-01d2-4b35-bc9e-d860aba6d401",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[담당자]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "d3010926-e965-4a94-bc55-b97384d58028",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[마감일]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            },
+            {
+              "id": "9bca72d5-3b9b-4a20-a262-fb7db001307e",
+              "tag": "Rect",
+              "x": 714,
+              "y": 173,
+              "width": 292,
+              "height": 453,
+              "fill": "#E4ECFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "0a5f9513-7beb-4b9f-b914-5e6553c06f25",
+              "tag": "Text",
+              "x": 733,
+              "y": 192,
+              "text": "03   /   03",
+              "fontSize": 15,
+              "fill": "#19334B"
+            },
+            {
+              "id": "3bf050dd-9e43-4047-9e6b-24c5273cfbac",
+              "tag": "Text",
+              "x": 733,
+              "y": 227,
+              "text": "완료",
+              "fontSize": 24,
+              "fill": "#19334B"
+            },
+            {
+              "id": "95da7ed0-38b5-4280-8119-862e8423dbef",
+              "tag": "Group",
+              "x": 728,
+              "y": 282,
+              "children": [
+                {
+                  "id": "dc080361-86ff-4a69-a551-c81391419000",
+                  "tag": "Rect",
+                  "x": 0,
+                  "y": 0,
+                  "width": 264,
+                  "height": 137,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 15
+                },
+                {
+                  "id": "49aceb86-b1a1-4e26-9f3f-63470e161b8e",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 16,
+                  "text": "설계",
+                  "fontSize": 22,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "07ee7869-896c-45ad-82bc-b7b27270baae",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 60,
+                  "text": "[담당자]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                },
+                {
+                  "id": "78599c10-0445-449b-b13c-814e56d7cd13",
+                  "tag": "Text",
+                  "x": 16,
+                  "y": 93,
+                  "text": "[마감일]",
+                  "fontSize": 16,
+                  "fill": "#19334B"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

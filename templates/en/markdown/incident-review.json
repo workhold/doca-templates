@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "d7365106-ae8f-46d9-bbfb-d9f103ef184b",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Incident review",
+      "category": "Product & engineering",
+      "summary": "Trace the first alert through recovery and assign preventive actions.",
+      "content": "# Incident review\n\n[Title]  ·  [Date]  ·  [Owner]\n\n## Impact\n\n- [Target users]\n- [Duration]\n- [Data or example]\n\n## Timeline\n\n| Time | Event | Action | Outcome |\n| --- | --- | --- | --- |\n|   |   |   |   |\n|   |   |   |   |\n|   |   |   |   |\n\n## Cause\n\n> Example  ·  The import queue grew while alerts covered only failures.\n\n- [Trigger]\n- [Cause]\n- [Data or example]\n\n## Recovery\n\n- [Steps]\n- [Verification method]\n\n## Prevention\n\n| Action | Owner | Due date | Pass criteria |\n| --- | --- | --- | --- |\n|   |   |   |   |\n|   |   |   |   |\n|   |   |   |   |\n"
+    }
+  ]
+}

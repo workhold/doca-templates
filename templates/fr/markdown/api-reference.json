@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "bbfc6ef1-9c17-46eb-abd1-dda0d89fa9b2",
+      "edition": 1,
+      "format": "markdown",
+      "title": "Documentation API",
+      "category": "Produit et développement",
+      "summary": "Illustrez les champs et erreurs avec des exemples de requêtes et de réponses.",
+      "content": "# Documentation API\n\n[Point d’accès]  ·  [Version]  ·  [Responsable]\n\n## Périmètre\n\n- [Cas d’usage]\n- [Conditions préalables]\n\n## Entrée\n\n| Champ | Type | Obligatoire ? | Exemple |\n| --- | --- | --- | --- |\n|   |   |   |   |\n|   |   |   |   |\n|   |   |   |   |\n\n## Sortie\n\n| Champ | Type | Exemple |\n| --- | --- | --- |\n|   |   |   |\n|   |   |   |\n|   |   |   |\n\n## Exemple\n\n```http\nGET /v1/items/42 HTTP/1.1\n```\n\n```json\n{\"id\": 42, \"status\": \"ready\"}\n```\n\n## Gestion des erreurs\n\n| Code d’état | Cause | Action |\n| --- | --- | --- |\n|   |   |   |\n|   |   |   |\n|   |   |   |\n"
+    }
+  ]
+}

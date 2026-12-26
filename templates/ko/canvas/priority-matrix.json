@@ -1,0 +1,223 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "783e09c4-ec18-4c6b-b5a9-7f3e1faddfa4",
+      "edition": 1,
+      "format": "canvas",
+      "title": "우선순위 매트릭스",
+      "category": "일상",
+      "summary": "중요도와 긴급도에 따라 실행, 계획, 위임, 삭제로 나누세요.",
+      "content": {
+        "version": 1,
+        "name": "우선순위 매트릭스",
+        "scene": {
+          "children": [
+            {
+              "id": "f5db72b6-7d24-4543-a416-ac5c1f1aaaf6",
+              "tag": "Text",
+              "x": 98,
+              "y": 73,
+              "text": "우선순위 매트릭스",
+              "fontSize": 32,
+              "fill": "#19334B"
+            },
+            {
+              "id": "3d348de0-90e1-4192-87c8-a67773f7c052",
+              "tag": "Text",
+              "x": 98,
+              "y": 117,
+              "text": "중요도와 긴급도에 따라 실행, 계획, 위임, 삭제로 나누세요.",
+              "fontSize": 17,
+              "fill": "#42566A"
+            },
+            {
+              "id": "3c8357b2-5769-4d1e-8784-ed0644e743af",
+              "tag": "Rect",
+              "x": 98,
+              "y": 173,
+              "width": 447,
+              "height": 222,
+              "fill": "#E3F3ED",
+              "cornerRadius": 15
+            },
+            {
+              "id": "ab964af7-21ca-42dc-941d-e0b71ed12f71",
+              "tag": "Text",
+              "x": 120,
+              "y": 193,
+              "text": "01   /   중요하고 긴급",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "c7911cfc-f94b-4546-947b-f1b67d569c77",
+              "tag": "Text",
+              "x": 120,
+              "y": 227,
+              "text": "즉시 실행",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "7768e185-b20b-4621-bc79-ed6f862a0356",
+              "tag": "Text",
+              "x": 120,
+              "y": 288,
+              "text": "[작업]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "6f46c43d-f15c-48d6-acda-c31a17006704",
+              "tag": "Text",
+              "x": 120,
+              "y": 335,
+              "text": "[마감일]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "db691cbc-4619-4312-8ffb-4813d393041d",
+              "tag": "Rect",
+              "x": 561,
+              "y": 173,
+              "width": 447,
+              "height": 222,
+              "fill": "#FFF1D6",
+              "cornerRadius": 15
+            },
+            {
+              "id": "c1c6c89a-917f-45fd-a5b3-51fb94a77e43",
+              "tag": "Text",
+              "x": 583,
+              "y": 193,
+              "text": "02   /   중요하나 덜 긴급",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "78999f9b-36f6-4965-ba71-07a619441005",
+              "tag": "Text",
+              "x": 583,
+              "y": 227,
+              "text": "일정 잡기",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "b1bb93d2-b16e-4000-a369-bbc439cc3f53",
+              "tag": "Text",
+              "x": 583,
+              "y": 288,
+              "text": "[작업]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "98911b62-dba2-483c-882f-b68fafed8655",
+              "tag": "Text",
+              "x": 583,
+              "y": 335,
+              "text": "[시각]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "972eb4db-a056-4f0b-8ff7-490019397de3",
+              "tag": "Rect",
+              "x": 98,
+              "y": 411,
+              "width": 447,
+              "height": 222,
+              "fill": "#E4ECFF",
+              "cornerRadius": 15
+            },
+            {
+              "id": "ecaf7f38-fb04-49aa-a65d-af691971740f",
+              "tag": "Text",
+              "x": 120,
+              "y": 431,
+              "text": "03   /   긴급하나 덜 중요",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "35c6f0f8-3612-4689-83c8-e233ae827036",
+              "tag": "Text",
+              "x": 120,
+              "y": 465,
+              "text": "위임",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "c15850ea-2416-4970-aeca-e9bd2b1b04b0",
+              "tag": "Text",
+              "x": 120,
+              "y": 526,
+              "text": "[작업]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "0a79a628-1017-484d-9beb-2869c09b4b4c",
+              "tag": "Text",
+              "x": 120,
+              "y": 573,
+              "text": "[담당자]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "5513fe12-7670-4102-bfbb-7fddf4d7911b",
+              "tag": "Rect",
+              "x": 561,
+              "y": 411,
+              "width": 447,
+              "height": 222,
+              "fill": "#F9E6EA",
+              "cornerRadius": 15
+            },
+            {
+              "id": "9d486215-845d-4b62-92eb-a0436a8983e3",
+              "tag": "Text",
+              "x": 583,
+              "y": 431,
+              "text": "04   /   낮은 우선순위",
+              "fontSize": 16,
+              "fill": "#19334B"
+            },
+            {
+              "id": "c3217162-aa31-4d59-8a63-5564186577e4",
+              "tag": "Text",
+              "x": 583,
+              "y": 465,
+              "text": "삭제 또는 연기",
+              "fontSize": 27,
+              "fill": "#19334B"
+            },
+            {
+              "id": "11f1e93f-a3f2-4870-a597-e871f6bb9123",
+              "tag": "Text",
+              "x": 583,
+              "y": 526,
+              "text": "[작업]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            },
+            {
+              "id": "0137663e-7063-45e3-af97-0a77ca3da86a",
+              "tag": "Text",
+              "x": 583,
+              "y": 573,
+              "text": "[변경 사유]",
+              "fontSize": 20,
+              "fill": "#19334B"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

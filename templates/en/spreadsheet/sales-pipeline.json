@@ -1,0 +1,286 @@
+{
+  "version": 2,
+  "templates": [
+    {
+      "id": "097d1b62-568a-4d15-a42b-959407979cfe",
+      "edition": 1,
+      "format": "spreadsheet",
+      "title": "Sales pipeline",
+      "category": "Sales",
+      "summary": "Enter a 0–100 probability to weight each deal and schedule follow-ups.",
+      "content": {
+        "id": "6cb8a4f1-8d72-4943-8d9e-9fc4caa3d3d4",
+        "name": "Sales pipeline",
+        "appVersion": "0.25.1",
+        "locale": "enUS",
+        "styles": {
+          "header": {
+            "bl": 1,
+            "bg": {
+              "rgb": "#17435C"
+            },
+            "cl": {
+              "rgb": "#FFFFFF"
+            }
+          },
+          "result": {
+            "bg": {
+              "rgb": "#E2F4EF"
+            },
+            "cl": {
+              "rgb": "#175C4A"
+            }
+          },
+          "total": {
+            "bl": 1,
+            "bg": {
+              "rgb": "#DCEAF6"
+            },
+            "cl": {
+              "rgb": "#183D56"
+            }
+          },
+          "alt": {
+            "bg": {
+              "rgb": "#F3F6FA"
+            }
+          }
+        },
+        "sheetOrder": [
+          "main"
+        ],
+        "sheets": {
+          "main": {
+            "id": "main",
+            "name": "Sales pipeline",
+            "rowCount": 1000,
+            "columnCount": 100,
+            "defaultColumnWidth": 130,
+            "defaultRowHeight": 32,
+            "cellData": {
+              "0": {
+                "0": {
+                  "v": "Customer",
+                  "t": 1,
+                  "s": "header"
+                },
+                "1": {
+                  "v": "Deal stage",
+                  "t": 1,
+                  "s": "header"
+                },
+                "2": {
+                  "v": "Owner",
+                  "t": 1,
+                  "s": "header"
+                },
+                "3": {
+                  "v": "Amount",
+                  "t": 1,
+                  "s": "header"
+                },
+                "4": {
+                  "v": "Probability (%)",
+                  "t": 1,
+                  "s": "header"
+                },
+                "5": {
+                  "v": "Weighted value",
+                  "t": 1,
+                  "s": "header"
+                },
+                "6": {
+                  "v": "Follow-up",
+                  "t": 1,
+                  "s": "header"
+                }
+              },
+              "1": {
+                "0": {
+                  "v": "Customer A",
+                  "t": 1
+                },
+                "1": {
+                  "v": "First contact",
+                  "t": 1
+                },
+                "2": {
+                  "v": "A",
+                  "t": 1
+                },
+                "3": {
+                  "v": 15000,
+                  "t": 2
+                },
+                "4": {
+                  "v": 10,
+                  "t": 2
+                },
+                "5": {
+                  "t": 2,
+                  "v": 1500.0,
+                  "f": "=D2*E2/100",
+                  "s": "result"
+                },
+                "6": {
+                  "v": "2026-04-01",
+                  "t": 1
+                }
+              },
+              "2": {
+                "0": {
+                  "v": "Customer B",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "1": {
+                  "v": "Demo",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "2": {
+                  "v": "B",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "3": {
+                  "v": 6000,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "4": {
+                  "v": 30,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "5": {
+                  "t": 2,
+                  "v": 1800.0,
+                  "f": "=D3*E3/100",
+                  "s": "result"
+                },
+                "6": {
+                  "v": "2026-04-02",
+                  "t": 1,
+                  "s": "alt"
+                }
+              },
+              "3": {
+                "0": {
+                  "v": "Customer C",
+                  "t": 1
+                },
+                "1": {
+                  "v": "Quote sent",
+                  "t": 1
+                },
+                "2": {
+                  "v": "B",
+                  "t": 1
+                },
+                "3": {
+                  "v": 8000,
+                  "t": 2
+                },
+                "4": {
+                  "v": 60,
+                  "t": 2
+                },
+                "5": {
+                  "t": 2,
+                  "v": 4800.0,
+                  "f": "=D4*E4/100",
+                  "s": "result"
+                },
+                "6": {
+                  "v": "2026-04-03",
+                  "t": 1
+                }
+              },
+              "4": {
+                "0": {
+                  "v": "Customer D",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "1": {
+                  "v": "Negotiation",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "2": {
+                  "v": "A",
+                  "t": 1,
+                  "s": "alt"
+                },
+                "3": {
+                  "v": 12000,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "4": {
+                  "v": 75,
+                  "t": 2,
+                  "s": "alt"
+                },
+                "5": {
+                  "t": 2,
+                  "v": 9000.0,
+                  "f": "=D5*E5/100",
+                  "s": "result"
+                },
+                "6": {
+                  "v": "2026-04-04",
+                  "t": 1,
+                  "s": "alt"
+                }
+              },
+              "5": {
+                "0": {
+                  "v": "Total",
+                  "t": 1,
+                  "s": "total"
+                },
+                "3": {
+                  "t": 2,
+                  "v": 41000,
+                  "s": "total",
+                  "f": "=SUM(D2:D5)"
+                },
+                "5": {
+                  "t": 2,
+                  "v": 17100.0,
+                  "s": "total",
+                  "f": "=SUM(F2:F5)"
+                }
+              }
+            },
+            "columnData": {
+              "0": {
+                "w": 119
+              },
+              "1": {
+                "w": 144
+              },
+              "2": {
+                "w": 112
+              },
+              "3": {
+                "w": 112
+              },
+              "4": {
+                "w": 162
+              },
+              "5": {
+                "w": 153
+              },
+              "6": {
+                "w": 114
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}
